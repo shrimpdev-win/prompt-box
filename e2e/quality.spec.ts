@@ -143,6 +143,8 @@ test('create, fill, copy, edit, duplicate, delete and persist', async ({ page },
   await row.press('F2');
   await page.getByRole('dialog').getByRole('textbox', { name: '제목', exact: true }).fill('수정된 품질검증');
   await page.getByRole('dialog').getByRole('button', { name: '저장', exact: true }).click();
+  await expect(page.getByRole('dialog')).toBeHidden();
+  await expect(page.getByRole('row', { name: '수정된 품질검증', exact: true })).toBeVisible();
   await page.keyboard.press('Control+d');
   const copy = page.getByRole('row', { name: '수정된 품질검증 (사본)', exact: true });
   await expect(copy).toBeVisible();
