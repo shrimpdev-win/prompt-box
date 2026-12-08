@@ -3,12 +3,17 @@
 <p align="center">자주 쓰는 프롬프트를 내 PC에 정리하고, <code>{{변수}}</code>를 채워 원하는 앱에 바로 붙여넣는 Windows 데스크톱 라이브러리입니다.</p>
 
 <p align="center">
+  <a href="https://shrimpdev.win/ko/programs/promptbox/"><img alt="shrimpdev.win 다운로드" src="https://img.shields.io/badge/Download-shrimpdev.win-0f6cbd"></a>
   <a href="https://github.com/shrimpdev-win/prompt-box/actions/workflows/check.yml"><img alt="Checks" src="https://github.com/shrimpdev-win/prompt-box/actions/workflows/check.yml/badge.svg"></a>
   <a href="LICENSE"><img alt="GPL-3.0-only" src="https://img.shields.io/badge/License-GPL--3.0-blue"></a>
-  <a href="https://github.com/shrimpdev-win/prompt-box/releases/tag/v0.3.0"><img alt="Version v0.3.0" src="https://img.shields.io/badge/Version-v0.3.0-326d54"></a>
+  <a href="https://shrimpdev.win/ko/programs/promptbox/"><img alt="Version v0.3.0" src="https://img.shields.io/badge/Version-v0.3.0-326d54"></a>
   <img alt="Tauri 2 · Rust · React 19" src="https://img.shields.io/badge/Stack-Tauri%202%20%C2%B7%20Rust%20%C2%B7%20React%2019-43556c">
   <img alt="Windows x64" src="https://img.shields.io/badge/Platform-Windows%20x64-0078d4">
   <img alt="EN · KO · ZH · JA" src="https://img.shields.io/badge/Languages-EN%20%C2%B7%20KO%20%C2%B7%20ZH%20%C2%B7%20JA-654e88">
+</p>
+
+<p align="center">
+  <strong><a href="https://shrimpdev.win/ko/programs/promptbox/">공식 사이트 및 Windows 다운로드 (shrimpdev.win)</a></strong> · <a href="https://shrimpdev.win/en/programs/promptbox/">English Download Page</a>
 </p>
 
 [English](README.md) | **한국어**
@@ -61,7 +66,12 @@
 
 ## 다운로드 및 설치
 
-게시된 버전은 [**Releases → v0.3.0 → Assets**](https://github.com/shrimpdev-win/prompt-box/releases/tag/v0.3.0)에서 받습니다. 워크플로 빌드는 [**Actions → Build Windows installer**](https://github.com/shrimpdev-win/prompt-box/actions/workflows/release.yml)에서 성공한 실행을 열고 **Artifacts → PromptBox-Windows-x64**를 내려받아 압축을 풉니다. Windows x64용 `PromptBox_0.3.0_x64-setup.exe` 또는 원하는 언어의 x64 `.msi`를 실행하세요. 설치 후 시작 메뉴에서 **PromptBox**를 엽니다.
+공식 Windows x64 설치 파일은 개발새우 공식 웹사이트에서 내려받을 수 있습니다.
+
+- **한국어**: [**개발새우(shrimpdev.win)에서 PromptBox 내려받기**](https://shrimpdev.win/ko/programs/promptbox/)
+- **English**: [**Download on shrimpdev.win**](https://shrimpdev.win/en/programs/promptbox/) · **简体中文**: [下载页面](https://shrimpdev.win/zh/programs/promptbox/) · **日本語**: [ダウンロードページ](https://shrimpdev.win/ja/programs/promptbox/)
+
+`PromptBox_0.3.0_x64-setup.exe`를 실행해 설치한 뒤 시작 메뉴에서 **PromptBox**를 여세요.
 
 다른 앱과 단축키가 겹치면 **시스템 트레이 → 라이브러리 열기 → 파일 → 설정**에서 변경하세요. 빠른 호출 창이 열려 있으면 `Ctrl+L`로도 라이브러리로 이동할 수 있습니다.
 

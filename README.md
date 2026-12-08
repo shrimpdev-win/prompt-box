@@ -3,12 +3,17 @@
 <p align="center">A fast, local-first Windows desktop prompt library — organize prompts, fill <code>{{variables}}</code>, and paste anywhere.</p>
 
 <p align="center">
+  <a href="https://shrimpdev.win/en/programs/promptbox/"><img alt="Download on shrimpdev.win" src="https://img.shields.io/badge/Download-shrimpdev.win-0f6cbd"></a>
   <a href="https://github.com/shrimpdev-win/prompt-box/actions/workflows/check.yml"><img alt="Checks" src="https://github.com/shrimpdev-win/prompt-box/actions/workflows/check.yml/badge.svg"></a>
   <a href="LICENSE"><img alt="GPL-3.0-only" src="https://img.shields.io/badge/License-GPL--3.0-blue"></a>
-  <a href="https://github.com/shrimpdev-win/prompt-box/releases/tag/v0.3.0"><img alt="Version v0.3.0" src="https://img.shields.io/badge/Version-v0.3.0-326d54"></a>
+  <a href="https://shrimpdev.win/en/programs/promptbox/"><img alt="Version v0.3.0" src="https://img.shields.io/badge/Version-v0.3.0-326d54"></a>
   <img alt="Tauri 2 · Rust · React 19" src="https://img.shields.io/badge/Stack-Tauri%202%20%C2%B7%20Rust%20%C2%B7%20React%2019-43556c">
   <img alt="Windows x64" src="https://img.shields.io/badge/Platform-Windows%20x64-0078d4">
   <img alt="EN · KO · ZH · JA" src="https://img.shields.io/badge/Languages-EN%20%C2%B7%20KO%20%C2%B7%20ZH%20%C2%B7%20JA-654e88">
+</p>
+
+<p align="center">
+  <strong><a href="https://shrimpdev.win/en/programs/promptbox/">Official Website &amp; Windows Download (shrimpdev.win)</a></strong> · <a href="https://shrimpdev.win/ko/programs/promptbox/">한국어 다운로드 페이지</a>
 </p>
 
 **English** | [한국어](README.ko.md)
@@ -61,7 +66,13 @@ If you choose **Copy with empty fields**, Quick Access stays open and lists the 
 
 ## Download and install
 
-For a published build, open [**Releases → v0.3.0 → Assets**](https://github.com/shrimpdev-win/prompt-box/releases/tag/v0.3.0). For a workflow build, open [**Actions → Build Windows installer**](https://github.com/shrimpdev-win/prompt-box/actions/workflows/release.yml), select the successful run, then download and extract **Artifacts → PromptBox-Windows-x64**. Run `PromptBox_0.3.0_x64-setup.exe` or the x64 `.msi` for your language. Launch **PromptBox** from the Start menu.
+Download the official Windows x64 installer from the PromptBox website:
+
+- **English**: [**Download PromptBox on shrimpdev.win**](https://shrimpdev.win/en/programs/promptbox/)
+- **한국어**: [**개발새우(shrimpdev.win)에서 내려받기**](https://shrimpdev.win/ko/programs/promptbox/)
+- **简体中文**: [在 shrimpdev.win 下载](https://shrimpdev.win/zh/programs/promptbox/) · **日本語**: [shrimpdev.win でダウンロード](https://shrimpdev.win/ja/programs/promptbox/)
+
+Run `PromptBox_0.3.0_x64-setup.exe`, follow the multilingual installer, and launch **PromptBox** from the Start menu.
 
 If another app uses the default shortcut, open the PromptBox system tray menu and choose **Open library → File → Settings** to change it. From Quick Access, `Ctrl+L` also opens the Library.
 
