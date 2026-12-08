@@ -32,5 +32,3 @@ npm run release:manifest -- --with-msi
 The verification script inspects the native app executable and NSIS installer for product metadata and embedded icons. It writes its findings to `qa-artifacts/`. Keep the Windows publisher set to `PromptBox` for compatibility with existing installation records. [Verifier](../scripts/verify-installer.ps1) · [Bundle configuration](../src-tauri/tauri.conf.json)
 
 With `--with-msi`, the manifest command writes a SHA-256 sidecar and a JSON manifest beside each of the five installers. Each manifest records the version, artifact path, byte length, SHA-256 and file modification time. Plain `npm run release:manifest` processes the NSIS installer alone. [Manifest generator](../scripts/release-manifest.mjs)
-
-The Windows release workflow runs on a version tag matching `v*` or a manual dispatch and uploads the installers, checksums and manifests as a workflow artifact. [Release workflow](../.github/workflows/release.yml)
