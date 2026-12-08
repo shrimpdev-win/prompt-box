@@ -1,0 +1,38 @@
+import { test, expect } from '@playwright/test';
+
+test('A draft survives reload, requires a choice, and saves separately from the original', async ({ page }) => {
+  page.on('pageerror', (error) => { throw error; });
+  page.on('dialog', (dialog) => { void dialog.accept(); });
+  await page.goto('/');
+  const selected = page.getByRole('row', { selected: true });
+  const originalTitle = await selected.getAttribute('aria-label');
+  await selected.press('F2');
+  const editor = page.getByRole('dialog', { name: '프롬프트 편집', exact: true });
+  await editor.getByRole('textbox', { name: '제목', exact: true }).fill('재시작 후 복원할 초안');
+  await editor.getByRole('textbox', { name: '템플릿', exact: true }).fill('{{대상}}에게 보낼 복구된 본문');
+  await expect(editor.getByText(/이 기기에 복구본 보관됨/)).toBeVisible();
+  await page.reload();
+  await page.getByRole('button', { name: '새 프롬프트', exact: true }).click();
+  let recovery = page.getByRole('dialog', { name: '새 프롬프트', exact: true });
+  await expect(recovery.getByText('이전에 작성하던 초안이 있어요')).toBeVisible();
+  await expect(recovery.getByRole('textbox', { name: '제목', exact: true })).toBeDisabled();
+  await recovery.getByRole('button', { name: '취소', exact: true }).click();
+  await page.getByRole('button', { name: '새 프롬프트', exact: true }).click();
+  recovery = page.getByRole('dialog', { name: '새 프롬프트', exact: true });
+  await recovery.getByRole('button', { name: '새 프롬프트로 복원' }).click();
+  await expect(recovery.getByRole('textbox', { name: '제목', exact: true })).toBeFocused();
+  await expect(recovery.getByRole('textbox', { name: '제목', exact: true })).toHaveValue('재시작 후 복원할 초안');
+  await expect(recovery.getByRole('textbox', { name: '템플릿', exact: true })).toHaveValue('{{대상}}에게 보낼 복구된 본문');
+  await recovery.getByRole('button', { name: '저장', exact: true }).click();
+  await expect(recovery).toBeHidden();
+  await page.getByRole('button', { name: '새 프롬프트', exact: true }).click();
+  const reopened = page.getByRole('dialog', { name: '새 프롬프트', exact: true });
+  await expect(reopened.getByText('이전에 작성하던 초안이 있어요')).toHaveCount(0);
+  await reopened.getByRole('button', { name: '취소', exact: true }).click();
+  const prompts = await page.evaluate(() => JSON.parse(localStorage.getItem('promptbox.library.v1')!).prompts as { id: string; title: string }[]);
+  const original = prompts.find((prompt) => prompt.title === originalTitle);
+  const restored = prompts.find((prompt) => prompt.title === '재시작 후 복원할 초안');
+  expect(original).toBeTruthy();
+  expect(restored).toBeTruthy();
+  expect(restored!.id).not.toBe(original!.id);
+});

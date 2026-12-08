@@ -1,0 +1,43 @@
+/*
+ * Splitter: a 5px handle centred on the 1px border between two panes (it
+ * overlaps both by 2px, so it takes no layout width). The hairline itself is
+ * the panes' border; the handle only shows the accent while dragged/focused.
+ */
+.pb-splitter {
+  position: relative;
+  z-index: 2;
+  flex: none;
+  width: 5px;
+  margin: 0 -2px;
+  cursor: col-resize;
+  touch-action: none;
+}
+
+.pb-splitter::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 2px;
+  width: 1px;
+  background-color: transparent;
+  transition: background-color var(--pb-duration-faster) linear;
+}
+
+.pb-splitter:hover::after,
+.pb-splitter:active::after {
+  left: 1px;
+  width: 3px;
+  background-color: var(--pb-color-control-strong-stroke);
+}
+
+.pb-splitter:focus-visible {
+  outline: none;
+  box-shadow: none;
+}
+
+.pb-splitter:focus-visible::after {
+  left: 1px;
+  width: 3px;
+  background-color: var(--pb-color-accent);
+}

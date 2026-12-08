@@ -1,0 +1,149 @@
+/* ToggleSwitch: WinUI 40×20 pill; the knob grows on hover (14px) and stretches when pressed (17×14). */
+.pb-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-width: 0;
+  min-height: 32px;
+}
+
+.pb-toggle__text {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.pb-toggle__label {
+  color: var(--pb-color-text-primary);
+  font: var(--pb-font-body);
+  cursor: pointer;
+}
+
+.pb-toggle__description {
+  color: var(--pb-color-text-secondary);
+  font: var(--pb-font-caption);
+}
+
+.pb-toggle__control {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex: none;
+}
+
+.pb-toggle__state {
+  color: var(--pb-color-text-primary);
+  font: var(--pb-font-body);
+  cursor: pointer;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+.pb-toggle--disabled .pb-toggle__label,
+.pb-toggle--disabled .pb-toggle__description,
+.pb-toggle--disabled .pb-toggle__state {
+  color: var(--pb-color-text-disabled);
+  cursor: default;
+}
+
+.pb-toggle__switch {
+  position: relative;
+  display: inline-block;
+  flex: none;
+  width: 40px;
+  height: 20px;
+  margin: 0;
+  padding: 0;
+  border: 1px solid var(--pb-color-control-strong-stroke);
+  border-radius: 10px;
+  background-color: var(--pb-color-switch-off-fill);
+  transition:
+    background-color var(--pb-duration-faster) linear,
+    border-color var(--pb-duration-faster) linear;
+}
+
+.pb-toggle__knob {
+  position: absolute;
+  top: 50%;
+  left: 3px;
+  width: 12px;
+  height: 12px;
+  border-radius: 7px;
+  background-color: var(--pb-color-switch-off-knob);
+  transform: translateY(-50%);
+  transition:
+    left var(--pb-duration-fast) var(--pb-ease-decelerate),
+    width var(--pb-duration-fast) var(--pb-ease-decelerate),
+    height var(--pb-duration-fast) var(--pb-ease-decelerate),
+    background-color var(--pb-duration-faster) linear;
+}
+
+.pb-toggle__switch:not(:disabled):hover {
+  background-color: var(--pb-color-switch-off-fill-hover);
+}
+
+.pb-toggle__switch:not(:disabled):hover .pb-toggle__knob {
+  left: 2px;
+  width: 14px;
+  height: 14px;
+}
+
+.pb-toggle__switch:not(:disabled):active {
+  background-color: var(--pb-color-switch-off-fill-pressed);
+}
+
+.pb-toggle__switch:not(:disabled):active .pb-toggle__knob {
+  left: 2px;
+  width: 17px;
+  height: 14px;
+}
+
+/* On */
+.pb-toggle__switch[aria-checked="true"] {
+  border-color: var(--pb-color-accent);
+  background-color: var(--pb-color-accent);
+}
+
+.pb-toggle__switch[aria-checked="true"] .pb-toggle__knob {
+  left: 23px;
+  background-color: var(--pb-color-on-accent);
+}
+
+.pb-toggle__switch[aria-checked="true"]:not(:disabled):hover {
+  border-color: var(--pb-color-accent-hover);
+  background-color: var(--pb-color-accent-hover);
+}
+
+.pb-toggle__switch[aria-checked="true"]:not(:disabled):hover .pb-toggle__knob {
+  left: 22px;
+}
+
+.pb-toggle__switch[aria-checked="true"]:not(:disabled):active {
+  border-color: var(--pb-color-accent-pressed);
+  background-color: var(--pb-color-accent-pressed);
+}
+
+.pb-toggle__switch[aria-checked="true"]:not(:disabled):active .pb-toggle__knob {
+  left: 19px;
+}
+
+/* Disabled */
+.pb-toggle__switch:disabled {
+  border-color: var(--pb-color-control-strong-stroke-disabled);
+  background-color: transparent;
+}
+
+.pb-toggle__switch:disabled .pb-toggle__knob {
+  background-color: var(--pb-color-text-disabled);
+}
+
+.pb-toggle__switch[aria-checked="true"]:disabled {
+  border-color: transparent;
+  background-color: var(--pb-color-accent-disabled);
+}
+
+.pb-toggle__switch[aria-checked="true"]:disabled .pb-toggle__knob {
+  background-color: var(--pb-color-on-accent-disabled);
+}

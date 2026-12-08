@@ -1,0 +1,97 @@
+/* Layout for the UI kit gallery (visual QA only). */
+.pb-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 560px), 1fr));
+  min-height: 100%;
+  overflow: auto;
+  height: 100vh;
+}
+
+.pb-gallery__panel {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  min-width: 0;
+  padding: 16px 20px;
+  background-color: var(--pb-color-window);
+  color: var(--pb-color-text-primary);
+  font: var(--pb-font-body);
+}
+
+.pb-gallery__title {
+  margin: 0;
+  font: var(--pb-font-title);
+}
+
+.pb-gallery__section {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 10px;
+  border: 1px solid var(--pb-color-card-stroke);
+  border-radius: var(--pb-radius-card);
+  background-color: var(--pb-color-card);
+}
+
+.pb-gallery__heading {
+  margin: 0;
+  font: var(--pb-font-body-strong);
+}
+
+.pb-gallery__row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+
+.pb-gallery__toolbar {
+  height: 40px;
+  padding: 0 8px;
+  border: 1px solid var(--pb-color-layer-stroke);
+  background-color: var(--pb-color-layer);
+}
+
+.pb-gallery__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.pb-gallery__stack {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.pb-gallery__caption {
+  color: var(--pb-color-text-secondary);
+}
+
+.pb-gallery__icons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  color: var(--pb-color-text-secondary);
+}
+
+.pb-gallery__split {
+  display: flex;
+  height: 60px;
+  border: 1px solid var(--pb-color-card-stroke);
+}
+
+.pb-gallery__pane {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  border-right: 1px solid var(--pb-color-card-stroke);
+  background-color: var(--pb-color-window);
+}
+
+.pb-gallery__pane--fill {
+  flex: 1 1 auto;
+  border-right: 0;
+  background-color: var(--pb-color-card);
+}

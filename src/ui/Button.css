@@ -1,0 +1,149 @@
+/* Button: dense desktop push button (28px, 12px text, 4px radius, hairline stroke). */
+.pb-button {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  flex: none;
+  min-width: 0;
+  max-width: 100%;
+  height: var(--pb-control-height);
+  margin: 0;
+  padding: 0 10px;
+  border: 1px solid var(--pb-color-control-stroke);
+  border-top-color: var(--pb-color-control-stroke-top);
+  border-bottom-color: var(--pb-color-control-stroke-bottom);
+  border-radius: var(--pb-radius-control);
+  background-color: var(--pb-color-control-fill);
+  color: var(--pb-color-text-primary);
+  font: var(--pb-font-body);
+  text-decoration: none;
+  white-space: nowrap;
+  vertical-align: middle;
+  transition:
+    background-color var(--pb-duration-faster) linear,
+    border-color var(--pb-duration-faster) linear,
+    color var(--pb-duration-faster) linear;
+}
+
+.pb-button__label {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.pb-button:not(:disabled):hover {
+  background-color: var(--pb-color-control-fill-hover);
+}
+
+.pb-button:not(:disabled):active {
+  border-color: var(--pb-color-control-stroke);
+  background-color: var(--pb-color-control-fill-pressed);
+  color: var(--pb-color-text-secondary);
+}
+
+.pb-button:disabled {
+  border-color: var(--pb-color-control-stroke);
+  background-color: var(--pb-color-control-fill-disabled);
+  color: var(--pb-color-text-disabled);
+}
+
+/* Accent: filled, semibold (the mockup's 새 프롬프트 / 채워서 복사). */
+.pb-button--accent {
+  padding: 0 12px;
+  border-color: var(--pb-color-accent-stroke);
+  background-color: var(--pb-color-accent);
+  color: var(--pb-color-on-accent);
+  font-weight: var(--pb-font-weight-strong);
+}
+
+.pb-button--accent:not(:disabled):hover {
+  background-color: var(--pb-color-accent-hover);
+}
+
+.pb-button--accent:not(:disabled):active {
+  border-color: var(--pb-color-accent-stroke);
+  background-color: var(--pb-color-accent-pressed);
+  color: var(--pb-color-on-accent);
+}
+
+.pb-button--accent:disabled {
+  border-color: transparent;
+  background-color: var(--pb-color-accent-disabled);
+  color: var(--pb-color-on-accent-disabled);
+}
+
+/* Destructive accent (Dialog primary with danger). */
+.pb-button--accent.pb-button--danger {
+  background-color: var(--pb-color-critical-solid);
+  color: var(--pb-color-on-critical);
+}
+
+.pb-button--accent.pb-button--danger:not(:disabled):hover {
+  background-color: var(--pb-color-critical-solid-hover);
+}
+
+.pb-button--accent.pb-button--danger:not(:disabled):active {
+  background-color: var(--pb-color-critical-solid-pressed);
+  color: var(--pb-color-on-critical);
+}
+
+.pb-button--accent.pb-button--danger:disabled {
+  background-color: var(--pb-color-accent-disabled);
+  color: var(--pb-color-on-accent-disabled);
+}
+
+/* Subtle: transparent until hovered (command bar, toolbars). */
+.pb-button--subtle {
+  padding: 0 8px;
+  border-color: transparent;
+  background-color: transparent;
+}
+
+.pb-button--subtle:not(:disabled):hover {
+  background-color: var(--pb-color-subtle-hover);
+}
+
+.pb-button--subtle:not(:disabled):active {
+  border-color: transparent;
+  background-color: var(--pb-color-subtle-pressed);
+  color: var(--pb-color-text-secondary);
+}
+
+.pb-button--subtle:disabled {
+  border-color: transparent;
+  background-color: transparent;
+  color: var(--pb-color-text-disabled);
+}
+
+/* Pressed toggle (aria-pressed), e.g. a filter. */
+.pb-button[aria-pressed='true'] {
+  background-color: var(--pb-color-accent-tint);
+  color: var(--pb-color-accent-text);
+}
+
+/* Small: 22px, 4px gap (inline actions such as 붙여넣기, 편집 in the reading pane). */
+.pb-button--sm {
+  gap: 4px;
+  height: var(--pb-control-height-sm);
+  padding: 0 8px;
+}
+
+/* Subtle + small = hyperlink-style action in accent text (붙여넣기). */
+.pb-button--subtle.pb-button--sm {
+  padding: 0 4px;
+  color: var(--pb-color-accent);
+}
+
+.pb-button--subtle.pb-button--sm:not(:disabled):hover {
+  color: var(--pb-color-accent-text);
+}
+
+.pb-button--subtle.pb-button--sm:not(:disabled):active {
+  color: var(--pb-color-accent);
+}
+
+.pb-button--subtle.pb-button--sm:disabled {
+  color: var(--pb-color-text-disabled);
+}

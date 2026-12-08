@@ -1,0 +1,77 @@
+/* IconButton: standard and compact square targets. */
+.pb-icon-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  width: var(--pb-control-height);
+  height: var(--pb-control-height);
+  margin: 0;
+  padding: 0;
+  border: 1px solid transparent;
+  border-radius: var(--pb-radius-control);
+  background-color: transparent;
+  color: var(--pb-color-text-primary);
+  vertical-align: middle;
+  transition:
+    background-color var(--pb-duration-faster) linear,
+    border-color var(--pb-duration-faster) linear,
+    color var(--pb-duration-faster) linear;
+}
+
+.pb-icon-button--sm {
+  width: var(--pb-compact-target-size);
+  height: var(--pb-compact-target-size);
+}
+
+.pb-icon-button:not(:disabled):hover {
+  background-color: var(--pb-color-subtle-hover);
+}
+
+.pb-icon-button:not(:disabled):active {
+  background-color: var(--pb-color-subtle-pressed);
+  color: var(--pb-color-text-secondary);
+}
+
+.pb-icon-button:disabled {
+  color: var(--pb-color-text-disabled);
+}
+
+.pb-icon-button--standard {
+  border-color: var(--pb-color-control-stroke);
+  border-top-color: var(--pb-color-control-stroke-top);
+  border-bottom-color: var(--pb-color-control-stroke-bottom);
+  background-color: var(--pb-color-control-fill);
+}
+
+.pb-icon-button--standard:not(:disabled):hover {
+  background-color: var(--pb-color-control-fill-hover);
+}
+
+.pb-icon-button--standard:not(:disabled):active {
+  border-color: var(--pb-color-control-stroke);
+  background-color: var(--pb-color-control-fill-pressed);
+}
+
+.pb-icon-button--standard:disabled {
+  border-color: var(--pb-color-control-stroke);
+  background-color: var(--pb-color-control-fill-disabled);
+}
+
+/* Accent tone. */
+.pb-icon-button--accent {
+  color: var(--pb-color-accent);
+}
+
+.pb-icon-button--accent:not(:disabled):active {
+  color: var(--pb-color-accent-pressed);
+}
+
+.pb-icon-button--accent:disabled {
+  color: var(--pb-color-text-disabled);
+}
+
+/* Star tone: the favourite star (gold, like the table's ★ column). */
+.pb-icon-button--star {
+  color: var(--pb-color-star);
+}

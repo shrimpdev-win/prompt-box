@@ -1,0 +1,110 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "PromptBox",
+  "version": "0.3.0",
+  "identifier": "com.promptbox.desktop",
+  "build": {
+    "beforeDevCommand": "npm run dev",
+    "devUrl": "http://localhost:1430",
+    "beforeBuildCommand": "npm run build",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "windows": [
+      {
+        "label": "main",
+        "title": "PromptBox",
+        "width": 1280,
+        "height": 800,
+        "minWidth": 760,
+        "minHeight": 520,
+        "decorations": false,
+        "center": true,
+        "backgroundColor": "#EEF1F7"
+      },
+      {
+        "label": "quick",
+        "focus": false,
+        "create": false,
+        "title": "PromptBox Quick",
+        "url": "index.html",
+        "width": 660,
+        "height": 470,
+        "decorations": false,
+        "resizable": false,
+        "maximizable": false,
+        "minimizable": false,
+        "alwaysOnTop": true,
+        "skipTaskbar": true,
+        "visible": false,
+        "shadow": true,
+        "backgroundColor": "#EEF1F7"
+      },
+      {
+        "label": "dock",
+        "create": false,
+        "focus": false,
+        "title": "PromptBox Dock",
+        "url": "index.html",
+        "width": 360,
+        "height": 800,
+        "decorations": false,
+        "resizable": false,
+        "maximizable": false,
+        "minimizable": false,
+        "alwaysOnTop": true,
+        "skipTaskbar": true,
+        "visible": false,
+        "shadow": true,
+        "dragDropEnabled": false,
+        "backgroundColor": "#EEF1F7"
+      }
+    ],
+    "security": {
+      "csp": "default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: asset: http://asset.localhost; connect-src ipc: http://ipc.localhost; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'"
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": "all",
+    "publisher": "PromptBox",
+    "copyright": "Copyright © 2026 shrimpdev",
+    "category": "Productivity",
+    "shortDescription": "프롬프트 저장·변수 채우기·빠른 복사 데스크톱 앱",
+    "longDescription": "PromptBox는 자주 쓰는 프롬프트를 카테고리별로 정리하고, {{변수}}를 채워 빠른 호출(Ctrl+Shift+Space)과 도킹 패널로 어느 앱에나 즉시 복사·붙여넣기하는 데스크톱 프롬프트 박스입니다.",
+    "windows": {
+      "nsis": {
+        "installerIcon": "icons/icon.ico",
+        "uninstallerIcon": "icons/icon.ico",
+        "sidebarImage": "icons/nsis-sidebar.bmp",
+        "headerImage": "icons/nsis-header.bmp",
+        "uninstallerHeaderImage": "icons/nsis-header.bmp",
+        "languages": [
+          "Korean",
+          "English",
+          "SimpChinese",
+          "Japanese"
+        ],
+        "displayLanguageSelector": false,
+        "installerHooks": "installer-hooks.nsh"
+      },
+      "wix": {
+        "bannerPath": "icons/wix-banner.bmp",
+        "dialogImagePath": "icons/wix-dialog.bmp",
+        "language": [
+          "ko-KR",
+          "en-US",
+          "zh-CN",
+          "ja-JP"
+        ]
+      }
+    },
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.icns",
+      "icons/icon.ico"
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+/* VariableChip: a {{variable}} in running text — semibold accent text on a faint tint, 2px radius. */
+.pb-variable-chip {
+  padding: 0 3px;
+  border-radius: 2px;
+  background-color: var(--pb-color-accent-tint);
+  color: var(--pb-color-accent-text);
+  font-weight: 600;
+  white-space: nowrap;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+
+/* Wrapping chip for narrow boxes: breaks between words, and inside a word that is still too long. */
+.pb-variable-chip--wrap {
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+/* Empty: same box, hollow with a dashed accent outline. */
+.pb-variable-chip--empty {
+  padding: 0 2px;
+  border: 1px dashed var(--pb-color-accent);
+  background-color: transparent;
+}

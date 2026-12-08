@@ -1,0 +1,79 @@
+/* Split button: 30px main part + 26px ▾ part, joined; a 1px divider between them. */
+.pb-split-button {
+  display: inline-flex;
+  flex: none;
+  align-items: stretch;
+  height: 30px;
+}
+
+.pb-split-button__main,
+.pb-split-button__more {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  margin: 0;
+  border: 0;
+  font: var(--pb-font-body);
+  white-space: nowrap;
+}
+
+.pb-split-button__main {
+  padding: 0 12px;
+  border-radius: var(--pb-radius-control) 0 0 var(--pb-radius-control);
+}
+
+.pb-split-button__more {
+  width: 26px;
+  padding: 0;
+  border-radius: 0 var(--pb-radius-control) var(--pb-radius-control) 0;
+}
+
+.pb-split-button--accent .pb-split-button__main,
+.pb-split-button--accent .pb-split-button__more {
+  background-color: var(--pb-color-accent);
+  color: var(--pb-color-on-accent);
+  font-weight: var(--pb-font-weight-strong);
+}
+
+.pb-split-button--accent .pb-split-button__more {
+  border-left: 1px solid var(--pb-color-on-accent-divider);
+}
+
+.pb-split-button--accent :is(.pb-split-button__main, .pb-split-button__more):not(:disabled):hover {
+  background-color: var(--pb-color-accent-hover);
+}
+
+.pb-split-button--accent :is(.pb-split-button__main, .pb-split-button__more):not(:disabled):active,
+.pb-split-button--accent .pb-split-button__more[aria-expanded='true'] {
+  background-color: var(--pb-color-accent-pressed);
+}
+
+.pb-split-button--accent :is(.pb-split-button__main, .pb-split-button__more):disabled {
+  background-color: var(--pb-color-accent-disabled);
+  color: var(--pb-color-on-accent-disabled);
+}
+
+.pb-split-button--standard .pb-split-button__main,
+.pb-split-button--standard .pb-split-button__more {
+  border: 1px solid var(--pb-color-control-stroke);
+  background-color: var(--pb-color-control-fill);
+  color: var(--pb-color-text-primary);
+}
+
+.pb-split-button--standard .pb-split-button__more {
+  border-left-width: 0;
+}
+
+.pb-split-button--standard :is(.pb-split-button__main, .pb-split-button__more):not(:disabled):hover {
+  background-color: var(--pb-color-control-fill-hover);
+}
+
+.pb-split-button--standard :is(.pb-split-button__main, .pb-split-button__more):disabled {
+  color: var(--pb-color-text-disabled);
+}
+
+.pb-split-button :is(.pb-split-button__main, .pb-split-button__more):focus-visible {
+  position: relative;
+  z-index: 1;
+}

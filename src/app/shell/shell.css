@@ -1,0 +1,588 @@
+/*
+ * Library window frame (docs/design/desktop-v2/Main.dc.html): 32px title bar
+ * with the menu bar, 40px command bar, three panes with splitters, 24px status
+ * bar. Colours are the kit's tokens, so the dark theme follows.
+ */
+
+:root {
+  --pb-titlebar-height: 32px;
+  /*
+   * Dialogs (src/ui/Dialog.css) and their smoke start below the title bar, so
+   * the window can still be dragged, minimised, maximised and closed while one
+   * is open. Dialogs are portaled into <body>, hence :root.
+   */
+  --pb-dialog-inset-top: var(--pb-titlebar-height);
+}
+
+.pb-app {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  overflow: hidden;
+  background-color: var(--pb-color-window);
+  color: var(--pb-color-text-primary);
+  font: var(--pb-font-body);
+}
+
+/* ------------------------------------------------------------- title bar */
+
+.pb-titlebar {
+  flex: none;
+  position: relative;
+  display: flex;
+  align-items: center;
+  height: var(--pb-titlebar-height);
+  padding-left: 10px;
+  background-color: var(--pb-color-window);
+}
+
+.pb-titlebar__mark {
+  flex: none;
+  margin-right: 6px;
+  pointer-events: none;
+}
+
+.pb-titlebar__menubar {
+  flex: none;
+  position: relative;
+  z-index: 1;
+}
+
+/* Use only the space between the menu and caption buttons, including at high DPI. */
+.pb-titlebar__title {
+  flex: 1 1 0;
+  min-width: 0;
+  margin: 0 12px;
+  line-height: var(--pb-titlebar-height);
+  text-align: center;
+  overflow: hidden;
+  color: var(--pb-color-text-secondary);
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.pb-titlebar__end {
+  flex: none;
+  align-self: stretch;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.pb-caption-buttons {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: stretch;
+}
+
+.pb-caption-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 46px;
+  height: var(--pb-titlebar-height);
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background-color: transparent;
+  color: var(--pb-color-text-primary);
+  transition:
+    background-color var(--pb-duration-faster) linear,
+    color var(--pb-duration-faster) linear;
+}
+
+.pb-caption-button:hover {
+  background-color: var(--pb-color-subtle-hover);
+}
+
+.pb-caption-button:active {
+  background-color: var(--pb-color-subtle-pressed);
+  color: var(--pb-color-text-secondary);
+}
+
+.pb-caption-button--close:hover {
+  background-color: var(--pb-color-caption-close-hover);
+  color: var(--pb-color-on-caption-close);
+}
+
+.pb-caption-button--close:active {
+  background-color: var(--pb-color-caption-close-pressed);
+  color: var(--pb-color-on-caption-close);
+}
+
+/* ----------------------------------------------------------- command bar */
+
+.pb-commandbar {
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  height: 40px;
+  padding: 0 8px;
+  border-top: 1px solid var(--pb-color-layer-stroke);
+  border-bottom: 1px solid var(--pb-color-layer-stroke);
+  background-color: var(--pb-color-layer);
+}
+
+.pb-commandbar__new {
+  margin-right: 4px;
+}
+
+.pb-commandbar__favorite[aria-pressed='true'] .pb-icon {
+  color: var(--pb-color-star);
+}
+
+.pb-commandbar__spacer {
+  flex: 1 1 auto;
+  min-width: 8px;
+}
+
+.pb-search {
+  position: relative;
+  flex: 0 1 260px;
+  min-width: 160px;
+}
+
+.pb-search__filters {
+  position: absolute;
+  z-index: 10;
+  top: calc(100% + 4px);
+  right: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  width: max-content;
+  max-width: min(380px, 90vw);
+  padding: 6px;
+  border: 1px solid var(--pb-color-card-stroke);
+  border-radius: var(--pb-radius-control);
+  background: var(--pb-color-layer);
+  box-shadow: var(--pb-shadow-flyout);
+}
+
+.pb-search__chip {
+  padding: 2px 5px;
+  border: 1px solid var(--pb-color-card-stroke);
+  border-radius: var(--pb-radius-control);
+  background: var(--pb-color-card);
+  color: var(--pb-color-text-primary);
+  font: var(--pb-font-caption);
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.pb-search__chip:hover,
+.pb-search__chip[aria-pressed='true'] {
+  background: var(--pb-color-row-selected);
+}
+
+/* Keep search inside the toolbar: focusing an overflowing input scrolls the entire app sideways.
+   Compact secondary commands retain their accessible names and shortcut tooltips. */
+@media (max-width: 900px) {
+  .pb-commandbar .pb-button--subtle:not(:has(> [data-icon="copy"])) > .pb-button__label {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+}
+
+/* ------------------------------------------------------------------ body */
+
+.pb-app__body {
+  flex: 1 1 auto;
+  min-height: 0;
+  display: flex;
+  align-items: stretch;
+  background-color: var(--pb-color-card);
+}
+
+.pb-app__nav {
+  flex: none;
+  width: var(--pb-nav-width, 200px);
+  min-width: 0;
+  overflow: hidden;
+  background-color: var(--pb-color-card-secondary);
+}
+
+.pb-app__table {
+  position: relative;
+  flex: 1 1 auto;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.pb-app__pane {
+  flex: none;
+  width: var(--pb-pane-width, 440px);
+  min-width: 0;
+  overflow: hidden;
+}
+
+/* Splitters double as the pane borders. */
+.pb-app__body > .pb-splitter {
+  background-color: var(--pb-color-card-stroke);
+}
+
+.pb-app__state {
+  flex: 1 1 auto;
+  min-height: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  background-color: var(--pb-color-card);
+}
+
+.pb-app__error {
+  width: min(520px, 100%);
+}
+
+.pb-app__status {
+  flex: none;
+  padding: 6px 8px;
+  border-bottom: 1px solid var(--pb-color-layer-stroke);
+  background-color: var(--pb-color-layer);
+}
+
+.pb-status-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+/* -------------------------------------------------------------- nav tree */
+
+.pb-nav {
+  height: 100%;
+  overflow-x: hidden;
+  overflow-y: auto;
+}
+
+.pb-nav__tree {
+  display: flex;
+  flex-direction: column;
+  padding: 6px 4px;
+}
+
+.pb-nav__item {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  height: var(--pb-nav-row-height);
+  padding: 0 8px 0 10px;
+  border-radius: var(--pb-radius-control);
+  color: var(--pb-color-text-primary);
+}
+
+.pb-nav__item:hover,
+.pb-nav__tag:hover,
+.pb-nav__section:hover {
+  background-color: var(--pb-color-row-hover);
+}
+
+.pb-nav__item[aria-selected='true'] {
+  background-color: var(--pb-color-row-selected-inactive);
+  font-weight: var(--pb-font-weight-strong);
+}
+
+.pb-nav__tree:focus-within .pb-nav__item[aria-selected='true'] {
+  background-color: var(--pb-color-row-selected);
+}
+
+/* The Fluent selection pill. */
+.pb-nav__item[aria-selected='true']::before {
+  content: '';
+  position: absolute;
+  left: 2px;
+  top: 7px;
+  bottom: 7px;
+  width: 3px;
+  border-radius: 2px;
+  background-color: var(--pb-color-accent);
+}
+
+.pb-nav [role='treeitem']:focus-visible {
+  outline: var(--pb-focus-width) solid var(--pb-color-focus-outer);
+  outline-offset: calc(-1 * var(--pb-focus-width));
+}
+
+.pb-nav__icon {
+  flex: none;
+  color: var(--pb-color-text-secondary);
+}
+
+.pb-nav__item[aria-selected='true'] .pb-nav__icon {
+  color: var(--pb-color-accent-text);
+}
+
+.pb-nav__label {
+  flex: 1 1 auto;
+  min-width: 0;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.pb-nav__count {
+  flex: none;
+  color: var(--pb-color-text-secondary);
+  font-weight: var(--pb-font-weight-regular);
+  font-variant-numeric: tabular-nums;
+}
+
+.pb-nav__item--category {
+  padding-left: 18px;
+}
+
+.pb-nav__bar {
+  position: absolute;
+  left: 8px;
+  top: 8px;
+  bottom: 8px;
+  width: 3px;
+  border-radius: 1px;
+}
+
+.pb-nav__item--category[aria-selected='true'] .pb-nav__bar {
+  visibility: hidden;
+}
+
+.pb-nav__divider {
+  height: 1px;
+  margin: 6px 6px;
+  background-color: var(--pb-color-card-stroke);
+}
+
+.pb-nav__section-row {
+  display: flex;
+  align-items: center;
+}
+
+.pb-nav__section {
+  flex: 1 1 auto;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  height: 24px;
+  padding: 0 6px;
+  border-radius: var(--pb-radius-control);
+  color: var(--pb-color-text-secondary);
+  font: var(--pb-font-caption);
+  font-weight: var(--pb-font-weight-strong);
+}
+
+.pb-nav__add {
+  flex: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 22px;
+  margin-right: 2px;
+  padding: 0;
+  border: 0;
+  border-radius: var(--pb-radius-control);
+  background: transparent;
+  color: var(--pb-color-text-secondary);
+}
+
+.pb-nav__add:hover {
+  background-color: var(--pb-color-subtle-hover);
+  color: var(--pb-color-text-primary);
+}
+
+.pb-nav__group {
+  display: flex;
+  flex-direction: column;
+}
+
+.pb-nav__group--tags {
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 4px;
+  padding: 2px 6px 6px 10px;
+}
+
+.pb-nav__more {
+  height: 20px;
+  padding: 0 4px;
+  border: 0;
+  background: transparent;
+  color: var(--pb-color-accent-text);
+  font: var(--pb-font-caption);
+  cursor: pointer;
+}
+
+.pb-nav__more:hover {
+  text-decoration: underline;
+}
+
+.pb-nav__tag {
+  display: inline-flex;
+  align-items: center;
+  max-width: 100%;
+  height: 20px;
+  padding: 0 7px;
+  overflow: hidden;
+  border-radius: 3px;
+  background-color: var(--pb-color-tag-fill);
+  color: var(--pb-color-tag-text);
+  font: var(--pb-font-caption);
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.pb-nav__tag[aria-selected='true'] {
+  background-color: var(--pb-color-row-selected);
+  box-shadow: inset 0 0 0 1px var(--pb-color-row-selected-stroke);
+  color: var(--pb-color-text-primary);
+}
+
+.pb-nav__empty {
+  color: var(--pb-color-text-secondary);
+  font: var(--pb-font-caption);
+}
+
+/* ------------------------------------------------------------ status bar */
+
+.pb-statusbar {
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  height: 24px;
+  padding: 0 10px;
+  overflow: hidden;
+  border-top: 1px solid var(--pb-color-layer-stroke);
+  background-color: var(--pb-color-layer);
+  color: var(--pb-color-text-secondary);
+  font: var(--pb-font-caption);
+  white-space: nowrap;
+}
+
+.pb-statusbar__item {
+  flex: none;
+}
+
+.pb-statusbar__item--shrink {
+  flex: 0 1 auto;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.pb-statusbar__item--error {
+  padding: 0 2px;
+  border: 0;
+  border-radius: 2px;
+  background: transparent;
+  font: inherit;
+  color: var(--pb-color-critical);
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+@media (max-width: 900px) {
+  .pb-statusbar--shortcut-error .pb-statusbar__item--error { order: -1; }
+  .pb-statusbar--shortcut-error .pb-statusbar__item:not(.pb-statusbar__item--error) {
+    min-width: 0;
+    flex-shrink: 1;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+}
+
+.pb-statusbar__spacer {
+  flex: 1 1 auto;
+}
+
+/* ---------------------------------------------------------- help dialogs */
+
+.pb-start-guide {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.pb-start-guide p {
+  margin: 0;
+}
+
+.pb-help {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 4px 20px;
+}
+
+.pb-help__title {
+  margin: 0 0 4px;
+  font: var(--pb-font-body-strong);
+}
+
+.pb-help__list {
+  margin: 0;
+}
+
+.pb-help__row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  min-height: 24px;
+}
+
+.pb-help__row dd {
+  margin: 0;
+}
+
+.pb-help__group--quick {
+  grid-column: 1 / -1;
+  margin-bottom: 8px;
+}
+
+.pb-help__note {
+  margin: 0 0 4px;
+  color: var(--pb-color-text-secondary);
+}
+
+.pb-help__about {
+  margin: 0;
+}
+
+/* ---------------------------------------------------------- global toast */
+
+.pb-global-toast {
+  position: absolute;
+  left: 50%;
+  bottom: 16px;
+  /* Above dialogs (--pb-z-dialog 1000) so results of actions started in a dialog show; below menus. */
+  z-index: 1050;
+  width: min(480px, calc(100% - 32px));
+  transform: translateX(-50%);
+  pointer-events: none;
+}
+
+.pb-global-toast__bar {
+  border-radius: var(--pb-radius-control);
+  box-shadow: var(--pb-shadow-flyout);
+  pointer-events: auto;
+  animation: pb-shell-toast-in var(--pb-duration-normal) var(--pb-ease-decelerate) both;
+}
+
+@keyframes pb-shell-toast-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+}

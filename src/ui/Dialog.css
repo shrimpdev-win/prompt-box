@@ -1,0 +1,114 @@
+/* Dialog: dense modal (6px radius, 16px padding, 14px title, footer band with right-aligned buttons). */
+.pb-dialog-layer--workspace { padding: 0 !important; }
+.pb-dialog-layer--workspace > .pb-dialog { width: 100% !important; height: 100%; border-radius: 0; box-shadow: none; }
+/*
+ * The layer and its smoke start --pb-dialog-inset-top below the top of the
+ * window: the app shell sets it to its title-bar height, so the window can
+ * still be dragged, minimised, maximised and closed while a dialog is open.
+ */
+.pb-dialog-layer {
+  position: fixed;
+  inset: 0;
+  top: var(--pb-dialog-inset-top, 0px);
+  z-index: var(--pb-z-dialog);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  color: var(--pb-color-text-primary);
+  font: var(--pb-font-body);
+}
+
+.pb-dialog-smoke {
+  position: absolute;
+  inset: 0;
+  background-color: var(--pb-color-smoke);
+  animation: pb-dialog-fade var(--pb-duration-faster) linear;
+}
+
+.pb-dialog {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-width: min(320px, 100%);
+  max-width: 100%;
+  max-height: 100%;
+  overflow: hidden;
+  border: 1px solid var(--pb-color-dialog-stroke);
+  border-radius: var(--pb-radius-overlay);
+  background-color: var(--pb-color-dialog);
+  box-shadow: var(--pb-shadow-dialog);
+  animation: pb-dialog-in var(--pb-duration-normal) var(--pb-ease-decelerate);
+}
+
+.pb-dialog:focus,
+.pb-dialog:focus-visible {
+  outline: none;
+  box-shadow: var(--pb-shadow-dialog);
+}
+
+.pb-dialog__body {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  gap: 10px;
+  min-height: 0;
+  padding: 0 16px 16px;
+  overflow-y: auto;
+}
+
+.pb-dialog__header {
+  display: flex;
+  flex: none;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 16px 10px;
+}
+
+.pb-dialog__close {
+  flex: none;
+}
+
+.pb-dialog__title {
+  flex: 1;
+  min-width: 0;
+  margin: 0;
+  font: var(--pb-font-subtitle);
+  overflow-wrap: anywhere;
+}
+
+.pb-dialog__content {
+  min-width: 0;
+}
+
+.pb-dialog__footer {
+  display: flex;
+  flex: none;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 6px;
+  padding: 10px 16px;
+  border-top: 1px solid var(--pb-color-card-stroke);
+  background-color: var(--pb-color-dialog-footer);
+}
+
+.pb-dialog__footer .pb-button {
+  min-width: 80px;
+}
+
+@keyframes pb-dialog-in {
+  from {
+    opacity: 0;
+    transform: scale(1.02);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes pb-dialog-fade {
+  from {
+    opacity: 0;
+  }
+}

@@ -1,0 +1,27 @@
+.pb-checkbox {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+  color: var(--pb-color-text-tertiary);
+  font: var(--pb-font-body);
+}
+
+.pb-checkbox__input {
+  flex: none;
+  width: 13px;
+  height: 13px;
+  margin: 0;
+  accent-color: var(--pb-color-accent);
+}
+
+.pb-checkbox__label {
+  min-width: 0;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.pb-checkbox--disabled {
+  color: var(--pb-color-text-disabled);
+}

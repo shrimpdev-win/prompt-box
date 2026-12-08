@@ -1,0 +1,96 @@
+/* InfoBar: compact status bar (8px 10px, 4px radius, 14px icon) for every severity. */
+.pb-infobar {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  min-width: 0;
+  padding: 6px 10px;
+  border: 1px solid var(--pb-color-card-stroke);
+  border-radius: var(--pb-radius-control);
+  background-color: var(--pb-color-informational-bg);
+  color: var(--pb-color-text-primary);
+  font: var(--pb-font-body);
+}
+
+.pb-infobar--closable {
+  padding-right: 4px;
+}
+
+.pb-infobar--success {
+  background-color: var(--pb-color-success-bg);
+}
+
+.pb-infobar--caution {
+  background-color: var(--pb-color-caution-bg);
+}
+
+.pb-infobar--critical {
+  background-color: var(--pb-color-critical-bg);
+}
+
+/* Centred on the first 16px line. */
+.pb-infobar__icon {
+  margin-top: 1px;
+  color: var(--pb-color-informational);
+}
+
+.pb-infobar--success .pb-infobar__icon {
+  color: var(--pb-color-success);
+}
+
+.pb-infobar--caution .pb-infobar__icon {
+  color: var(--pb-color-caution);
+}
+
+.pb-infobar--critical .pb-infobar__icon {
+  color: var(--pb-color-critical);
+}
+
+.pb-infobar__text {
+  flex: 1 1 auto;
+  min-width: 0;
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.pb-infobar__title {
+  font-weight: 600;
+}
+
+/* Negative margins keep a 22–28px button from growing the 16px line. */
+.pb-infobar__action {
+  display: flex;
+  align-items: center;
+  flex: none;
+  align-self: center;
+  margin: -4px 0;
+}
+
+.pb-infobar__close {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  width: var(--pb-compact-target-size);
+  height: var(--pb-compact-target-size);
+  margin: -5px 0;
+  padding: 0;
+  border: 0;
+  border-radius: var(--pb-radius-control);
+  background: transparent;
+  color: var(--pb-color-text-primary);
+}
+
+.pb-infobar__action button {
+  min-width: var(--pb-compact-target-size);
+  min-height: var(--pb-compact-target-size);
+}
+
+.pb-infobar__close:hover {
+  background-color: var(--pb-color-subtle-hover);
+}
+
+.pb-infobar__close:active {
+  background-color: var(--pb-color-subtle-pressed);
+  color: var(--pb-color-text-secondary);
+}

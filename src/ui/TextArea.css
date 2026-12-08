@@ -1,0 +1,54 @@
+/* TextArea: multi-line input (6px 8px padding, hairline stroke, darker bottom edge). */
+.pb-textarea {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  min-height: var(--pb-control-height);
+  margin: 0;
+  padding: 5px 8px;
+  border: 1px solid var(--pb-color-input-stroke);
+  border-bottom-color: var(--pb-color-input-stroke-bottom);
+  border-radius: var(--pb-radius-control);
+  outline: none;
+  background-color: var(--pb-color-input-fill);
+  color: var(--pb-color-text-primary);
+  font: var(--pb-font-body);
+  resize: none;
+  transition: background-color var(--pb-duration-faster) linear;
+}
+
+.pb-textarea--mono {
+  font: var(--pb-font-code);
+}
+
+.pb-textarea:hover:not(:focus):not(:disabled) {
+  background-color: var(--pb-color-input-fill-hover);
+}
+
+.pb-textarea:focus,
+.pb-textarea:focus-visible {
+  border-bottom-color: var(--pb-color-input-focus);
+  outline: none;
+  background-color: var(--pb-color-input-fill-focus);
+  box-shadow: inset 0 -1px 0 var(--pb-color-input-focus);
+}
+
+.pb-textarea--invalid:not(:focus) {
+  border-bottom-color: var(--pb-color-critical);
+  box-shadow: inset 0 -1px 0 var(--pb-color-critical);
+}
+
+.pb-textarea:disabled {
+  border-color: var(--pb-color-input-stroke);
+  background-color: var(--pb-color-input-fill-disabled);
+  color: var(--pb-color-text-disabled);
+}
+
+.pb-textarea::placeholder {
+  color: var(--pb-color-text-secondary);
+  opacity: 1;
+}
+
+.pb-textarea:disabled::placeholder {
+  color: var(--pb-color-text-disabled);
+}

@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="description" content="Save, organize, and reuse AI prompts with PromptBox." />
+    <link rel="icon" type="image/svg+xml" href="/src-tauri/icons/app-icon.svg" />
+    <title>PromptBox</title>
+    <style>
+      /* Window colour before the styles load (matches the Tauri window background). */
+      html { background: #eef1f7; }
+      @media (prefers-color-scheme: dark) { html:not([data-theme='light']) { background: #202020; } }
+      html[data-theme='dark'] { background: #202020; }
+      /* Auxiliary windows share a layer surface on their first paint. */
+      html:is([data-window='quick'], [data-window='dock']) { background: #f9f9f9; }
+      @media (prefers-color-scheme: dark) { html:is([data-window='quick'], [data-window='dock']):not([data-theme='light']) { background: #272727; } }
+      html:is([data-window='quick'], [data-window='dock'])[data-theme='dark'] { background: #272727; }
+    </style>
+    <script>
+      // Set the surface before the app bundle initializes the window.
+      try {
+        var label = window.__TAURI_INTERNALS__ && window.__TAURI_INTERNALS__.metadata.currentWindow.label;
+        var kind = label || new URLSearchParams(location.search).get('window');
+        if (kind === 'quick' || kind === 'dock') {
+          document.documentElement.setAttribute('data-window', kind);
+        }
+      } catch (e) {}
+    </script>
+  </head>
+
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

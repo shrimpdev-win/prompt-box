@@ -1,0 +1,217 @@
+/* Reading pane (docs/design/desktop-v2/Main.dc.html: aside "미리보기와 채우기"). */
+.pb-pane {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  min-height: 0;
+  height: 100%;
+  background-color: var(--pb-color-card-secondary);
+  color: var(--pb-color-text-primary);
+  /* Korean wraps between words, not syllables (long tokens still break: overflow-wrap). */
+  word-break: keep-all;
+}
+
+.pb-pane__header {
+  flex: none;
+  max-height: 40%;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 12px 14px 8px;
+  border-bottom: 1px solid var(--pb-color-card-stroke);
+}
+
+.pb-pane__title-row {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  min-width: 0;
+}
+
+.pb-pane__title {
+  min-width: 0;
+  margin: 0 2px 0 0;
+  overflow: hidden;
+  font: var(--pb-font-title);
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.pb-pane__edit {
+  margin-left: auto;
+}
+
+.pb-pane__meta {
+  overflow: hidden;
+  color: var(--pb-color-text-secondary);
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.pb-pane__tabs {
+  padding: 0 10px;
+  border-bottom: 1px solid var(--pb-color-card-stroke);
+}
+
+.pb-pane__body {
+  flex: 1 1 auto;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 14px;
+  overflow-y: auto;
+}
+
+/* The panel is focusable (APG tabpanel); its ring sits inside so the scroll box never clips it. */
+.pb-pane__body:focus-visible {
+  outline-offset: -2px;
+  box-shadow: none;
+}
+
+.pb-pane__body > .pb-template-preview:only-child {
+  flex: 1 1 auto;
+}
+
+.pb-pane__form-actions {
+  display: flex;
+  flex: none;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 12px;
+}
+
+.pb-pane__form-actions > :last-child {
+  margin-inline-start: auto;
+}
+
+.pb-pane__badge {
+  padding: 2px 6px;
+  border-radius: var(--pb-radius-control);
+  background: var(--pb-color-accent-tint);
+  color: var(--pb-color-text-primary);
+  font: var(--pb-font-caption);
+  font-variant-numeric: tabular-nums;
+}
+
+.pb-pane__preview { flex: none; min-width: 0; }
+.pb-pane__preview summary { cursor: pointer; padding: 6px 0; color: var(--pb-color-text-secondary); }
+.pb-pane__preview[open] summary { margin-bottom: 6px; }
+
+.pb-pane__hint {
+  margin: 0;
+  color: var(--pb-color-text-secondary);
+}
+
+.pb-pane__warning {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  margin: 0;
+  color: var(--pb-color-caution);
+}
+
+.pb-pane__warning .pb-pane__missing-chip {
+  min-height: 26px;
+  height: auto;
+  max-width: 100%;
+  border-radius: 12px;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+.pb-pane__result-counts {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 10px;
+}
+
+.pb-pane__result {
+  flex: 1 1 auto;
+  min-height: 80px;
+  margin: 0;
+  padding: 8px 10px;
+  overflow: auto;
+  border: 1px solid var(--pb-color-card-stroke);
+  border-radius: var(--pb-radius-control);
+  background-color: var(--pb-color-card);
+  color: var(--pb-color-text-primary);
+  font: var(--pb-font-code);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.pb-pane__result-toggle { align-self: flex-start; }
+.pb-pane__markdown { font: inherit; white-space: normal; }
+.pb-pane__markdown p, .pb-pane__markdown pre { white-space: pre-wrap; }
+.pb-pane__markdown > :first-child { margin-block-start: 0; }
+.pb-pane__markdown > :last-child { margin-block-end: 0; }
+
+.pb-pane__toast {
+  flex: none;
+  padding: 0 14px 8px;
+}
+
+.pb-pane__footer {
+  flex: none;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 14px;
+  border-top: 1px solid var(--pb-color-card-stroke);
+}
+
+.pb-pane__shortcut {
+  color: var(--pb-color-text-secondary);
+}
+
+.pb-pane__hide {
+  flex-shrink: 0;
+  margin-left: auto;
+}
+
+.pb-pane--empty {
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  text-align: center;
+}
+
+.pb-pane__empty-text {
+  margin: 0;
+  color: var(--pb-color-text-secondary);
+}
+
+.pb-prompt-overview {
+  display: flex;
+  flex: none;
+  flex-direction: column;
+  gap: 18px;
+  min-width: 0;
+  line-height: 1.65;
+  overflow-wrap: anywhere;
+}
+.pb-prompt-overview h3 { margin: 0 0 5px; font-size: 13px; }
+.pb-prompt-overview p { margin: 0; white-space: pre-wrap; }
+.pb-prompt-overview__inputs { margin: 0; }
+.pb-prompt-overview__inputs > div + div { margin-top: 10px; }
+.pb-prompt-overview__inputs dt { font-weight: var(--pb-font-weight-strong); }
+.pb-prompt-overview__inputs dd { margin: 2px 0 0; color: var(--pb-color-text-secondary); }
+.pb-catalog-guide { overflow-wrap: anywhere; line-height: 1.65; }
+.pb-catalog-guide summary { cursor: pointer; }
+.pb-catalog-guide p { margin: 0 0 10px; }
+.pb-catalog-guide h3 { font-size: 13px; margin: 16px 0 4px; }
+.pb-catalog-guide ul { margin: 0; padding-left: 20px; }
+.pb-catalog-guide li + li { margin-top: 6px; }
+.pb-catalog-guide__phase { color: var(--pb-color-text-secondary); }
+.pb-catalog-guide__navigation { display: flex; flex-direction: column; gap: 6px; }
+.pb-catalog-guide__navigation select {
+  width: 100%; min-width: 0; padding: 6px; border-radius: var(--pb-radius-control);
+  border: 1px solid var(--pb-color-card-stroke); background: var(--pb-color-card); color: var(--pb-color-text-primary);
+  font: inherit;
+}
+.pb-catalog-guide__buttons { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; }

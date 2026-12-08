@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "categories": [
+    {
+      "id": "cat-writing",
+      "name": "글쓰기",
+      "icon": "pen",
+      "order": 0
+    },
+    {
+      "id": "cat-coding",
+      "name": "코딩",
+      "icon": "code",
+      "order": 1
+    },
+    {
+      "id": "cat-translate",
+      "name": "번역",
+      "icon": "translate",
+      "order": 2
+    },
+    {
+      "id": "cat-summary",
+      "name": "요약·정리",
+      "icon": "list",
+      "order": 3
+    },
+    {
+      "id": "cat-work",
+      "name": "업무·메일",
+      "icon": "mail",
+      "order": 4
+    },
+    {
+      "id": "cat-study",
+      "name": "학습",
+      "icon": "book",
+      "order": 5
+    },
+    {
+      "id": "cat-marketing",
+      "name": "마케팅",
+      "icon": "megaphone",
+      "order": 6
+    },
+    {
+      "id": "cat-image",
+      "name": "이미지 생성",
+      "icon": "image",
+      "order": 7
+    }
+  ],
+  "prompts": [
+    {
+      "id": "p-polish-writing",
+      "title": "문장 다듬기",
+      "description": "뜻은 그대로, 읽기 쉽게 고치고 이유까지",
+      "usageNote": "메일·보고서·게시글을 보내거나 올리기 전에 한 번 더 손볼 때",
+      "categoryId": "cat-writing",
+      "tags": [
+        "교정",
+        "윤문",
+        "맞춤법"
+      ],
+      "template": "너는 꼼꼼한 한국어 편집자야. 아래 글을 {{톤}} 톤으로 다듬어줘.\n- 원래 뜻과 정보는 그대로 두기\n- 맞춤법·띄어쓰기·문법 오류 바로잡기\n- 길게 늘어지는 문장은 나누고, 중복 표현과 번역투는 덜어내기\n\n출력 형식:\n1. 다듬은 글 전체\n2. 주요 수정 사항 3~5개 (원문 → 수정, 이유 한 줄)\n\n원문:\n{{원문}}",
+      "variables": [
+        {
+          "name": "톤",
+          "kind": "select",
+          "options": [
+            "자연스러운",
+            "격식 있는",
+            "부드러운",
+            "간결한",
+            "원문과 같은"
+          ],
+          "defaultValue": "자연스러운",
+          "description": ""
+        },
+        {
+          "name": "원문",
+          "kind": "multiline",
+          "options": [],
+          "defaultValue": "",
+          "description": "다듬을 글을 붙여넣으세요"
+        }
+      ],
+      "favorite": true,
+      "useCount": 0,
+      "lastUsedAt": null,
+      "createdAt": 0,
+      "updatedAt": 0
+    }
+  ],
+  "settings": {
+    "theme": "system",
+    "globalShortcut": "CommandOrControl+Shift+Space",
+    "closeToTray": true
+  }
+}

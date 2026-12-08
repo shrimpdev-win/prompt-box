@@ -1,0 +1,143 @@
+/* Shell dialogs: settings, category create/edit, category delete. */
+
+.pb-dialog-text {
+  margin: 0;
+}
+
+/* ---------------------------------------------------------------- settings */
+
+.pb-settings {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.pb-settings__section {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.pb-settings__heading {
+  margin: 0;
+  font: var(--pb-font-body-strong);
+}
+
+.pb-settings__text,
+.pb-settings__caption {
+  margin: 0;
+  color: var(--pb-color-text-secondary);
+  font: var(--pb-font-caption);
+}
+
+.pb-settings__caption {
+  overflow-wrap: anywhere;
+}
+
+/* Shortcut box (with its hint / error), then 적용 · 취소 · 기본값으로. */
+.pb-settings__shortcut {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+/* A recorded combination waiting for 적용. */
+.pb-settings__shortcut input[data-pending='true'] {
+  color: var(--pb-color-accent-text);
+  font-weight: var(--pb-font-weight-strong);
+}
+
+.pb-settings__shortcut-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.pb-settings__buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.pb-settings__about {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0;
+  padding-top: 12px;
+  border-top: 1px solid var(--pb-color-divider);
+  color: var(--pb-color-text-secondary);
+  font: var(--pb-font-caption);
+}
+
+/* ---------------------------------------------------------------- category */
+
+.pb-category-fields {
+  border: 0;
+  margin: 0;
+  padding: 0;
+  min-width: 0;
+}
+
+.pb-category-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.pb-category-form__icons {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.pb-category-form__label {
+  color: var(--pb-color-text-primary);
+  font: var(--pb-font-body);
+}
+
+.pb-icon-picker {
+  display: grid;
+  grid-template-columns: repeat(8, 28px);
+  gap: 4px;
+}
+
+.pb-icon-picker__item {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  margin: 0;
+  padding: 0;
+  border: 1px solid transparent;
+  border-radius: var(--pb-radius-control);
+  background-color: transparent;
+  color: var(--pb-color-text-primary);
+  transition:
+    background-color var(--pb-duration-faster) linear,
+    border-color var(--pb-duration-faster) linear,
+    color var(--pb-duration-faster) linear;
+}
+
+.pb-icon-picker__item:hover {
+  background-color: var(--pb-color-subtle-hover);
+}
+
+.pb-icon-picker__item:active {
+  background-color: var(--pb-color-subtle-pressed);
+}
+
+.pb-icon-picker__item[aria-pressed='true'] {
+  border-color: var(--pb-color-accent);
+  background-color: var(--pb-color-accent-tint);
+  color: var(--pb-color-accent-text);
+}
+
+/* ------------------------------------------------------------------ delete */
+
+.pb-delete-category {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}

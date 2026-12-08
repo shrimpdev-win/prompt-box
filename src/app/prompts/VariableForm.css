@@ -1,0 +1,22 @@
+/* Full-width controls: long project input labels must stay readable in narrow panes. */
+.pb-variable-form {
+  display: flex;
+  flex-direction: column;
+  flex: none;
+  gap: 14px;
+  min-width: 0;
+}
+
+.pb-variable-form__field {
+  min-width: 0;
+}
+
+.pb-variable-form__field .pb-field__label {
+  white-space: normal;
+  overflow-wrap: anywhere;
+  font-weight: var(--pb-font-weight-strong);
+}
+
+.pb-variable-form__field .pb-field__label-row { align-items: flex-start; }
+.pb-variable-form__field .pb-field__label-row .pb-field__label { padding-top: 3px; }
+.pb-variable-form__field .pb-textarea { line-height: 1.6; scroll-margin-block-start: 56px; }

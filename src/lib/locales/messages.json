@@ -1,0 +1,3597 @@
+{
+  "창 닫기 요청을 다시 연결하고 있어요.": [
+    "Reconnecting the window close handler.",
+    "正在重新连接窗口关闭事件。",
+    "ウィンドウを閉じる操作を再接続しています。"
+  ],
+  "편집기에서 저장하거나 취소를 눌러 닫을 수 있어요.": [
+    "Choose Save or Cancel in the editor to close it.",
+    "在编辑器中点击保存或取消即可关闭。",
+    "エディターで「保存」または「キャンセル」を押すと閉じられます。"
+  ],
+  "이름 변경을 적용하거나 취소한 뒤 저장하세요.": [
+    "Apply or cancel the rename before saving.",
+    "请先应用或取消重命名，然后保存。",
+    "名前の変更を適用またはキャンセルしてから保存してください。"
+  ],
+  "이전 라이브러리의 입력값을 지우지 못했어요. 새 라이브러리에는 사용되지 않으며 정리를 다시 시도해요.": [
+    "Could not remove inputs from the previous library. PromptBox will keep them out of the new library and retry cleanup.",
+    "无法清除旧资料库的输入。这些值不会用于新资料库，PromptBox 将重试清理。",
+    "以前のライブラリの入力値を消去できませんでした。新しいライブラリには使わず、消去を再試行します。"
+  ],
+  "최신 입력값을 확인할 수 없어 되돌리기를 취소했어요.": [
+    "Undo was canceled because the latest inputs could not be read.",
+    "无法读取最新输入，已取消撤销。",
+    "最新の入力値を確認できなかったため、元に戻す操作を取り消しました。"
+  ],
+  "초기화한 뒤 입력값이 바뀌어 되돌리기를 취소했어요.": [
+    "The inputs changed after the reset, so undo was canceled.",
+    "重置后输入值已更改，已取消撤销。",
+    "リセット後に入力値が変更されたため、元に戻す操作を取り消しました。"
+  ],
+  "빠른 호출 검색창에서 Enter를 누르면 첫 번째 빈 변수로 이동해요.": [
+    "In Quick search, Enter moves to the first empty variable.",
+    "在快速调用搜索框中按 Enter 会跳到第一个空白变量。",
+    "クイック呼び出しの検索欄で Enter を押すと、最初の空の変数に移動します。"
+  ],
+  "변수를 모두 채웠다면 대상 창에 붙여넣어요. 대상 창이 없으면 복사하고 빠른 호출을 닫아요.": [
+    "Once all variables are filled, Enter pastes into the target window. If there is no target, it copies the text and closes Quick.",
+    "填完所有变量后，按 Enter 会粘贴到目标窗口。如果没有目标窗口，则会复制文本并关闭快速调用。",
+    "すべての変数を入力したら、Enter で対象のウィンドウに貼り付けます。対象がない場合はコピーしてクイック呼び出しを閉じます。"
+  ],
+  "변수를 모두 채웠다면 클립보드에 복사하고 빠른 호출을 닫아요.": [
+    "Once all variables are filled, Enter copies the text to the clipboard and closes Quick.",
+    "填完所有变量后，按 Enter 会复制到剪贴板并关闭快速调用。",
+    "すべての変数を入力したら、Enter でクリップボードにコピーしてクイック呼び出しを閉じます。"
+  ],
+  "검색창에서 Ctrl+Enter를 누르면 빈 값 그대로 실행할 수 있어요.": [
+    "Press Ctrl+Enter in the search box to continue with empty variables.",
+    "在搜索框中按 Ctrl+Enter 可保留空变量继续执行。",
+    "検索欄で Ctrl+Enter を押すと、変数を空にしたまま実行できます。"
+  ],
+  "변수를 모두 채운 뒤 ‘복사만’을 누르거나, 선택한 텍스트가 없을 때 Ctrl+C를 눌러 복사할 수 있어요.": [
+    "After filling all variables, choose “Copy only” or press Ctrl+C with no text selected to copy.",
+    "填完变量后，可选择“仅复制”，或在未选中文本时按 Ctrl+C 复制。",
+    "すべての変数を入力したら、「コピーのみ」を選ぶか、テキストを選択していない状態で Ctrl+C を押してコピーできます。"
+  ],
+  "저장 위치와 파일 상태를 확인한 뒤 다시 시도해 주세요.": [
+    "Check the save location and the file, then try again.",
+    "请检查保存位置和文件状态后重试。",
+    "保存先とファイルの状態を確認してからやり直してください。"
+  ],
+  "라이브러리 복구 기록을 읽을 수 없어요.": [
+    "Could not read the library recovery log.",
+    "无法读取资料库恢复记录。",
+    "ライブラリの復旧記録を読み取れません。"
+  ],
+  "라이브러리 복구 상태를 확인할 수 없어요.": [
+    "Could not check the library recovery status.",
+    "无法检查资料库恢复状态。",
+    "ライブラリの復旧状態を確認できません。"
+  ],
+  "저장 작업이 중단됐어요. 다시 시도해 주세요.": [
+    "Saving was interrupted. Try again.",
+    "保存已中断。请重试。",
+    "保存処理が中断されました。もう一度お試しください。"
+  ],
+  "Windows 시작 설정을 사용할 수 없어요.": [
+    "Windows startup settings are unavailable.",
+    "无法使用 Windows 启动设置。",
+    "Windows のスタートアップ設定を使用できません。"
+  ],
+  "변수이름": [
+    "variableName",
+    "变量名",
+    "変数名"
+  ],
+  "{0} (삭제된 선택지)": [
+    "{0} (removed choice)",
+    "{0}（已删除的选项）",
+    "{0}（削除された選択肢）"
+  ],
+  "새 변수 이름": [
+    "New variable name",
+    "新变量名",
+    "新しい変数名"
+  ],
+  "프롬프트 본문(템플릿)": [
+    "Prompt body (template)",
+    "提示词正文（模板）",
+    "プロンプト本文（テンプレート）"
+  ],
+  "다른 변수와 겹치지 않는 유효한 이름을 입력하세요.": [
+    "Enter a valid name that differs from the other variable names.",
+    "请输入有效且与其他变量不同的名称。",
+    "他の変数と重複しない有効な名前を入力してください。"
+  ],
+  "「{0}」에 합치고 나머지 {1}개를 삭제해요. 합치기 직전의 첫 항목은 기록에서 확인할 수 있어요.": [
+    "Merge into “{0}” and delete the other {1} items. The first item’s version from before the merge will be available in its history.",
+    "合并到“{0}”并删除其余 {1} 项。可在历史记录中查看第一项合并前的版本。",
+    "「{0}」に統合し、残り {1} 件を削除します。最初の項目の統合直前の内容は履歴で確認できます。"
+  ],
+  "파일 이름이 없어요.": [
+    "The file name is missing.",
+    "缺少文件名。",
+    "ファイル名がありません。"
+  ],
+  "이전 버전 기록을 초기화하지 못했어요.": [
+    "Could not clear version history.",
+    "无法清空版本历史记录。",
+    "バージョン履歴を消去できませんでした。"
+  ],
+  "선택지는 200개까지 넣을 수 있어요.": [
+    "You can add up to 200 choices.",
+    "最多可添加 200 个选项。",
+    "選択肢は 200 個まで追加できます。"
+  ],
+  "복원할 자동 백업 파일이 없어요.": [
+    "No automatic backup is available to restore.",
+    "没有可恢复的自动备份文件。",
+    "復元できる自動バックアップファイルがありません。"
+  ],
+  "변경 사항은 저장했지만 버전 기록을 저장하지 못했어요.": [
+    "Your changes were saved, but version history could not be saved.",
+    "更改已保存，但无法保存版本历史记录。",
+    "変更は保存されましたが、バージョン履歴を保存できませんでした。"
+  ],
+  "관리자 권한 창에는 자동 붙여넣기를 할 수 없어요. 클립보드에 복사해 두었으니 직접 Ctrl+V로 붙여넣어 주세요.": [
+    "Automatic paste is unavailable in windows running as administrator. The text is on the clipboard. Press Ctrl+V to paste it.",
+    "无法自动粘贴到以管理员身份运行的窗口。文本已复制到剪贴板，请按 Ctrl+V 粘贴。",
+    "管理者権限のウィンドウには自動で貼り付けられません。クリップボードにコピーしたので、Ctrl+V で貼り付けてください。"
+  ],
+  "저장 폴더 접근 권한이 없어요. 백신이나 폴더 권한을 확인해 주세요.": [
+    "Access to the save folder was denied. Check your antivirus settings and folder permissions.",
+    "无法访问保存文件夹。请检查防病毒设置和文件夹权限。",
+    "保存先のフォルダーにアクセスできません。ウイルス対策ソフトの設定とフォルダーの権限を確認してください。"
+  ],
+  "다른 프로그램이 파일을 사용 중이에요. 잠시 뒤 다시 시도해 주세요.": [
+    "Another program is using the file. Try again in a moment.",
+    "其他程序正在使用此文件。请稍后重试。",
+    "別のプログラムがファイルを使用しています。しばらくしてからやり直してください。"
+  ],
+  "저장 공간이 부족해요. 디스크 여유 공간을 확보한 뒤 다시 시도해 주세요.": [
+    "There is not enough storage space. Free up disk space and try again.",
+    "存储空间不足。请释放磁盘空间后重试。",
+    "保存先の容量が不足しています。ディスクの空き容量を増やしてからやり直してください。"
+  ],
+  "직전 자동 백업 복원": [
+    "Restore last automatic backup",
+    "恢复上次自动备份",
+    "直前の自動バックアップを復元"
+  ],
+  "버전 기록 비우기": [
+    "Clear version history",
+    "清空版本历史记录",
+    "バージョン履歴を消去"
+  ],
+  "입력 모두 지우기": [
+    "Clear all inputs",
+    "清空所有输入",
+    "入力をすべて消去"
+  ],
+  "되돌리기": [
+    "Undo",
+    "撤销",
+    "元に戻す"
+  ],
+  "빈 값 그대로 복사": [
+    "Copy with empty fields",
+    "保留空值并复制",
+    "空欄のままコピー"
+  ],
+  "빈 값 그대로 붙여넣기": [
+    "Paste with empty fields",
+    "保留空值并粘贴",
+    "空欄のまま貼り付け"
+  ],
+  "변수 넣기": [
+    "Insert variable",
+    "插入变量",
+    "変数を挿入"
+  ],
+  "이름 바꾸기": [
+    "Rename",
+    "重命名",
+    "名前を変更"
+  ],
+  "단축키 끄기": [
+    "Disable shortcut",
+    "停用快捷键",
+    "ショートカットを無効化"
+  ],
+  "추가 설정": [
+    "More settings",
+    "更多设置",
+    "その他の設定"
+  ],
+  "활용 가이드 보기": [
+    "Show usage guide",
+    "查看使用指南",
+    "使い方を表示"
+  ],
+  "마크다운 보기": [
+    "Show Markdown preview",
+    "查看 Markdown 预览",
+    "Markdown プレビューを表示"
+  ],
+  "원문 보기": [
+    "Show source text",
+    "查看原文",
+    "原文を表示"
+  ],
+  "붙여넣을 곳: 없음 · 클립보드에 복사": [
+    "No paste target · Copy to clipboard",
+    "无粘贴目标 · 复制到剪贴板",
+    "貼り付け先なし · クリップボードにコピー"
+  ],
+  "필터 펼치기": [
+    "Show filters",
+    "展开筛选条件",
+    "フィルターを展開"
+  ],
+  "필터 접기": [
+    "Hide filters",
+    "收起筛选条件",
+    "フィルターを折りたたむ"
+  ],
+  "통계 초기화": [
+    "Reset statistics",
+    "重置统计数据",
+    "統計をリセット"
+  ],
+  "변수 있는 프롬프트": [
+    "Prompts with variables",
+    "含变量的提示词",
+    "変数を含むプロンプト"
+  ],
+  "저장하지 않은 단축키 변경이 있어요. 적용하지 않고 닫을까요?": [
+    "You have unsaved shortcut changes. Close without applying them?",
+    "快捷键更改尚未保存。要放弃更改并关闭吗？",
+    "ショートカットの変更が保存されていません。適用せずに閉じますか？"
+  ],
+  "이 영역을 원하는 입력창으로 끌어 놓으세요.": [
+    "Drag this area into the text field you want to fill.",
+    "将此区域拖到要填写的输入框中。",
+    "この領域を入力先の欄にドラッグしてください。"
+  ],
+  "트레이에서 계속 실행 중이에요. 완전히 끝내려면 트레이 아이콘을 우클릭하세요.": [
+    "PromptBox is still running in the system tray. Right-click its tray icon to quit.",
+    "PromptBox 仍在系统托盘中运行。右键单击托盘图标即可退出。",
+    "PromptBox はトレイで実行中です。終了するにはトレイアイコンを右クリックしてください。"
+  ],
+  "저장하지 않고 창을 닫을까요?": [
+    "Close the window without saving?",
+    "放弃保存并关闭窗口吗？",
+    "保存せずにウィンドウを閉じますか？"
+  ],
+  "저장된 버전 기록을 모두 비웠어요.": [
+    "All saved version history was cleared.",
+    "已清空所有已保存的版本历史记录。",
+    "保存済みのバージョン履歴をすべて消去しました。"
+  ],
+  "직전 자동 백업에서 복원했어요.": [
+    "Restored from the last automatic backup.",
+    "已从上次自动备份恢复。",
+    "直前の自動バックアップから復元しました。"
+  ],
+  "다른 창에서 수정한 이력이 있어 복구 초안을 보존했어요.": [
+    "Another window made changes. Your recovery draft was kept.",
+    "其他窗口中有修改，已保留恢复草稿。",
+    "別のウィンドウで変更されたため、復元用の下書きを保持しました。"
+  ],
+  "입력값을 모두 지웠어요": [
+    "All inputs cleared",
+    "已清空所有输入",
+    "入力をすべて消去しました"
+  ],
+  "라이브러리에서 확인": [
+    "View in library",
+    "在资料库中查看",
+    "ライブラリで確認"
+  ],
+  "1개": [
+    "1 item",
+    "1 项",
+    "1 件"
+  ],
+  "검색 필터": [
+    "Search filters",
+    "搜索筛选条件",
+    "検索フィルター"
+  ],
+  "저장하고 닫기": [
+    "Save and close",
+    "保存并关闭",
+    "保存して閉じる"
+  ],
+  "폴더 권한을 확인한 뒤 앱을 다시 실행해 주세요.": [
+    "Check the folder permissions, then restart the app.",
+    "请检查文件夹权限，然后重新启动应用。",
+    "フォルダーの権限を確認してからアプリを再起動してください。"
+  ],
+  "월요일 회의에서 새 안내문을 금요일에 공개하기로 했습니다. 지민은 수요일까지 초안을 작성하고, 유나는 목요일에 검토합니다.": [
+    "At Monday’s meeting, we agreed to publish the new announcement on Friday. Jimin will draft it by Wednesday, and Yuna will review it on Thursday.",
+    "周一的会议决定于周五发布新公告。智敏将在周三前完成初稿，由优娜在周四审阅。",
+    "月曜の会議で、新しいお知らせを金曜に公開することが決まりました。ジミンが水曜までに下書きを作り、ユナが木曜に確認します。"
+  ],
+  "회의에 참석하지 못한 팀원에게 공유합니다.": [
+    "Share with teammates who missed the meeting.",
+    "分享给未能参会的团队成员。",
+    "会議に参加できなかったチームメンバーに共有します。"
+  ],
+  "결정 사항과 담당자별 할 일을 짧은 목록으로 정리합니다.": [
+    "List the decisions and each person’s tasks briefly.",
+    "简要列出决定事项及每位负责人的任务。",
+    "決定事項と担当者ごとのタスクを短いリストにまとめます。"
+  ],
+  "Ctrl, Alt, Shift 중 두 개 이상을 누르거나 Win 키를 포함해 주세요. F1~F24는 수정자 하나로도 쓸 수 있어요.": [
+    "Use at least two of Ctrl, Alt and Shift, or include Win. For F1–F24, one modifier is enough.",
+    "请至少使用 Ctrl、Alt、Shift 中的两个键，或加入 Win 键。F1–F24 只需一个修饰键。",
+    "Ctrl、Alt、Shift のうち 2 つ以上を押すか、Win キーを含めてください。F1～F24 では修飾キー 1 つでも設定できます。"
+  ],
+  "수정하지 않은 기본 예제 {0}개를 새 화면 언어로 바꿀 수 있어요.": [
+    "You can switch {0} unmodified examples to the new display language.",
+    "可以将 {0} 个未经修改的内置示例切换为新的界面语言。",
+    "未編集の標準サンプル {0} 件を新しい表示言語に変更できます。"
+  ],
+  "현재 라이브러리를 직전 자동 백업으로 바꿀까요?": [
+    "Replace the current library with the last automatic backup?",
+    "要用上次自动备份替换当前资料库吗？",
+    "現在のライブラリを直前の自動バックアップで置き換えますか？"
+  ],
+  "모든 프롬프트의 버전 기록을 영구적으로 지울까요?": [
+    "Permanently erase version history for all prompts?",
+    "要永久删除所有提示词的版本历史记录吗？",
+    "すべてのプロンプトのバージョン履歴を完全に消去しますか？"
+  ],
+  "현재 라이브러리 내보내기": [
+    "Export current library",
+    "导出当前资料库",
+    "現在のライブラリをエクスポート"
+  ],
+  "이 브라우저에서는 라이브러리가 읽기 전용이에요. 편집하려면 최신 브라우저에서 localhost로 열어 주세요.": [
+    "The library is read-only in this browser. To edit it, open the app on localhost in a current browser.",
+    "此浏览器中的资料库为只读。要编辑，请使用新版浏览器通过 localhost 打开应用。",
+    "このブラウザーではライブラリは読み取り専用です。編集するには、最新のブラウザーで localhost からアプリを開いてください。"
+  ],
+  "변경 사항은 저장했지만 자동 백업을 갱신하지 못했어요. 설정의 데이터에서 백업을 내보내세요.": [
+    "Your changes were saved, but the automatic backup could not be updated. Export a backup from Data in Settings.",
+    "更改已保存，但自动备份未能更新。请从设置中的“数据”导出备份。",
+    "変更は保存されましたが、自動バックアップを更新できませんでした。設定の「データ」からバックアップをエクスポートしてください。"
+  ],
+  "붙여넣을 창을 찾을 수 없어요.": [
+    "No destination window is available.",
+    "找不到可粘贴的窗口。",
+    "貼り付け先のウィンドウが見つかりません。"
+  ],
+  "붙여넣을 창이 바뀌었어요.": [
+    "The destination window changed.",
+    "粘贴目标窗口已更改。",
+    "貼り付け先のウィンドウが変わりました。"
+  ],
+  "이전 창에 붙여넣지 못했어요.": [
+    "Could not paste into the previous window.",
+    "未能粘贴到上一个窗口。",
+    "直前のウィンドウに貼り付けられませんでした。"
+  ],
+  "화면을 열지 못했어요.": [
+    "This window could not be opened.",
+    "无法打开此窗口。",
+    "このウィンドウを開けませんでした。"
+  ],
+  "사용할 때의 클립보드 글": [
+    "Clipboard text when used",
+    "使用时的剪贴板文本",
+    "使用時のクリップボードのテキスト"
+  ],
+  "오늘 날짜 (YYYY-MM-DD)": [
+    "Today's date (YYYY-MM-DD)",
+    "今天的日期（YYYY-MM-DD）",
+    "今日の日付（YYYY-MM-DD）"
+  ],
+  "날짜와 시각 (YYYY-MM-DD HH:mm)": [
+    "Date and time (YYYY-MM-DD HH:mm)",
+    "日期和时间（YYYY-MM-DD HH:mm）",
+    "日時（YYYY-MM-DD HH:mm）"
+  ],
+  "오늘 요일 (예: 월요일)": [
+    "Today's weekday (e.g. Monday)",
+    "今天的星期（如星期一）",
+    "今日の曜日（例：月曜日）"
+  ],
+  "‹클립보드›": [
+    "‹Clipboard›",
+    "‹剪贴板›",
+    "‹クリップボード›"
+  ],
+  "{0}개 항목": [
+    "{0} items",
+    "{0} 个项目",
+    "{0}件"
+  ],
+  "{0}자": [
+    "{0} characters",
+    "{0} 字",
+    "{0}文字"
+  ],
+  "‘{0}’ 프롬프트를 삭제할까요? 다음 삭제 또는 앱 종료 전까지 되돌릴 수 있어요.": [
+    "Delete the prompt “{0}”? You can undo until the next deletion or app exit.",
+    "删除提示词“{0}”？下次删除或退出应用前可撤销。",
+    "プロンプト「{0}」を削除しますか？次の削除またはアプリ終了まで元に戻せます。"
+  ],
+  "{0} 카테고리는 마지막 카테고리라서 삭제할 수 없어요. 새 카테고리를 먼저 만든 다음 삭제해 주세요.": [
+    "{0} is the last category and cannot be deleted. Create another category first.",
+    "{0} 是最后一个分类，无法删除。请先创建其他分类。",
+    "{0}は最後のカテゴリなので削除できません。先に新しいカテゴリを作成してください。"
+  ],
+  "{0} 카테고리를 삭제하면 안에 있는 프롬프트 {1}개를 다른 카테고리로 옮겨요. 프롬프트는 삭제되지 않아요.": [
+    "Deleting category {0} will move its {1} prompts to another category. The prompts will not be deleted.",
+    "删除分类 {0} 会将其中的 {1} 个提示词移至其他分类，不会删除提示词。",
+    "カテゴリ{0}を削除すると、{1}件のプロンプトを別のカテゴリに移動します。プロンプトは削除されません。"
+  ],
+  "가져올 파일을 읽을 수 없어요.": [
+    "Could not read the import file.",
+    "无法读取导入文件。",
+    "インポートファイルを読み取れません。"
+  ],
+  "단축키 형식이 올바르지 않아요: {0}": [
+    "Invalid shortcut format: {0}",
+    "快捷键格式无效：{0}",
+    "ショートカットの形式が無効です：{0}"
+  ],
+  "단축키를 등록하지 못했어요. 다른 프로그램이 사용 중일 수 있어요: {0}": [
+    "Could not register the shortcut. Another app may be using it: {0}",
+    "无法注册快捷键，可能已被其他应用占用：{0}",
+    "ショートカットを登録できません。他のアプリが使用中の可能性があります：{0}"
+  ],
+  "데이터 폴더를 열지 못했어요: {0}": [
+    "Could not open the data folder: {0}",
+    "无法打开数据文件夹：{0}",
+    "データフォルダを開けません：{0}"
+  ],
+  "데이터 폴더를 찾을 수 없어요: {0}": [
+    "Could not find the data folder: {0}",
+    "找不到数据文件夹：{0}",
+    "データフォルダが見つかりません：{0}"
+  ],
+  "언어": [
+    "Language",
+    "语言",
+    "言語"
+  ],
+  "시스템 언어": [
+    "System language",
+    "系统语言",
+    "システム言語"
+  ],
+  "언어 변경은 모든 창에 바로 적용됩니다. 지원하지 않는 시스템 언어는 영어로 표시합니다.": [
+    "Language changes apply to every window immediately. Unsupported system languages use English.",
+    "语言更改会立即应用到所有窗口。不支持的系统语言将使用英语。",
+    "言語の変更はすべてのウィンドウにすぐに適用されます。未対応のシステム言語では英語を使用します。"
+  ],
+  "프롬프트박스 도킹 패널": [
+    "PromptBox Dock",
+    "PromptBox 停靠面板",
+    "PromptBox ドック"
+  ],
+  "프롬프트박스 빠른 호출": [
+    "PromptBox Quick Access",
+    "PromptBox 快速调用",
+    "PromptBox クイックアクセス"
+  ],
+  "알 수 없는 오류가 발생했어요.": [
+    "An unknown error occurred.",
+    "发生未知错误。",
+    "不明なエラーが発生しました。"
+  ],
+  "클립보드를 읽을 수 없어요.": [
+    "Could not read the clipboard.",
+    "无法读取剪贴板。",
+    "クリップボードを読み取れませんでした。"
+  ],
+  "클립보드에 복사하지 못했어요.": [
+    "Could not copy to the clipboard.",
+    "无法复制到剪贴板。",
+    "クリップボードにコピーできませんでした。"
+  ],
+  "라이브러리 내보내기": [
+    "Export library",
+    "导出库",
+    "ライブラリをエクスポート"
+  ],
+  "라이브러리 가져오기": [
+    "Import library",
+    "导入库",
+    "ライブラリをインポート"
+  ],
+  "방금": [
+    "Just now",
+    "刚刚",
+    "たった今"
+  ],
+  "{0}분 전": [
+    "{0} minutes ago",
+    "{0} 分钟前",
+    "{0}分前"
+  ],
+  "{0}시간 전": [
+    "{0} hours ago",
+    "{0} 小时前",
+    "{0}時間前"
+  ],
+  "어제": [
+    "Yesterday",
+    "昨天",
+    "昨日"
+  ],
+  "{0}일 전": [
+    "{0} days ago",
+    "{0} 天前",
+    "{0}日前"
+  ],
+  "{0}회 사용": [
+    "Used {0} times",
+    "使用 {0} 次",
+    "{0}回使用"
+  ],
+  "제목을 입력하세요.": [
+    "Enter a title.",
+    "请输入标题。",
+    "タイトルを入力してください。"
+  ],
+  "템플릿을 입력하세요.": [
+    "Enter a template.",
+    "请输入模板。",
+    "テンプレートを入力してください。"
+  ],
+  "제목은 200자 이하로 입력하세요.": [
+    "Keep the title within 200 characters.",
+    "标题不能超过 200 个字符。",
+    "タイトルは200文字以内にしてください。"
+  ],
+  "카테고리를 찾을 수 없어요.": [
+    "Category not found.",
+    "未找到分类。",
+    "カテゴリが見つかりません。"
+  ],
+  "프롬프트를 찾을 수 없어요.": [
+    "Prompt not found.",
+    "未找到提示词。",
+    "プロンプトが見つかりません。"
+  ],
+  "변수 이름이 중복됐어요: {0}": [
+    "Duplicate variable name: {0}",
+    "变量名重复：{0}",
+    "変数名が重複しています：{0}"
+  ],
+  "카테고리 이름을 입력하세요.": [
+    "Enter a category name.",
+    "请输入分类名称。",
+    "カテゴリ名を入力してください。"
+  ],
+  "카테고리 이름은 40자 이하로 입력하세요.": [
+    "Keep the category name within 40 characters.",
+    "分类名称不能超过 40 个字符。",
+    "カテゴリ名は40文字以内にしてください。"
+  ],
+  "같은 이름의 카테고리가 이미 있어요.": [
+    "A category with this name already exists.",
+    "已存在同名分类。",
+    "同じ名前のカテゴリが既に存在します。"
+  ],
+  "마지막 카테고리는 삭제할 수 없어요.": [
+    "The last category cannot be deleted.",
+    "无法删除最后一个分类。",
+    "最後のカテゴリは削除できません。"
+  ],
+  "옮길 카테고리를 다시 골라주세요.": [
+    "Choose the destination category again.",
+    "请重新选择目标分类。",
+    "移動先のカテゴリを選び直してください。"
+  ],
+  "가져올 파일 형식이 올바르지 않아요.": [
+    "Invalid import file format.",
+    "导入文件格式无效。",
+    "インポートファイルの形式が無効です。"
+  ],
+  "가져올 파일이 너무 커요. 20MB 이하만 가져올 수 있어요.": [
+    "The import file exceeds the 20 MB limit.",
+    "导入文件超过 20 MB 上限。",
+    "インポートファイルが20 MBの上限を超えています。"
+  ],
+  "템플릿은 100,000자 이하로 입력하세요.": [
+    "Keep the template within 100,000 characters.",
+    "模板不能超过 100,000 个字符。",
+    "テンプレートは100,000文字以内にしてください。"
+  ],
+  "변수는 50개까지 쓸 수 있어요.": [
+    "You can use up to 50 variables.",
+    "最多可使用 50 个变量。",
+    "変数は50個まで使用できます。"
+  ],
+  "한 줄 설명은 2,000자 이하로 입력하세요.": [
+    "Keep the summary within 2,000 characters.",
+    "简介不能超过 2,000 个字符。",
+    "概要は2,000文字以内にしてください。"
+  ],
+  "‘언제 쓰나요’는 2,000자 이하로 입력하세요.": [
+    "Keep the usage note within 2,000 characters.",
+    "使用说明不能超过 2,000 个字符。",
+    "使用場面は2,000文字以内にしてください。"
+  ],
+  "태그는 2,000자 이하로 입력하세요.": [
+    "Keep each tag within 2,000 characters.",
+    "每个标签不能超过 2,000 个字符。",
+    "タグは2,000文字以内にしてください。"
+  ],
+  "변수 이름은 2,000자 이하로 입력하세요.": [
+    "Keep variable names within 2,000 characters.",
+    "变量名不能超过 2,000 个字符。",
+    "変数名は2,000文字以内にしてください。"
+  ],
+  "기본값은 2,000자 이하로 입력하세요.": [
+    "Keep default values within 2,000 characters.",
+    "默认值不能超过 2,000 个字符。",
+    "既定値は2,000文字以内にしてください。"
+  ],
+  "입력 힌트는 2,000자 이하로 입력하세요.": [
+    "Keep input hints within 2,000 characters.",
+    "输入提示不能超过 2,000 个字符。",
+    "入力ヒントは2,000文字以内にしてください。"
+  ],
+  "선택지는 2,000자 이하로 입력하세요.": [
+    "Keep choices within 2,000 characters.",
+    "选项不能超过 2,000 个字符。",
+    "選択肢は2,000文字以内にしてください。"
+  ],
+  "프롬프트 ID는 2,000자 이하로 입력하세요.": [
+    "Keep prompt IDs within 2,000 characters.",
+    "提示词 ID 不能超过 2,000 个字符。",
+    "プロンプトIDは2,000文字以内にしてください。"
+  ],
+  "카테고리 ID는 2,000자 이하로 입력하세요.": [
+    "Keep category IDs within 2,000 characters.",
+    "分类 ID 不能超过 2,000 个字符。",
+    "カテゴリIDは2,000文字以内にしてください。"
+  ],
+  "프롬프트는 20,000개까지 저장할 수 있어요.": [
+    "You can save up to 20,000 prompts.",
+    "最多可保存 20,000 个提示词。",
+    "プロンプトは20,000件まで保存できます。"
+  ],
+  "카테고리는 500개까지 저장할 수 있어요.": [
+    "You can save up to 500 categories.",
+    "最多可保存 500 个分类。",
+    "カテゴリは500件まで保存できます。"
+  ],
+  "라이브러리는 백업 파일 기준 20MB 이하로 저장할 수 있어요.": [
+    "The library backup must be 20 MB or smaller.",
+    "库备份不能超过 20 MB。",
+    "ライブラリのバックアップは20 MB以下にしてください。"
+  ],
+  "라이브러리 파일이 손상돼 직전 백업에서 복구했어요. 손상된 파일은 따로 보관했어요.": [
+    "Restored the damaged library from the previous backup. The damaged file was kept separately.",
+    "库文件已损坏，已从上次备份恢复。损坏文件已另行保留。",
+    "破損したライブラリを前回のバックアップから復元しました。破損ファイルは別途保管しました。"
+  ],
+  "라이브러리 파일을 읽을 수 없어 기본 라이브러리로 시작했어요. 원래 파일은 따로 보관했어요.": [
+    "Could not read the library. Started with the default library and kept the original file separately.",
+    "无法读取库文件，已使用默认库启动。原文件已另行保留。",
+    "ライブラリを読み取れないため、既定のライブラリで起動しました。元のファイルは別途保管しました。"
+  ],
+  "라이브러리 파일을 열 수 없어 읽기 전용으로 실행 중이에요. 변경 사항은 저장되지 않아요.": [
+    "Could not open the library. Running in read-only mode; changes will not be saved.",
+    "无法打开库，正在以只读模式运行。更改不会保存。",
+    "ライブラリを開けないため読み取り専用で実行しています。変更は保存されません。"
+  ],
+  "일반": [
+    "General",
+    "常规",
+    "一般"
+  ],
+  " (사본)": [
+    " (copy)",
+    "（副本）",
+    "（コピー）"
+  ],
+  "기본 프롬프트를 갱신하지 못했어요. 기존 라이브러리를 유지했어요. 저장 공간·파일 접근을 확인한 뒤 다시 실행해 주세요.": [
+    "Could not update bundled prompts. Your library was preserved. Check disk space and file access, then restart.",
+    "无法更新内置提示词，原有库已保留。请检查存储空间和文件访问权限后重启。",
+    "標準プロンプトを更新できませんでした。既存のライブラリは保持されています。空き容量とアクセス権を確認して再起動してください。"
+  ],
+  "저장하지 못했어요: {0}": [
+    "Could not save: {0}",
+    "无法保存：{0}",
+    "保存できませんでした：{0}"
+  ],
+  "합칠 프롬프트를 2개 이상 선택하세요.": [
+    "Select at least two prompts to merge.",
+    "请至少选择两个提示词进行合并。",
+    "結合するプロンプトを2件以上選択してください。"
+  ],
+  "태그는 20개까지 쓸 수 있어요.": [
+    "You can use up to 20 tags.",
+    "最多可使用 20 个标签。",
+    "タグは20個まで使用できます。"
+  ],
+  "같은 ID의 프롬프트가 있어 복원하지 못했어요. 기존 항목은 그대로 유지했어요.": [
+    "Could not restore because a prompt with the same ID exists. Existing items were preserved.",
+    "存在相同 ID 的提示词，无法恢复。现有项目已保留。",
+    "同じIDのプロンプトがあるため復元できませんでした。既存の項目は保持されています。"
+  ],
+  "원래 카테고리가 없어 복원하지 못했어요.": [
+    "Could not restore because the original category no longer exists.",
+    "原分类已不存在，无法恢复。",
+    "元のカテゴリがないため復元できませんでした。"
+  ],
+  "내보낼 프롬프트를 선택하세요.": [
+    "Select prompts to export.",
+    "请选择要导出的提示词。",
+    "エクスポートするプロンプトを選択してください。"
+  ],
+  "브라우저 저장소 (localStorage: {0})": [
+    "Browser storage (localStorage: {0})",
+    "浏览器存储（localStorage：{0}）",
+    "ブラウザストレージ（localStorage: {0}）"
+  ],
+  "다른 창에서 프롬프트가 변경되거나 삭제됐어요. 작성한 내용을 사본으로 저장해 주세요.": [
+    "The prompt was changed or deleted in another window. Save your work as a copy.",
+    "提示词已在其他窗口中更改或删除。请将编辑内容另存为副本。",
+    "別のウィンドウで変更または削除されました。編集内容をコピーとして保存してください。"
+  ],
+  "취소": [
+    "Cancel",
+    "取消",
+    "キャンセル"
+  ],
+  "알림 닫기": [
+    "Dismiss notification",
+    "关闭通知",
+    "通知を閉じる"
+  ],
+  "닫기": [
+    "Close",
+    "关闭",
+    "閉じる"
+  ],
+  "메뉴": [
+    "Menu",
+    "菜单",
+    "メニュー"
+  ],
+  "진행 중": [
+    "In progress",
+    "进行中",
+    "処理中"
+  ],
+  "{0} — 끌어서 조절, 두 번 클릭하면 기본 크기": [
+    "{0} — drag to resize, double-click to reset",
+    "{0} — 拖动调整大小，双击恢复默认",
+    "{0} — ドラッグで調整、ダブルクリックで既定のサイズ"
+  ],
+  "{0} 태그 제거": [
+    "Remove tag {0}",
+    "移除标签 {0}",
+    "タグ「{0}」を削除"
+  ],
+  "태그 제거": [
+    "Remove tag",
+    "移除标签",
+    "タグを削除"
+  ],
+  "제거": [
+    "Remove",
+    "移除",
+    "削除"
+  ],
+  "켬": [
+    "On",
+    "开",
+    "オン"
+  ],
+  "끔": [
+    "Off",
+    "关",
+    "オフ"
+  ],
+  "펜": [
+    "Pen",
+    "笔",
+    "ペン"
+  ],
+  "코드": [
+    "Code",
+    "代码",
+    "コード"
+  ],
+  "번역": [
+    "Translation",
+    "翻译",
+    "翻訳"
+  ],
+  "목록": [
+    "List",
+    "列表",
+    "一覧"
+  ],
+  "메일": [
+    "Mail",
+    "邮件",
+    "メール"
+  ],
+  "책": [
+    "Book",
+    "书籍",
+    "本"
+  ],
+  "확성기": [
+    "Megaphone",
+    "扩音器",
+    "メガホン"
+  ],
+  "이미지": [
+    "Image",
+    "图像",
+    "画像"
+  ],
+  "폴더": [
+    "Folder",
+    "文件夹",
+    "フォルダ"
+  ],
+  "대화": [
+    "Chat",
+    "对话",
+    "チャット"
+  ],
+  "반짝임": [
+    "Sparkle",
+    "闪光",
+    "きらめき"
+  ],
+  "전구": [
+    "Light bulb",
+    "灯泡",
+    "電球"
+  ],
+  "서류 가방": [
+    "Briefcase",
+    "公文包",
+    "ブリーフケース"
+  ],
+  "차트": [
+    "Chart",
+    "图表",
+    "グラフ"
+  ],
+  "돋보기": [
+    "Magnifier",
+    "放大镜",
+    "虫眼鏡"
+  ],
+  "태그": [
+    "Tags",
+    "标签",
+    "タグ"
+  ],
+  "이름을 입력하세요.": [
+    "Enter a name.",
+    "请输入名称。",
+    "名前を入力してください。"
+  ],
+  "이름은 {0}자 이하로 입력하세요.": [
+    "Keep the name within {0} characters.",
+    "名称不能超过 {0} 个字符。",
+    "名前は{0}文字以内にしてください。"
+  ],
+  "새 카테고리": [
+    "New category",
+    "新建分类",
+    "新しいカテゴリ"
+  ],
+  "카테고리 편집": [
+    "Edit category",
+    "编辑分类",
+    "カテゴリを編集"
+  ],
+  "저장 중…": [
+    "Saving…",
+    "正在保存…",
+    "保存中…"
+  ],
+  "만들기": [
+    "Create",
+    "创建",
+    "作成"
+  ],
+  "저장": [
+    "Save",
+    "保存",
+    "保存"
+  ],
+  "이름": [
+    "Name",
+    "名称",
+    "名前"
+  ],
+  "예: 글쓰기": [
+    "Example: Writing",
+    "例如：写作",
+    "例：文章作成"
+  ],
+  "아이콘": [
+    "Icon",
+    "图标",
+    "アイコン"
+  ],
+  "카테고리 삭제": [
+    "Delete category",
+    "删除分类",
+    "カテゴリを削除"
+  ],
+  "삭제 중…": [
+    "Deleting…",
+    "正在删除…",
+    "削除中…"
+  ],
+  "삭제": [
+    "Delete",
+    "删除",
+    "削除"
+  ],
+  "은": [
+    " ",
+    " ",
+    "は"
+  ],
+  "는": [
+    " ",
+    " ",
+    "は"
+  ],
+  "마지막 카테고리라서 삭제할 수 없어요. 프롬프트는 항상 카테고리 하나에 들어 있어야 하니, 새 카테고리를 먼저 만든 다음 삭제해 주세요.": [
+    "is the last category and cannot be deleted. Create another category first so every prompt has a category.",
+    "是最后一个分类，无法删除。请先创建其他分类，以确保每个提示词都有所属分类。",
+    "最後のカテゴリなので削除できません。各プロンプトにカテゴリが必要です。先に新しいカテゴリを作成してください。"
+  ],
+  "카테고리를 삭제하면 안에 있는 프롬프트": [
+    "Deleting this category will move",
+    "删除此分类会将其中的",
+    "このカテゴリを削除すると、"
+  ],
+  "개를 다른 카테고리로 옮겨요. 프롬프트는 삭제되지 않아요.": [
+    "prompts to another category. The prompts will not be deleted.",
+    "个提示词移至其他分类，不会删除提示词。",
+    "件のプロンプトを別のカテゴリに移動します。プロンプトは削除されません。"
+  ],
+  "옮길 카테고리": [
+    "Move to category",
+    "移至分类",
+    "移動先カテゴリ"
+  ],
+  "카테고리를 삭제할까요? 이 카테고리에는 프롬프트가 없어요.": [
+    "Delete this category? It contains no prompts.",
+    "确定删除此分类？其中没有提示词。",
+    "このカテゴリを削除しますか？プロンプトはありません。"
+  ],
+  "전체 바꾸기로 가져올까요?": [
+    "Replace the library with an import?",
+    "导入并替换整个库？",
+    "インポートして全体を置き換えますか？"
+  ],
+  "파일 선택": [
+    "Choose file",
+    "选择文件",
+    "ファイルを選択"
+  ],
+  "지금 있는 프롬프트와 카테고리가 모두 가져온 파일의 내용으로 바뀌어요. 필요하면 먼저 내보내기로 백업해 두세요.": [
+    "All current prompts and categories will be replaced with the imported file. Export a backup first if needed.",
+    "现有提示词和分类将全部替换为导入文件的内容。需要时请先导出备份。",
+    "現在のプロンプトとカテゴリをすべてインポート内容に置き換えます。必要なら先にエクスポートしてバックアップしてください。"
+  ],
+  "시스템 설정 따르기": [
+    "Follow system settings",
+    "跟随系统设置",
+    "システム設定に従う"
+  ],
+  "밝게": [
+    "Light",
+    "浅色",
+    "ライト"
+  ],
+  "어둡게": [
+    "Dark",
+    "深色",
+    "ダーク"
+  ],
+  "다른 조합을 누르거나 Esc를 눌러 취소하세요.": [
+    "Press a different combination, or Esc to cancel.",
+    "请按其他组合键，或按 Esc 取消。",
+    "別の組み合わせを押すか、Escでキャンセルしてください。"
+  ],
+  "적용을 누르면 전역 단축키가 꺼져요. Esc를 누르면 취소돼요.": [
+    "Apply disables the global shortcut. Esc cancels.",
+    "点击应用将关闭全局快捷键。按 Esc 取消。",
+    "適用でグローバルショートカットを無効にします。Escでキャンセルします。"
+  ],
+  "적용을 누르거나 Enter를 누르면 바뀌어요. Esc를 누르면 취소돼요.": [
+    "Click Apply or press Enter to change it. Esc cancels.",
+    "点击应用或按 Enter 更改。按 Esc 取消。",
+    "適用またはEnterで変更します。Escでキャンセルします。"
+  ],
+  "입력란을 선택하고 새 키 조합을 누른 뒤 적용을 누르세요. 끄려면 Backspace를 누르세요.": [
+    "Select the field, press a new key combination, then Apply. Backspace disables it.",
+    "选择输入框，按下新的组合键，然后点击应用。按 Backspace 可关闭。",
+    "入力欄を選び、新しいキーの組み合わせを押して適用してください。Backspaceで無効にできます。"
+  ],
+  "꺼져 있어요 · 입력란을 선택하고 쓰고 싶은 키 조합을 누른 뒤 적용을 누르세요.": [
+    "Disabled · Select the field, press a key combination, then Apply.",
+    "已关闭 · 选择输入框，按下组合键，然后点击应用。",
+    "無効 · 入力欄を選び、キーの組み合わせを押して適用してください。"
+  ],
+  "전역 단축키": [
+    "Global shortcut",
+    "全局快捷键",
+    "グローバルショートカット"
+  ],
+  "사용 안 함": [
+    "Disabled",
+    "不使用",
+    "無効"
+  ],
+  "적용": [
+    "Apply",
+    "应用",
+    "適用"
+  ],
+  "기본값으로": [
+    "Reset to default",
+    "恢复默认",
+    "既定値に戻す"
+  ],
+  "설정": [
+    "Settings",
+    "设置",
+    "設定"
+  ],
+  "설정을 저장하지 못했어요": [
+    "Could not save settings",
+    "无法保存设置",
+    "設定を保存できませんでした"
+  ],
+  "모양": [
+    "Appearance",
+    "外观",
+    "外観"
+  ],
+  "테마": [
+    "Theme",
+    "主题",
+    "テーマ"
+  ],
+  "빠르게 열기": [
+    "Quick access",
+    "快速打开",
+    "すばやく開く"
+  ],
+  "어느 앱에서든 이 단축키를 누르면 프롬프트박스가 열리고 바로 검색할 수 있어요.": [
+    "Press this shortcut from any app to open PromptBox and search immediately.",
+    "在任何应用中按此快捷键，即可打开 PromptBox 并立即搜索。",
+    "どのアプリからでも、このショートカットでPromptBoxを開いてすぐに検索できます。"
+  ],
+  "닫기 버튼을 누르면 트레이로 숨기기": [
+    "Hide to tray when closing",
+    "关闭时隐藏到托盘",
+    "閉じるときにトレイに隠す"
+  ],
+  "끄면 닫기 버튼을 눌렀을 때 앱이 완전히 종료돼요.": [
+    "When off, the close button exits the app completely.",
+    "关闭此选项后，点击关闭按钮将完全退出应用。",
+    "オフの場合、閉じるボタンでアプリを完全に終了します。"
+  ],
+  "복사와 붙여넣기": [
+    "Copy and paste",
+    "复制与粘贴",
+    "コピーと貼り付け"
+  ],
+  "복사 후 창 숨기기": [
+    "Hide window after copying",
+    "复制后隐藏窗口",
+    "コピー後にウィンドウを隠す"
+  ],
+  "라이브러리 창에서 복사하면 창을 트레이로 숨겨요. 읽기 창에서도 바꿀 수 있어요.": [
+    "Copying from the library hides it to the tray. You can also change this in the reading pane.",
+    "从库窗口复制后隐藏到托盘，也可在阅读面板中更改。",
+    "ライブラリでコピーするとトレイに隠れます。閲覧ペインでも変更できます。"
+  ],
+  "빠른 호출에서 Enter로 바로 붙여넣기": [
+    "Paste immediately with Enter in Quick Access",
+    "快速调用中按 Enter 直接粘贴",
+    "クイックアクセスでEnterを押して貼り付け"
+  ],
+  "끄면 Enter는 복사만 하고, 붙여넣기는 직접 해요.": [
+    "When off, Enter only copies. Paste manually.",
+    "关闭后，Enter 仅复制，需手动粘贴。",
+    "オフの場合、Enterではコピーのみ行います。貼り付けは手動で行ってください。"
+  ],
+  "데이터": [
+    "Data",
+    "数据",
+    "データ"
+  ],
+  "프롬프트와 카테고리를 JSON 파일로 백업하거나 다른 PC의 백업을 가져올 수 있어요.": [
+    "Back up prompts and categories to JSON, or import a backup from another PC.",
+    "将提示词和分类备份为 JSON 文件，或导入其他电脑的备份。",
+    "プロンプトとカテゴリをJSONにバックアップしたり、別のPCのバックアップを取り込めます。"
+  ],
+  "내보내기": [
+    "Export",
+    "导出",
+    "エクスポート"
+  ],
+  "가져오기 (합치기)": [
+    "Import (merge)",
+    "导入（合并）",
+    "インポート（結合）"
+  ],
+  "가져오기 (전체 바꾸기)": [
+    "Import (replace all)",
+    "导入（全部替换）",
+    "インポート（全体を置換）"
+  ],
+  "데이터 폴더 열기": [
+    "Open data folder",
+    "打开数据文件夹",
+    "データフォルダを開く"
+  ],
+  "저장 위치:": [
+    "Storage location:",
+    "存储位置：",
+    "保存先："
+  ],
+  "다른 기능과 겹치는 조합이라 쓸 수 없어요.": [
+    "This combination is already used by another feature.",
+    "该组合键与其他功能冲突。",
+    "この組み合わせは別の機能で使用されています。"
+  ],
+  "이 키는 단축키로 쓸 수 없어요.": [
+    "This key cannot be used as a shortcut.",
+    "此键不能用作快捷键。",
+    "このキーはショートカットに使用できません。"
+  ],
+  "{0}개 · Ctrl+Enter 복사": [
+    "{0} items · Ctrl+Enter to copy",
+    "{0} 项 · Ctrl+Enter 复制",
+    "{0}件 · Ctrl+Enterでコピー"
+  ],
+  "도킹 설정을 적용하지 못했어요": [
+    "Could not apply dock settings",
+    "无法应用停靠设置",
+    "ドックの設定を適用できませんでした"
+  ],
+  "도킹 패널을 숨기지 못했어요": [
+    "Could not hide the dock",
+    "无法隐藏停靠面板",
+    "ドックを隠せませんでした"
+  ],
+  "프롬프트박스": [
+    "PromptBox",
+    "PromptBox",
+    "PromptBox"
+  ],
+  "항상 위": [
+    "Always on top",
+    "始终置顶",
+    "常に最前面"
+  ],
+  "라이브러리": [
+    "Library",
+    "库",
+    "ライブラリ"
+  ],
+  "도킹 패널 숨기기": [
+    "Hide dock",
+    "隐藏停靠面板",
+    "ドックを隠す"
+  ],
+  "도킹 검색": [
+    "Search dock",
+    "搜索停靠面板",
+    "ドック内を検索"
+  ],
+  "이름, 태그, 본문 검색": [
+    "Search names, tags, and content",
+    "搜索名称、标签和正文",
+    "名前、タグ、本文を検索"
+  ],
+  "도킹 검색 지우기": [
+    "Clear dock search",
+    "清除停靠搜索",
+    "ドックの検索をクリア"
+  ],
+  "검색 지우기 (Esc)": [
+    "Clear search (Esc)",
+    "清除搜索（Esc）",
+    "検索をクリア（Esc）"
+  ],
+  "즐겨찾기": [
+    "Favorites",
+    "收藏",
+    "お気に入り"
+  ],
+  "카테고리": [
+    "Category",
+    "分类",
+    "カテゴリ"
+  ],
+  "최근": [
+    "Recent",
+    "最近",
+    "最近"
+  ],
+  "도킹 범위": [
+    "Dock scope",
+    "停靠范围",
+    "ドックの範囲"
+  ],
+  "다시 시도": [
+    "Retry",
+    "重试",
+    "再試行"
+  ],
+  "불러오는 중…": [
+    "Loading…",
+    "正在加载…",
+    "読み込み中…"
+  ],
+  "라이브러리 상태 안내": [
+    "Library status information",
+    "库状态信息",
+    "ライブラリの状態案内"
+  ],
+  "라이브러리 파일을 확인해 주세요": [
+    "Please check the library file",
+    "请检查库文件",
+    "ライブラリファイルを確認してください"
+  ],
+  "검색 결과가 없어요.": [
+    "No search results.",
+    "没有搜索结果。",
+    "検索結果がありません。"
+  ],
+  "즐겨찾기가 비어 있어요.": [
+    "No favorites yet.",
+    "暂无收藏。",
+    "お気に入りはまだありません。"
+  ],
+  "아직 사용한 프롬프트가 없어요.": [
+    "No prompts used yet.",
+    "尚未使用过提示词。",
+    "使用したプロンプトはまだありません。"
+  ],
+  "프롬프트가 없어요.": [
+    "No prompts.",
+    "没有提示词。",
+    "プロンプトがありません。"
+  ],
+  "검색 지우기": [
+    "Clear search",
+    "清除搜索",
+    "検索をクリア"
+  ],
+  "카테고리 보기": [
+    "Browse categories",
+    "查看分类",
+    "カテゴリを表示"
+  ],
+  "라이브러리 열기": [
+    "Open library",
+    "打开库",
+    "ライブラリを開く"
+  ],
+  "선택한 프롬프트": [
+    "Selected prompt",
+    "已选提示词",
+    "選択中のプロンプト"
+  ],
+  "즐겨찾기 해제": [
+    "Remove favorite",
+    "取消收藏",
+    "お気に入りを解除"
+  ],
+  "즐겨찾기 추가": [
+    "Add favorite",
+    "添加收藏",
+    "お気に入りに追加"
+  ],
+  "변수 입력 진행": [
+    "Variable progress",
+    "变量填写进度",
+    "変数の入力状況"
+  ],
+  "개 입력": [
+    " filled",
+    "项已填",
+    "個入力済み"
+  ],
+  "빈 항목으로": [
+    "Next empty field",
+    "跳至空白项",
+    "空欄へ移動"
+  ],
+  "도킹 완성본": [
+    "Dock output",
+    "停靠面板结果",
+    "ドックの完成文"
+  ],
+  "복사": [
+    "Copy",
+    "复制",
+    "コピー"
+  ],
+  "미리보기": [
+    "Preview",
+    "预览",
+    "プレビュー"
+  ],
+  "텍스트를 받는 앱으로 끌어 놓으세요": [
+    "Drag into an app that accepts text",
+    "拖至可接收文本的应用",
+    "テキストを受け取るアプリへドラッグしてください"
+  ],
+  "끌어서 놓기": [
+    "Drag and drop",
+    "拖放",
+    "ドラッグ＆ドロップ"
+  ],
+  "오른쪽 고정": [
+    "Dock right",
+    "固定到右侧",
+    "右側に固定"
+  ],
+  "왼쪽 고정": [
+    "Dock left",
+    "固定到左侧",
+    "左側に固定"
+  ],
+  "대량 정리": [
+    "Bulk organize",
+    "批量整理",
+    "一括整理"
+  ],
+  "분류 필터": [
+    "Category filter",
+    "分类筛选",
+    "カテゴリフィルター"
+  ],
+  "모든 카테고리": [
+    "All categories",
+    "所有分类",
+    "すべてのカテゴリ"
+  ],
+  "태그 모두 포함": [
+    "Include all tags",
+    "包含所有标签",
+    "すべてのタグを含む"
+  ],
+  "쉼표로 구분": [
+    "Separate with commas",
+    "用逗号分隔",
+    "カンマ区切り"
+  ],
+  "사용 시점": [
+    "Last used",
+    "使用时间",
+    "使用時期"
+  ],
+  "전체": [
+    "All",
+    "全部",
+    "すべて"
+  ],
+  "최근 30일": [
+    "Last 30 days",
+    "最近 30 天",
+    "過去30日間"
+  ],
+  "30일 이전": [
+    "Over 30 days ago",
+    "30 天以前",
+    "30日より前"
+  ],
+  "즐겨찾기 필터": [
+    "Favorites filter",
+    "收藏筛选",
+    "お気に入りフィルター"
+  ],
+  "조건 초기화": [
+    "Reset filters",
+    "重置筛选条件",
+    "条件をリセット"
+  ],
+  "선택 항목 작업": [
+    "Selected item actions",
+    "已选项目操作",
+    "選択項目の操作"
+  ],
+  "{0}개 선택됨 · 결과 {1}개": [
+    "{0} selected · {1} results",
+    "已选 {0} 项 · {1} 条结果",
+    "{0} 件選択 · {1} 件の結果"
+  ],
+  "개": [
+    " items",
+    "项",
+    "件"
+  ],
+  "이동할 카테고리": [
+    "Destination category",
+    "目标分类",
+    "移動先のカテゴリ"
+  ],
+  "카테고리 선택": [
+    "Choose category",
+    "选择分类",
+    "カテゴリを選択"
+  ],
+  "이동": [
+    "Move",
+    "移动",
+    "移動"
+  ],
+  "일괄 변경할 태그": [
+    "Tags to change in bulk",
+    "批量更改的标签",
+    "一括変更するタグ"
+  ],
+  "태그, 쉼표로 구분": [
+    "Tags, separated by commas",
+    "标签，以逗号分隔",
+    "タグ（カンマ区切り）"
+  ],
+  "태그 추가": [
+    "Add tags",
+    "添加标签",
+    "タグを追加"
+  ],
+  "{0}개를 내보냈어요": [
+    "Exported {0} items",
+    "已导出 {0} 项",
+    "{0}件をエクスポートしました"
+  ],
+  "내보내지 못했어요": [
+    "Could not export",
+    "无法导出",
+    "エクスポートできませんでした"
+  ],
+  "선택 내보내기": [
+    "Export selected",
+    "导出所选",
+    "選択項目をエクスポート"
+  ],
+  "합치기": [
+    "Merge",
+    "合并",
+    "結合"
+  ],
+  "선택 삭제": [
+    "Delete selected",
+    "删除所选",
+    "選択項目を削除"
+  ],
+  "선택 해제": [
+    "Clear selection",
+    "取消选择",
+    "選択を解除"
+  ],
+  "대량 정리 목록": [
+    "Bulk list",
+    "批量整理列表",
+    "一括整理一覧"
+  ],
+  "프롬프트 대량 정리": [
+    "Organize prompts in bulk",
+    "批量整理提示词",
+    "プロンプトの一括整理"
+  ],
+  "검색 결과 전체 선택": [
+    "Select all results",
+    "选择所有结果",
+    "検索結果をすべて選択"
+  ],
+  "변수": [
+    "Variables",
+    "变量",
+    "変数"
+  ],
+  "사용": [
+    "Usage",
+    "使用",
+    "使用"
+  ],
+  "길이": [
+    "Length",
+    "长度",
+    "長さ"
+  ],
+  "{0} 선택": [
+    "Select {0}",
+    "选择 {0}",
+    "{0}を選択"
+  ],
+  "조건에 맞는 프롬프트가 없어요.": [
+    "No prompts match these filters.",
+    "没有符合条件的提示词。",
+    "条件に一致するプロンプトがありません。"
+  ],
+  "{0}개 프롬프트를 {1}?": [
+    "{1} {0} prompts?",
+    "{1} {0} 个提示词？",
+    "{0}件のプロンプトを{1}？"
+  ],
+  "합칠까요": [
+    "Merge",
+    "合并",
+    "結合しますか"
+  ],
+  "삭제할까요": [
+    "Delete",
+    "删除",
+    "削除しますか"
+  ],
+  "현재 목록 순서로 본문·변수·태그를 첫 항목에 합치고 나머지는 삭제해요. 제목·분류·설명·사용 기록은 첫 항목을 유지하며, 같은 이름의 변수도 처음 설정을 사용해요.": [
+    "Merge content, variables, and tags into the first item in list order, then delete the rest. The first item's title, category, description, usage history, and settings for duplicate variable names are kept.",
+    "按列表顺序将正文、变量和标签合并到第一项，并删除其他项。保留第一项的标题、分类、描述、使用记录及同名变量设置。",
+    "一覧の先頭項目に本文・変数・タグを結合し、残りを削除します。タイトル・カテゴリ・説明・使用履歴と同名変数の設定は先頭項目のものを保持します。"
+  ],
+  "선택한 프롬프트를 모두 삭제해요. 다음 삭제 또는 앱 종료 전까지 되돌릴 수 있어요.": [
+    "Delete all selected prompts. You can undo until the next deletion or app exit.",
+    "删除所有选中的提示词。下次删除或退出应用前可撤销。",
+    "選択したプロンプトをすべて削除します。次の削除またはアプリ終了まで元に戻せます。"
+  ],
+  "필요하면 먼저 선택 항목을 내보내 주세요.": [
+    "Export selected items first if needed.",
+    "如有需要，请先导出所选项目。",
+    "必要なら先に選択項目をエクスポートしてください。"
+  ],
+  "프로젝트 진행 가이드": [
+    "Project guide",
+    "项目指南",
+    "プロジェクトガイド"
+  ],
+  "만들 산출물": [
+    "Deliverables",
+    "产出内容",
+    "成果物"
+  ],
+  "준비 자료": [
+    "Materials to prepare",
+    "准备资料",
+    "準備する資料"
+  ],
+  "완료 기준": [
+    "Completion criteria",
+    "完成标准",
+    "完了基準"
+  ],
+  "다음 단계 인계": [
+    "Handoff to next step",
+    "移交下一步",
+    "次のステップへの引き継ぎ"
+  ],
+  "관련 작업": [
+    "Related tasks",
+    "相关任务",
+    "関連作業"
+  ],
+  "필요한 작업을 바로 골라 사용하세요. 이어서 작업할 때는 결과물과 남은 확인 사항을 다음 프롬프트의 자료 입력란에 넣으세요.": [
+    "Choose a task to begin. To continue, put the results and remaining checks into the next prompt's input.",
+    "选择所需任务即可使用。继续操作时，请将结果和待确认事项填入下一个提示词的资料输入框。",
+    "必要な作業を選んで使えます。続けるときは、成果物と残りの確認事項を次のプロンプトの資料欄に入力してください。"
+  ],
+  "단계 바로 가기": [
+    "Jump to step",
+    "跳至步骤",
+    "ステップへ移動"
+  ],
+  " (라이브러리에 없음)": [
+    " (not in library)",
+    "（库中不存在）",
+    "（ライブラリにありません）"
+  ],
+  "이전 단계": [
+    "Previous step",
+    "上一步",
+    "前のステップ"
+  ],
+  "다음 단계": [
+    "Next step",
+    "下一步",
+    "次のステップ"
+  ],
+  "채워서 복사": [
+    "Fill and copy",
+    "填充后复制",
+    "入力してコピー"
+  ],
+  "그대로 복사": [
+    "Copy template",
+    "复制原文",
+    "そのままコピー"
+  ],
+  "편집": [
+    "Edit",
+    "编辑",
+    "編集"
+  ],
+  "복제": [
+    "Duplicate",
+    "复制副本",
+    "複製"
+  ],
+  "카테고리로 이동": [
+    "Move to category",
+    "移至分类",
+    "カテゴリへ移動"
+  ],
+  "즐겨찾기에서 빼기": [
+    "Remove from favorites",
+    "从收藏中移除",
+    "お気に入りから削除"
+  ],
+  "즐겨찾기에 추가": [
+    "Add to favorites",
+    "添加到收藏",
+    "お気に入りに追加"
+  ],
+  "한 줄": [
+    "Single line",
+    "单行",
+    "1行"
+  ],
+  "여러 줄": [
+    "Multiple lines",
+    "多行",
+    "複数行"
+  ],
+  "선택": [
+    "Choice",
+    "选择",
+    "選択"
+  ],
+  "제목은 {0}자까지 쓸 수 있어요.": [
+    "The title can be up to {0} characters.",
+    "标题最多 {0} 个字符。",
+    "タイトルは{0}文字まで入力できます。"
+  ],
+  "카테고리를 고르세요.": [
+    "Choose a category.",
+    "请选择分类。",
+    "カテゴリを選択してください。"
+  ],
+  "태그는 {0}개까지 넣을 수 있어요.": [
+    "You can add up to {0} tags.",
+    "最多可添加 {0} 个标签。",
+    "タグは{0}個まで追加できます。"
+  ],
+  "선택지를 하나 이상 입력하세요.": [
+    "Enter at least one choice.",
+    "请至少输入一个选项。",
+    "選択肢を1つ以上入力してください。"
+  ],
+  "초안이 커서 최신 복구본을 보관하지 못했어요. 앱을 닫기 전에 저장해 주세요.": [
+    "The draft is too large to keep a recovery copy. Save before closing the app.",
+    "草稿过大，无法保留最新恢复副本。请在关闭应用前保存。",
+    "下書きが大きすぎるため復元用コピーを保管できません。アプリを閉じる前に保存してください。"
+  ],
+  "이 기기에 최신 복구본을 보관하지 못했어요. 앱을 닫기 전에 저장해 주세요.": [
+    "Could not keep the latest recovery draft on this device. Save before closing the app.",
+    "无法在此设备保留最新恢复草稿。请在关闭应用前保存。",
+    "この端末に最新の復元用下書きを保管できません。アプリを閉じる前に保存してください。"
+  ],
+  "복구본을 지우지 못했어요. 작성한 내용은 유지했으니 다시 시도해 주세요.": [
+    "Could not delete the recovery draft. Your work was kept; please retry.",
+    "无法删除恢复草稿。编辑内容已保留，请重试。",
+    "復元用下書きを削除できません。編集内容は保持されています。再試行してください。"
+  ],
+  "프롬프트 삭제": [
+    "Delete prompt",
+    "删除提示词",
+    "プロンプトを削除"
+  ],
+  "’ 프롬프트를 삭제할까요? 다음 삭제 또는 앱 종료 전까지 되돌릴 수 있어요.": [
+    "’ prompt? You can undo until the next deletion or app exit.",
+    "”提示词吗？下次删除或退出应用前可撤销。",
+    "」のプロンプトを削除しますか？次の削除またはアプリ終了まで元に戻せます。"
+  ],
+  "이전 초안 복구본을 확인해 주세요": [
+    "Check the previous recovery draft",
+    "请检查之前的恢复草稿",
+    "前回の復元用下書きを確認してください"
+  ],
+  "저장하지 못했어요. 작성한 내용은 그대로 있어요. 오류를 확인한 뒤 다시 저장해 주세요.": [
+    "Could not save. Your work is still here. Check the error and try saving again.",
+    "无法保存。编辑内容仍保留，请检查错误后重新保存。",
+    "保存できませんでした。編集内容は残っています。エラーを確認して再度保存してください。"
+  ],
+  "프롬프트는 저장했지만 복구본은 유지했어요. 다른 편집 중인 내용일 수 있으니 다음 편집에서 최신 내용을 확인해 주세요.": [
+    "The prompt was saved, but the recovery draft was kept. It may belong to another editing session; check it next time.",
+    "提示词已保存，但恢复草稿仍保留。它可能属于其他编辑会话，请下次编辑时检查。",
+    "プロンプトは保存しましたが復元用下書きは保持しています。別の編集内容かもしれません。次の編集時に確認してください。"
+  ],
+  "프롬프트 편집": [
+    "Edit prompt",
+    "编辑提示词",
+    "プロンプトを編集"
+  ],
+  "새 프롬프트": [
+    "New prompt",
+    "新建提示词",
+    "新しいプロンプト"
+  ],
+  "사본으로 저장": [
+    "Save as copy",
+    "另存为副本",
+    "コピーとして保存"
+  ],
+  "이전에 작성하던 초안이 있어요": [
+    "An unfinished draft is available",
+    "有未完成的草稿",
+    "編集中だった下書きがあります"
+  ],
+  "이전 초안을 읽을 수 없어요": [
+    "Could not read the previous draft",
+    "无法读取之前的草稿",
+    "以前の下書きを読み取れません"
+  ],
+  "‘{0}’을 새 프롬프트로 복원할 수 있어요.": [
+    "You can restore “{0}” as a new prompt.",
+    "可将“{0}”恢复为新提示词。",
+    "「{0}」を新しいプロンプトとして復元できます。"
+  ],
+  "제목 없는 초안": [
+    "Untitled draft",
+    "未命名草稿",
+    "無題の下書き"
+  ],
+  "복구본의 형식이 올바르지 않아요. 초안을 버린 뒤 새로 작성할 수 있어요.": [
+    "The recovery draft has an invalid format. Discard it to start a new draft.",
+    "恢复草稿格式无效。可丢弃后重新编写。",
+    "復元用下書きの形式が無効です。破棄して新しく作成できます。"
+  ],
+  "새 프롬프트로 복원": [
+    "Restore as new prompt",
+    "恢复为新提示词",
+    "新しいプロンプトとして復元"
+  ],
+  "초안 버리기": [
+    "Discard draft",
+    "丢弃草稿",
+    "下書きを破棄"
+  ],
+  "초안을 복원했어요": [
+    "Draft restored",
+    "草稿已恢复",
+    "下書きを復元しました"
+  ],
+  "저장하면 별도 프롬프트로 추가돼요. 카테고리와 내용을 확인해 주세요.": [
+    "Saving will add a separate prompt. Check the category and content.",
+    "保存后将添加为独立提示词。请检查分类和内容。",
+    "保存すると別のプロンプトとして追加されます。カテゴリと内容を確認してください。"
+  ],
+  "초안 복구본 보관 문제": [
+    "Draft recovery storage problem",
+    "草稿恢复存储问题",
+    "復元用下書きの保管に問題があります"
+  ],
+  "다른 창에서 원본이 변경됐어요": [
+    "The original changed in another window",
+    "原文已在其他窗口更改",
+    "別のウィンドウで元の内容が変更されました"
+  ],
+  "편집하던 원본이 삭제됐어요": [
+    "The original prompt was deleted",
+    "原提示词已被删除",
+    "編集元のプロンプトが削除されました"
+  ],
+  "작성한 내용은 유지했어요. 사본으로 저장하면 별도 프롬프트로 보관할 수 있어요.": [
+    "Your work was kept. Save as a copy to preserve it as a separate prompt.",
+    "编辑内容已保留。另存为副本可保存为独立提示词。",
+    "編集内容は保持しています。コピーとして保存すると別のプロンプトとして保管できます。"
+  ],
+  "저장 실패": [
+    "Save failed",
+    "保存失败",
+    "保存に失敗しました"
+  ],
+  "● 저장 안 됨": [
+    "● Unsaved",
+    "● 未保存",
+    "● 未保存"
+  ],
+  "변경 사항 없음": [
+    "No changes",
+    "无更改",
+    "変更なし"
+  ],
+  " · 복구본 보관 중…": [
+    " · Keeping recovery draft…",
+    " · 正在保留恢复草稿…",
+    " · 復元用下書きを保管中…"
+  ],
+  " · 이 기기에 복구본 보관됨": [
+    " · Recovery draft saved on this device",
+    " · 恢复草稿已保存在此设备",
+    " · この端末に復元用下書きを保管済み"
+  ],
+  " · Ctrl+S 저장 · Esc 닫기": [
+    " · Ctrl+S Save · Esc Close",
+    " · Ctrl+S 保存 · Esc 关闭",
+    " · Ctrl+S 保存 · Esc 閉じる"
+  ],
+  "저장하지 않고 닫을까요?": [
+    "Close without saving?",
+    "不保存直接关闭？",
+    "保存せずに閉じますか？"
+  ],
+  "계속 편집": [
+    "Keep editing",
+    "继续编辑",
+    "編集を続ける"
+  ],
+  "초안을 버리지 못했어요": [
+    "Could not discard the draft",
+    "无法丢弃草稿",
+    "下書きを破棄できませんでした"
+  ],
+  "지금까지 입력한 내용과 이 기기의 복구본을 버려요.": [
+    "Your current edits and the recovery draft on this device will be discarded.",
+    "将丢弃当前编辑内容及此设备上的恢复草稿。",
+    "入力内容と、この端末にある復元用下書きを破棄します。"
+  ],
+  "제목": [
+    "Title",
+    "标题",
+    "タイトル"
+  ],
+  "예: 코드 리뷰": [
+    "Example: Code review",
+    "例如：代码审查",
+    "例：コードレビュー"
+  ],
+  "한 줄 설명": [
+    "Summary",
+    "简介",
+    "概要"
+  ],
+  "쉼표(,)로 구분해 입력": [
+    "Separate entries with commas (,)",
+    "使用逗号（,）分隔",
+    "カンマ（,）区切りで入力"
+  ],
+  "태그 목록": [
+    "Tag list",
+    "标签列表",
+    "タグ一覧"
+  ],
+  "언제 쓰나요": [
+    "When to use",
+    "使用场景",
+    "使用場面"
+  ],
+  "예: PR 올리기 전 셀프 리뷰, 처음 보는 코드를 파악할 때": [
+    "Example: Self-review before a PR, understanding unfamiliar code",
+    "例如：提交 PR 前自查、理解陌生代码",
+    "例：PR前のセルフレビュー、初めて読むコードの理解"
+  ],
+  "채운 결과 미리보기": [
+    "Preview filled result",
+    "预览填充结果",
+    "入力結果のプレビュー"
+  ],
+  "변수 기본값과 시스템 변수로 채운 결과예요.": [
+    "Preview using variable defaults and system variables.",
+    "使用变量默认值和系统变量填充的预览。",
+    "変数の既定値とシステム変数を使用したプレビューです。"
+  ],
+  "감지된 변수": [
+    "Detected variables",
+    "检测到的变量",
+    "検出された変数"
+  ],
+  "변수 설정": [
+    "Variable settings",
+    "变量设置",
+    "変数の設定"
+  ],
+  "형식": [
+    "Type",
+    "类型",
+    "形式"
+  ],
+  "선택지": [
+    "Choices",
+    "选项",
+    "選択肢"
+  ],
+  "기본값": [
+    "Default value",
+    "默认值",
+    "既定値"
+  ],
+  "입력 힌트": [
+    "Input hint",
+    "输入提示",
+    "入力ヒント"
+  ],
+  "{0} 형식": [
+    "{0} type",
+    "{0} 类型",
+    "{0}の形式"
+  ],
+  "{0} 선택지": [
+    "{0} choices",
+    "{0} 选项",
+    "{0}の選択肢"
+  ],
+  "쉼표(,)로 구분": [
+    "Comma-separated (,)",
+    "逗号（,）分隔",
+    "カンマ（,）区切り"
+  ],
+  "마지막 입력 기억": [
+    "Remember last input",
+    "记住上次输入",
+    "前回の入力を記憶"
+  ],
+  "{0} 마지막 입력 기억": [
+    "Remember last input for {0}",
+    "记住 {0} 的上次输入",
+    "{0} の前回の入力を記憶"
+  ],
+  "{0} 기본값": [
+    "{0} default value",
+    "{0} 默认值",
+    "{0}の既定値"
+  ],
+  "없음": [
+    "None",
+    "无",
+    "なし"
+  ],
+  "{0} 입력 힌트": [
+    "{0} input hint",
+    "{0} 输入提示",
+    "{0}の入力ヒント"
+  ],
+  "입력란 안내 문구": [
+    "Hint shown in the input field",
+    "输入框提示文字",
+    "入力欄の案内文"
+  ],
+  "어떤 프롬프트인가요": [
+    "About this prompt",
+    "关于此提示词",
+    "このプロンプトについて"
+  ],
+  "프롬프트 내용": [
+    "Prompt content",
+    "提示词内容",
+    "プロンプトの内容"
+  ],
+  "사용할 때 준비할 입력": [
+    "Inputs to prepare",
+    "需要准备的输入",
+    "使用時に準備する入力"
+  ],
+  "내용이 맞으면 ‘입력하고 사용하기’에서 내 상황을 넣고, 완성본을 복사해 AI에 전달하세요.": [
+    "If this fits your task, choose “Fill and use”, enter your details, then copy the result to your AI app.",
+    "确认适用后，点击“填写并使用”，输入实际情况，再复制结果交给 AI。",
+    "内容が合っていれば「入力して使う」で状況を入力し、完成文をコピーしてAIに渡してください。"
+  ],
+  "별도로 채울 항목이 없습니다. 완성본을 확인하고 복사해 AI에 전달하세요.": [
+    "No inputs are required. Review the result and copy it to your AI app.",
+    "无需额外填写。检查结果后复制给 AI。",
+    "入力する項目はありません。完成文を確認してコピーし、AIに渡してください。"
+  ],
+  "‘{0}’에 맞는 프롬프트가 없어요": [
+    "No prompts match “{0}”",
+    "没有匹配“{0}”的提示词",
+    "「{0}」に一致するプロンプトがありません"
+  ],
+  "이름, 태그, 본문, 초성으로 찾을 수 있어요.": [
+    "Search by name, tags, content, or Korean initials.",
+    "可按名称、标签、正文或韩语首字母搜索。",
+    "名前、タグ、本文、韓国語の頭子音で検索できます。"
+  ],
+  "변수가 있는 프롬프트가 없어요": [
+    "No prompts with variables",
+    "没有包含变量的提示词",
+    "変数のあるプロンプトがありません"
+  ],
+  "‘변수 있는 것만’을 끄면 모든 프롬프트가 보여요.": [
+    "Turn off “With variables only” to see all prompts.",
+    "关闭“仅含变量”可查看所有提示词。",
+    "「変数があるもののみ」をオフにするとすべて表示されます。"
+  ],
+  "필터 해제": [
+    "Clear filters",
+    "清除筛选",
+    "フィルターを解除"
+  ],
+  "이 카테고리에 아직 프롬프트가 없어요": [
+    "No prompts in this category yet",
+    "此分类暂无提示词",
+    "このカテゴリにはまだプロンプトがありません"
+  ],
+  "즐겨찾기한 프롬프트가 없어요": [
+    "No favorite prompts",
+    "没有收藏的提示词",
+    "お気に入りのプロンプトがありません"
+  ],
+  "자주 쓰는 프롬프트를 고르고 Ctrl+B를 누르면 여기에 모여요.": [
+    "Select a prompt and press Ctrl+B to add it here.",
+    "选择常用提示词并按 Ctrl+B，即可加入此处。",
+    "よく使うプロンプトを選びCtrl+Bを押すと、ここに表示されます。"
+  ],
+  "최근에 사용한 프롬프트가 없어요": [
+    "No recently used prompts",
+    "没有最近使用的提示词",
+    "最近使ったプロンプトがありません"
+  ],
+  "프롬프트를 채워서 복사하면 여기에 나타나요.": [
+    "Prompts appear here after you fill and copy them.",
+    "填充并复制提示词后，将显示在这里。",
+    "プロンプトに入力してコピーすると、ここに表示されます。"
+  ],
+  "템플릿에 {{이름}}처럼 쓰면 변수가 돼요.": [
+    "Use {{name}} in a template to create a variable.",
+    "在模板中使用 {{名称}} 即可创建变量。",
+    "テンプレートに{{名前}}と書くと変数になります。"
+  ],
+  "#{0} 태그가 붙은 프롬프트가 없어요": [
+    "No prompts tagged #{0}",
+    "没有带 #{0} 标签的提示词",
+    "タグ「#{0}」のプロンプトがありません"
+  ],
+  "아직 프롬프트가 없어요": [
+    "No prompts yet",
+    "暂无提示词",
+    "プロンプトはまだありません"
+  ],
+  "자주 쓰는 프롬프트를 저장해 두고 바로 꺼내 쓰세요.": [
+    "Save frequently used prompts for quick access.",
+    "保存常用提示词，随时快速调用。",
+    "よく使うプロンプトを保存して、すぐに呼び出せます。"
+  ],
+  "최근 사용": [
+    "Recently used",
+    "最近使用",
+    "最近使用"
+  ],
+  "프롬프트 목록": [
+    "Prompt list",
+    "提示词列表",
+    "プロンプト一覧"
+  ],
+  "최근 사용은 마지막으로 쓴 순서로 보여요": [
+    "Recently used prompts are ordered by last use",
+    "最近使用的提示词按最后使用时间排序",
+    "最近使用した順に表示します"
+  ],
+  "{0}순으로 정렬": [
+    "Sort by {0}",
+    "按{0}排序",
+    "{0}順に並べ替え"
+  ],
+  "프롬프트 메뉴": [
+    "Prompt menu",
+    "提示词菜单",
+    "プロンプトメニュー"
+  ],
+  "안내": [
+    "Guide",
+    "指南",
+    "ガイド"
+  ],
+  "템플릿": [
+    "Template",
+    "模板",
+    "テンプレート"
+  ],
+  "채우기": [
+    "Fill",
+    "填写",
+    "入力"
+  ],
+  "완성본": [
+    "Output",
+    "完成结果",
+    "完成文"
+  ],
+  "아직 사용 안 함": [
+    "Not used yet",
+    "尚未使用",
+    "未使用"
+  ],
+  "즐겨찾기 ({0})": [
+    "Favorite ({0})",
+    "收藏（{0}）",
+    "お気に入り（{0}）"
+  ],
+  "편집 ({0})": [
+    "Edit ({0})",
+    "编辑（{0}）",
+    "編集（{0}）"
+  ],
+  "보기": [
+    "View",
+    "查看",
+    "表示"
+  ],
+  "값 초기화": [
+    "Reset values",
+    "重置值",
+    "値をリセット"
+  ],
+  "프롬프트 미리보기": [
+    "Prompt preview",
+    "提示词预览",
+    "プロンプトのプレビュー"
+  ],
+  "변수가 없는 프롬프트예요. 그대로 복사돼요.": [
+    "This prompt has no variables and will be copied as is.",
+    "此提示词没有变量，将直接复制。",
+    "変数がないため、そのままコピーされます。"
+  ],
+  "채우지 않은 변수:": [
+    "Unfilled variables:",
+    "未填写的变量：",
+    "未入力の変数："
+  ],
+  "자": [
+    " characters",
+    "字",
+    "文字"
+  ],
+  "입력하고 사용하기": [
+    "Fill and use",
+    "填写并使用",
+    "入力して使う"
+  ],
+  "완성본 확인": [
+    "Review output",
+    "查看完成结果",
+    "完成文を確認"
+  ],
+  "채워서 복사 ({0})": [
+    "Fill and copy ({0})",
+    "填充后复制（{0}）",
+    "入力してコピー（{0}）"
+  ],
+  "복사 옵션": [
+    "Copy options",
+    "复制选项",
+    "コピーのオプション"
+  ],
+  "복사하고 나면 라이브러리 창을 트레이로 숨겨요": [
+    "Hide the library to the tray after copying",
+    "复制后将库窗口隐藏到托盘",
+    "コピー後にライブラリをトレイに隠します"
+  ],
+  "프롬프트를 선택하면 설명과 내용을 확인할 수 있어요.": [
+    "Select a prompt to see its description and content.",
+    "选择提示词以查看说明和内容。",
+    "プロンプトを選択すると説明と内容を確認できます。"
+  ],
+  " · 알 수 없는 시스템 변수": [
+    " · Unknown system variable",
+    " · 未知系统变量",
+    " · 不明なシステム変数"
+  ],
+  " · 새 변수": [
+    " · New variable",
+    " · 新变量",
+    " · 新しい変数"
+  ],
+  "너는 {{언어}} 개발자야. 아래 코드를 리뷰해줘.": [
+    "You are a {{language}} developer. Review the code below.",
+    "你是一名 {{语言}} 开发者。请审查以下代码。",
+    "あなたは{{言語}}の開発者です。次のコードをレビューしてください。"
+  ],
+  "{{이름}}으로 변수를 만들어요. {{@클립보드}}·{{@오늘}}처럼 @로 시작하면 자동으로 채워져요. ↑↓ 선택 · Tab/Enter 삽입 · Esc 자동완성 닫기": [
+    "Use {{name}} for variables. {{@clipboard}} and {{@today}} fill automatically. ↑↓ Select · Tab/Enter Insert · Esc Close suggestions",
+    "用 {{名称}} 创建变量。{{@clipboard}} 和 {{@today}} 会自动填充。↑↓ 选择 · Tab/Enter 插入 · Esc 关闭建议",
+    "{{名前}}で変数を作成します。{{@clipboard}} と {{@today}} は自動入力されます。↑↓ 選択 · Tab/Enter 挿入 · Esc 候補を閉じる"
+  ],
+  "변수 자동완성": [
+    "Variable suggestions",
+    "变量自动补全",
+    "変数の入力候補"
+  ],
+  "{0}행 {1}열 · {2}자": [
+    "Line {0}, column {1} · {2} characters",
+    "第 {0} 行，第 {1} 列 · {2} 个字符",
+    "{0} 行 {1} 列 · {2} 文字"
+  ],
+  "행": [
+    "Line",
+    "行",
+    "行"
+  ],
+  "열 ·": [
+    "Column ·",
+    "列 ·",
+    "列 ·"
+  ],
+  "템플릿 미리보기": [
+    "Template preview",
+    "模板预览",
+    "テンプレートのプレビュー"
+  ],
+  "이 기기의 복구본을 읽을 수 없어요. 앱을 닫기 전에 작성한 내용을 저장해 주세요.": [
+    "Could not read the recovery draft on this device. Save your work before closing the app.",
+    "无法读取此设备上的恢复草稿。请在关闭应用前保存编辑内容。",
+    "この端末の復元用下書きを読み取れません。アプリを閉じる前に保存してください。"
+  ],
+  "복구본을 읽을 수 없어 지우지 않았어요. 다음 편집에서 내용을 다시 확인해 주세요.": [
+    "Could not read the recovery draft, so it was not deleted. Check it during your next edit.",
+    "无法读取恢复草稿，因此未删除。请下次编辑时检查。",
+    "復元用下書きを読み取れないため削除していません。次の編集時に確認してください。"
+  ],
+  "복구본이 다른 편집 세션에서 변경됐어요. 새로 표시된 내용을 확인한 뒤 다시 선택해 주세요.": [
+    "The recovery draft changed in another session. Review the updated content and choose again.",
+    "恢复草稿已在其他会话更改。请检查更新内容后重新选择。",
+    "別のセッションで復元用下書きが変更されました。更新された内容を確認して選び直してください。"
+  ],
+  "클립보드가 비어 있어요": [
+    "The clipboard is empty",
+    "剪贴板为空",
+    "クリップボードは空です"
+  ],
+  "붙여넣지 못했어요": [
+    "Could not paste",
+    "无法粘贴",
+    "貼り付けできませんでした"
+  ],
+  "{0} 클립보드에서 붙여넣기": [
+    "Paste {0} from clipboard",
+    "从剪贴板粘贴 {0}",
+    "クリップボードから{0}に貼り付け"
+  ],
+  "붙여넣기": [
+    "Paste",
+    "粘贴",
+    "貼り付け"
+  ],
+  "선택하세요": [
+    "Choose an option",
+    "请选择",
+    "選択してください"
+  ],
+  "창을 고정하지 못했어요": [
+    "Could not pin the window",
+    "无法固定窗口",
+    "ウィンドウを固定できませんでした"
+  ],
+  "결과 {0}{1}": [
+    "Results {0}{1}",
+    "结果 {0}{1}",
+    "結果 {0}{1}"
+  ],
+  "다시 불러오는 중…": [
+    "Reloading…",
+    "正在重新加载…",
+    "再読み込み中…"
+  ],
+  "라이브러리를 불러오지 못했어요": [
+    "Could not load the library",
+    "无法加载库",
+    "ライブラリを読み込めませんでした"
+  ],
+  "다른 검색어를 입력해 보세요": [
+    "Try another search term",
+    "请尝试其他关键词",
+    "別のキーワードを試してください"
+  ],
+  "라이브러리에 프롬프트를 추가해 보세요 (Ctrl+L)": [
+    "Add prompts to your library (Ctrl+L)",
+    "向库中添加提示词（Ctrl+L）",
+    "ライブラリにプロンプトを追加してください（Ctrl+L）"
+  ],
+  "↑↓ 선택": [
+    "↑↓ Select",
+    "↑↓ 选择",
+    "↑↓ 選択"
+  ],
+  "Tab 다음 변수": [
+    "Tab Next variable",
+    "Tab 下一个变量",
+    "Tab 次の変数"
+  ],
+  "변수 {0}": [
+    "Variables {0}",
+    "变量 {0}",
+    "変数 {0}"
+  ],
+  "변수 없음": [
+    "No variables",
+    "无变量",
+    "変数なし"
+  ],
+  "지난 값 불러옴": [
+    "Previous values loaded",
+    "已载入上次的值",
+    "前回の値を読み込み済み"
+  ],
+  "완성본 미리보기": [
+    "Output preview",
+    "完成结果预览",
+    "完成文のプレビュー"
+  ],
+  "빈 변수": [
+    "Empty variables",
+    "空变量",
+    "空の変数"
+  ],
+  "비어 있는 변수": [
+    "Unfilled variables",
+    "未填写的变量",
+    "未入力の変数"
+  ],
+  "복사하고 닫기": [
+    "Copy and close",
+    "复制并关闭",
+    "コピーして閉じる"
+  ],
+  "복사만": [
+    "Copy only",
+    "仅复制",
+    "コピーのみ"
+  ],
+  "붙여넣을 곳: {0}": [
+    "Paste into: {0}",
+    "粘贴目标：{0}",
+    "貼り付け先：{0}"
+  ],
+  "이전 창": [
+    "Previous window",
+    "上一个窗口",
+    "前のウィンドウ"
+  ],
+  "자동 붙여넣기 꺼짐 · 클립보드에만 복사해요": [
+    "Auto-paste off · Copy to clipboard only",
+    "自动粘贴已关闭 · 仅复制到剪贴板",
+    "自動貼り付けオフ · クリップボードへのコピーのみ"
+  ],
+  "여러 줄 · Ctrl+Enter로 붙여넣기": [
+    "Multiple lines · Ctrl+Enter to paste",
+    "多行 · Ctrl+Enter 粘贴",
+    "複数行 · Ctrl+Enterで貼り付け"
+  ],
+  "{0}에 클립보드 붙여넣기": [
+    "Paste clipboard into {0}",
+    "将剪贴板粘贴至 {0}",
+    "{0}にクリップボードを貼り付け"
+  ],
+  "클립보드 내용으로 채우기": [
+    "Fill from clipboard",
+    "用剪贴板内容填充",
+    "クリップボードの内容を入力"
+  ],
+  "비어 있어요": [
+    "Empty",
+    "为空",
+    "空です"
+  ],
+  "최근 사용순": [
+    "Recently used",
+    "最近使用顺序",
+    "最近使った順"
+  ],
+  "많이 쓴 순": [
+    "Most used",
+    "使用次数最多",
+    "使用回数順"
+  ],
+  "이름순": [
+    "Name",
+    "名称顺序",
+    "名前順"
+  ],
+  "만든 순": [
+    "Created",
+    "创建顺序",
+    "作成順"
+  ],
+  "카테고리 없음": [
+    "No category",
+    "无分类",
+    "カテゴリなし"
+  ],
+  "{0}회": [
+    "{0} times",
+    "{0} 次",
+    "{0}回"
+  ],
+  "최근: {0}": [
+    "Recent: {0}",
+    "最近：{0}",
+    "最近：{0}"
+  ],
+  "결과": [
+    "Results",
+    "结果",
+    "結果"
+  ],
+  "프롬프트가 없어요": [
+    "No prompts",
+    "没有提示词",
+    "プロンプトがありません"
+  ],
+  "프롬프트 찾기": [
+    "Find prompts",
+    "查找提示词",
+    "プロンプトを検索"
+  ],
+  "프롬프트 찾기 (초성도 돼요)": [
+    "Find prompts (Korean initials supported)",
+    "查找提示词（支持韩语首字母）",
+    "プロンプトを検索（韓国語の頭子音対応）"
+  ],
+  "범위": [
+    "Scope",
+    "范围",
+    "範囲"
+  ],
+  "전체 카테고리": [
+    "All categories",
+    "全部分类",
+    "全カテゴリ"
+  ],
+  "창 고정": [
+    "Pin window",
+    "固定窗口",
+    "ウィンドウを固定"
+  ],
+  "창 고정 해제": [
+    "Unpin window",
+    "取消固定窗口",
+    "固定を解除"
+  ],
+  "창 고정 (다른 곳을 눌러도 닫히지 않아요)": [
+    "Pin window (stays open when you click elsewhere)",
+    "固定窗口（点击其他位置不会关闭）",
+    "ウィンドウを固定（他の場所をクリックしても閉じません）"
+  ],
+  "라이브러리 열기 (Ctrl+L)": [
+    "Open library (Ctrl+L)",
+    "打开库（Ctrl+L）",
+    "ライブラリを開く（Ctrl+L）"
+  ],
+  "프롬프트를 불러오는 중": [
+    "Loading prompts",
+    "正在加载提示词",
+    "プロンプトを読み込み中"
+  ],
+  "프롬프트를 불러오지 못했어요": [
+    "Could not load prompts",
+    "无法加载提示词",
+    "プロンプトを読み込めませんでした"
+  ],
+  "명령 모음": [
+    "Command bar",
+    "命令栏",
+    "コマンドバー"
+  ],
+  "탐색 창 너비": [
+    "Navigation pane width",
+    "导航窗格宽度",
+    "ナビゲーションペインの幅"
+  ],
+  "읽기 창 너비": [
+    "Reading pane width",
+    "阅读窗格宽度",
+    "閲覧ペインの幅"
+  ],
+  "읽기 창": [
+    "Reading pane",
+    "阅读窗格",
+    "閲覧ペイン"
+  ],
+  "명령": [
+    "Commands",
+    "命令",
+    "コマンド"
+  ],
+  "목록 보기": [
+    "List view",
+    "列表视图",
+    "一覧表示"
+  ],
+  "삭제 되돌리기": [
+    "Undo deletion",
+    "撤销删除",
+    "削除を元に戻す"
+  ],
+  "프롬프트 {0}개를 삭제했어요": [
+    "Deleted {0} prompts",
+    "已删除 {0} 个提示词",
+    "{0}件のプロンプトを削除しました"
+  ],
+  "다음 삭제 또는 앱 종료 전까지 되돌릴 수 있어요.": [
+    "You can undo until the next deletion or app exit.",
+    "下次删除或退出应用前可撤销。",
+    "次の削除またはアプリ終了まで元に戻せます。"
+  ],
+  "처리 중…": [
+    "Working…",
+    "正在处理…",
+    "処理中…"
+  ],
+  "프롬프트": [
+    "Prompts",
+    "提示词",
+    "プロンプト"
+  ],
+  "Shift+클릭, Shift+Space": [
+    "Shift+Click, Shift+Space",
+    "Shift+点击、Shift+Space",
+    "Shift+クリック、Shift+Space"
+  ],
+  "범위 선택": [
+    "Select range",
+    "范围选择",
+    "範囲選択"
+  ],
+  "정리 목록에서 이동": [
+    "Navigate the bulk list",
+    "浏览批量整理列表",
+    "整理一覧内を移動"
+  ],
+  "선택 항목 삭제": [
+    "Delete selected items",
+    "删除所选项目",
+    "選択項目を削除"
+  ],
+  "다중 선택 해제": [
+    "Clear multiple selection",
+    "取消多选",
+    "複数選択を解除"
+  ],
+  "편집기": [
+    "Editor",
+    "编辑器",
+    "エディター"
+  ],
+  "변수 자동완성 선택·삽입": [
+    "Select and insert variable suggestion",
+    "选择并插入变量建议",
+    "変数の候補を選択・挿入"
+  ],
+  "자동완성 또는 편집기 닫기": [
+    "Close suggestions or editor",
+    "关闭建议或编辑器",
+    "入力候補またはエディターを閉じる"
+  ],
+  "도킹 패널": [
+    "Dock panel",
+    "停靠面板",
+    "ドックパネル"
+  ],
+  "도킹 목록에서 이동": [
+    "Navigate the dock list",
+    "浏览停靠列表",
+    "ドック一覧内を移動"
+  ],
+  "카테고리 접기·펼치기": [
+    "Collapse or expand category",
+    "折叠或展开分类",
+    "カテゴリを折りたたむ・展開する"
+  ],
+  "선택한 프롬프트 복사": [
+    "Copy selected prompt",
+    "复制所选提示词",
+    "選択したプロンプトをコピー"
+  ],
+  "검색 지우기 또는 패널 숨기기": [
+    "Clear search or hide panel",
+    "清除搜索或隐藏面板",
+    "検索をクリアまたはパネルを隠す"
+  ],
+  "탐색": [
+    "Navigation",
+    "导航",
+    "ナビゲーション"
+  ],
+  "검색": [
+    "Search",
+    "搜索",
+    "検索"
+  ],
+  "목록에서 이동": [
+    "Navigate the list",
+    "浏览列表",
+    "一覧内を移動"
+  ],
+  "바로 가기 메뉴": [
+    "Context menu",
+    "上下文菜单",
+    "コンテキストメニュー"
+  ],
+  "메뉴 모음": [
+    "Menu bar",
+    "菜单栏",
+    "メニューバー"
+  ],
+  "새로 고침": [
+    "Refresh",
+    "刷新",
+    "更新"
+  ],
+  "키보드 단축키": [
+    "Keyboard shortcuts",
+    "键盘快捷键",
+    "キーボードショートカット"
+  ],
+  "빠른 호출 시작하기": [
+    "Get started with Quick Open",
+    "开始使用快速调用",
+    "クイック起動を使ってみる"
+  ],
+  "다른 앱에서 {0} 키를 눌러 빠른 호출을 열고 프롬프트를 검색하세요.": [
+    "Press {0} in another app to open Quick Open and search your prompts.",
+    "在其他应用中按 {0} 打开快速调用并搜索提示词。",
+    "別のアプリで {0} を押すとクイック起動が開き、プロンプトを検索できます。"
+  ],
+  "전역 단축키가 꺼져 있어요.": [
+    "The global shortcut is off.",
+    "全局快捷键已关闭。",
+    "グローバルショートカットはオフです。"
+  ],
+  "전역 단축키 상태를 확인할 수 없어요.": [
+    "The global shortcut status is unavailable.",
+    "无法确认全局快捷键的状态。",
+    "グローバルショートカットの状態を確認できません。"
+  ],
+  "{0} 키를 전역 단축키로 등록하지 못했어요.": [
+    "Could not register {0} as the global shortcut.",
+    "无法将 {0} 注册为全局快捷键。",
+    "{0} をグローバルショートカットとして登録できませんでした。"
+  ],
+  "알림 영역의 PromptBox 메뉴에서 빠른 호출을 열 수 있어요.": [
+    "You can open Quick Open from the PromptBox menu in the system tray.",
+    "也可以通过系统托盘中的 PromptBox 菜单打开快速调用。",
+    "通知領域の PromptBox メニューからクイック起動を開けます。"
+  ],
+  "설정의 빠르게 열기에서 단축키를 바꿀 수 있어요.": [
+    "Change the shortcut under Quick access in Settings.",
+    "在设置的「快速打开」中可以更改快捷键。",
+    "設定の「すばやく開く」でショートカットを変更できます。"
+  ],
+  "빠른 호출 검색창에서 Enter를 누르면 이전 앱에 붙여넣어요.": [
+    "Press Enter in Quick Open search to paste into the previous app.",
+    "在快速调用的搜索框中按 Enter，即可粘贴到上一个应用。",
+    "クイック起動の検索欄で Enter を押すと、直前のアプリに貼り付けます。"
+  ],
+  "빠른 호출 검색창에서 Enter를 누르면 복사하고 창을 닫아요.": [
+    "Press Enter in Quick Open search to copy and close the window.",
+    "在快速调用的搜索框中按 Enter，即可复制并关闭窗口。",
+    "クイック起動の検索欄で Enter を押すと、コピーしてウィンドウを閉じます。"
+  ],
+  "‘복사만’을 선택하거나 텍스트가 선택되지 않은 상태에서 Ctrl+C를 누르면 클립보드에 복사해요.": [
+    "Choose Copy only, or press Ctrl+C with no text selected, to copy to the clipboard.",
+    "选择「仅复制」，或在未选中文本时按 Ctrl+C，将内容复制到剪贴板。",
+    "「コピーのみ」を選ぶか、テキストを選択していない状態で Ctrl+C を押すと、クリップボードにコピーします。"
+  ],
+  "Windows 로그인 시 트레이에서 시작": [
+    "Start in the tray when I sign in to Windows",
+    "登录 Windows 时在系统托盘启动",
+    "Windows サインイン時に通知領域で起動"
+  ],
+  "Windows에 로그인하면 라이브러리 창을 열지 않고 PromptBox를 시작해요.": [
+    "Start PromptBox at Windows sign-in with the library window hidden.",
+    "登录 Windows 时启动 PromptBox，并将资料库窗口保持隐藏。",
+    "Windows へのサインイン時に、ライブラリウィンドウを閉じた状態で PromptBox を起動します。"
+  ],
+  "다시 열려면 작업 표시줄의 PromptBox 트레이 아이콘을 클릭하세요. 아이콘이 보이지 않으면 숨겨진 아이콘 표시(∧)를 여세요.": [
+    "To reopen, click the PromptBox tray icon on the taskbar. If it’s hidden, open Show hidden icons (∧).",
+    "如需重新打开，请点击任务栏中的 PromptBox 托盘图标。如果看不到图标，请打开「显示隐藏的图标」(∧)。",
+    "再表示するには、タスクバーの PromptBox 通知領域アイコンをクリックします。見つからない場合は、隠れているアイコンの表示 (∧) を開きます。"
+  ],
+  "Windows 시작 설정을 확인하지 못했어요.": [
+    "Could not read the Windows startup setting.",
+    "无法读取 Windows 启动设置。",
+    "Windows の起動設定を確認できませんでした。"
+  ],
+  "Windows 시작 설정을 바꾸지 못했어요.": [
+    "Could not change the Windows startup setting.",
+    "无法更改 Windows 启动设置。",
+    "Windows の起動設定を変更できませんでした。"
+  ],
+  "프롬프트박스 정보": [
+    "About PromptBox",
+    "关于 PromptBox",
+    "PromptBoxについて"
+  ],
+  "자주 쓰는 프롬프트를 저장해 두고 변수를 채워 바로 붙여넣는 데스크톱 앱이에요.": [
+    "A desktop app to save reusable prompts, fill variables, and paste them into any app.",
+    "保存常用提示词、填写变量并粘贴到任何应用的桌面工具。",
+    "よく使うプロンプトを保存し、変数を入力してすぐに貼り付けられるデスクトップアプリです。"
+  ],
+  "변수 있음": [
+    "With variables",
+    "包含变量",
+    "変数あり"
+  ],
+  "새 카테고리…": [
+    "New category…",
+    "新建分类…",
+    "新しいカテゴリ…"
+  ],
+  "가져오기 (합치기)…": [
+    "Import (merge)…",
+    "导入（合并）…",
+    "インポート（結合）…"
+  ],
+  "가져오기 (전체 바꾸기)…": [
+    "Import (replace all)…",
+    "导入（全部替换）…",
+    "インポート（全体を置換）…"
+  ],
+  "내보내기…": [
+    "Export…",
+    "导出…",
+    "エクスポート…"
+  ],
+  "설정…": [
+    "Settings…",
+    "设置…",
+    "設定…"
+  ],
+  "창 닫기": [
+    "Close window",
+    "关闭窗口",
+    "ウィンドウを閉じる"
+  ],
+  "끝내기": [
+    "Quit",
+    "退出",
+    "終了"
+  ],
+  "변수 값 초기화": [
+    "Reset variable values",
+    "重置变量值",
+    "変数の値をリセット"
+  ],
+  "찾기": [
+    "Find",
+    "查找",
+    "検索"
+  ],
+  "도킹 창을 열지 못했어요": [
+    "Could not open the dock",
+    "无法打开停靠面板",
+    "ドックを開けませんでした"
+  ],
+  "정렬": [
+    "Sort",
+    "排序",
+    "並べ替え"
+  ],
+  "변수 있는 것만": [
+    "With variables only",
+    "仅含变量",
+    "変数があるもののみ"
+  ],
+  "탐색 창": [
+    "Navigation pane",
+    "导航窗格",
+    "ナビゲーションペイン"
+  ],
+  "레이아웃 초기화": [
+    "Reset layout",
+    "重置布局",
+    "レイアウトをリセット"
+  ],
+  "파일": [
+    "File",
+    "文件",
+    "ファイル"
+  ],
+  "도움말": [
+    "Help",
+    "帮助",
+    "ヘルプ"
+  ],
+  "이름 바꾸기…": [
+    "Rename…",
+    "重命名…",
+    "名前の変更…"
+  ],
+  "위로 이동": [
+    "Move up",
+    "上移",
+    "上へ移動"
+  ],
+  "아래로 이동": [
+    "Move down",
+    "下移",
+    "下へ移動"
+  ],
+  "이 카테고리에 새 프롬프트": [
+    "New prompt in this category",
+    "在此分类中新建提示词",
+    "このカテゴリに新しいプロンプト"
+  ],
+  "삭제…": [
+    "Delete…",
+    "删除…",
+    "削除…"
+  ],
+  "{0} 메뉴": [
+    "{0} menu",
+    "{0} 菜单",
+    "{0}のメニュー"
+  ],
+  "카테고리 메뉴": [
+    "Category menu",
+    "分类菜单",
+    "カテゴリメニュー"
+  ],
+  "카테고리 추가": [
+    "Add category",
+    "添加分类",
+    "カテゴリを追加"
+  ],
+  "태그 없음": [
+    "No tags",
+    "无标签",
+    "タグなし"
+  ],
+  "#{0} {1}개": [
+    "#{0} {1} items",
+    "#{0} {1} 项",
+    "#{0} {1}件"
+  ],
+  "#{0} · {1}개": [
+    "#{0} · {1} items",
+    "#{0} · {1} 项",
+    "#{0} · {1}件"
+  ],
+  "접기": [
+    "Collapse",
+    "折叠",
+    "折りたたむ"
+  ],
+  "모두 보기 ({0})": [
+    "Show all ({0})",
+    "显示全部（{0}）",
+    "すべて表示（{0}）"
+  ],
+  "검색 — 이름, 태그, 본문, 초성": [
+    "Search — name, tags, content, Korean initials",
+    "搜索 — 名称、标签、正文、韩语首字母",
+    "検索 — 名前、タグ、本文、韓国語の頭子音"
+  ],
+  "프롬프트 검색": [
+    "Search prompts",
+    "搜索提示词",
+    "プロンプトを検索"
+  ],
+  "상태 표시줄": [
+    "Status bar",
+    "状态栏",
+    "ステータスバー"
+  ],
+  "개 항목": [
+    "items",
+    "个项目",
+    "件"
+  ],
+  "선택:": [
+    "Selected:",
+    "已选：",
+    "選択："
+  ],
+  "읽기 전용 — 저장 안 됨": [
+    "Read-only — not saved",
+    "只读 — 未保存",
+    "読み取り専用 — 未保存"
+  ],
+  "자동 저장됨": [
+    "Saved automatically",
+    "已自动保存",
+    "自動保存済み"
+  ],
+  "어디서든 빠른 호출 창을 여는 단축키": [
+    "Shortcut to open Quick Access from any app",
+    "从任何应用打开快速调用的快捷键",
+    "どのアプリからでもクイックアクセスを開くショートカット"
+  ],
+  "빠른 호출": [
+    "Quick Access",
+    "快速调用",
+    "クイックアクセス"
+  ],
+  " (등록 안 됨)": [
+    " (not registered)",
+    "（未注册）",
+    "（未登録）"
+  ],
+  "라이브러리 상태": [
+    "Library status",
+    "库状态",
+    "ライブラリの状態"
+  ],
+  "최소화": [
+    "Minimize",
+    "最小化",
+    "最小化"
+  ],
+  "이전 크기로 복원": [
+    "Restore window",
+    "还原窗口",
+    "元のサイズに戻す"
+  ],
+  "최대화": [
+    "Maximize",
+    "最大化",
+    "最大化"
+  ],
+  "프롬프트박스 — {0}": [
+    "PromptBox — {0}",
+    "PromptBox — {0}",
+    "PromptBox — {0}"
+  ],
+  "알 수 없는 문제가 생겼어요. 다시 시도해 주세요.": [
+    "Something went wrong. Please try again.",
+    "发生未知问题，请重试。",
+    "問題が発生しました。再試行してください。"
+  ],
+  "입력값을 기억하지 못했어요": [
+    "Could not remember input values",
+    "无法记住输入值",
+    "入力値を記憶できませんでした"
+  ],
+  "현재 입력은 사용할 수 있지만 앱을 다시 열면 사라질 수 있어요. 필요한 내용은 복사해 주세요.": [
+    "You can use the current input, but it may disappear when you reopen the app. Copy anything you need.",
+    "当前输入仍可使用，但重新打开应用后可能丢失。请复制需要保留的内容。",
+    "現在の入力は使用できますが、アプリを開き直すと消える可能性があります。必要な内容をコピーしてください。"
+  ],
+  "프롬프트를 삭제하지 못했어요": [
+    "Could not delete prompts",
+    "无法删除提示词",
+    "プロンプトを削除できませんでした"
+  ],
+  "삭제를 되돌리지 못했어요": [
+    "Could not undo deletion",
+    "无法撤销删除",
+    "削除を元に戻せませんでした"
+  ],
+  "프롬프트 {0}개를 복원했어요": [
+    "Restored {0} prompts",
+    "已恢复 {0} 个提示词",
+    "{0}件のプロンプトを復元しました"
+  ],
+  "전역 단축키를 쓸 수 없어요": [
+    "Global shortcut unavailable",
+    "全局快捷键不可用",
+    "グローバルショートカットを使用できません"
+  ],
+  "즐겨찾기를 바꾸지 못했어요": [
+    "Could not update favorites",
+    "无法更改收藏",
+    "お気に入りを変更できませんでした"
+  ],
+  "사용 기록을 저장하지 못했어요": [
+    "Could not save usage history",
+    "无法保存使用记录",
+    "使用履歴を保存できませんでした"
+  ],
+  "창을 숨기지 못했어요": [
+    "Could not hide the window",
+    "无法隐藏窗口",
+    "ウィンドウを隠せませんでした"
+  ],
+  "복사하지 못했어요": [
+    "Could not copy",
+    "无法复制",
+    "コピーできませんでした"
+  ],
+  "비어 있는 변수: {0}": [
+    "Unfilled variables: {0}",
+    "未填写的变量：{0}",
+    "未入力の変数：{0}"
+  ],
+  "프롬프트가 클립보드에 있어요.": [
+    "The prompt is on your clipboard.",
+    "提示词已复制到剪贴板。",
+    "プロンプトをクリップボードにコピーしました。"
+  ],
+  "변수 {0}개를 채우지 않은 템플릿이 클립보드에 있어요.": [
+    "The template is on your clipboard with {0} unfilled variables.",
+    "模板已复制到剪贴板，其中 {0} 个变量未填写。",
+    "{0}個の未入力変数を含むテンプレートをコピーしました。"
+  ],
+  "변수 {0}개를 채운 프롬프트가 클립보드에 있어요.": [
+    "The prompt is on your clipboard with {0} variables filled.",
+    "已填写 {0} 个变量的提示词已复制到剪贴板。",
+    "{0}個の変数を入力したプロンプトをコピーしました。"
+  ],
+  "복사했어요": [
+    "Copied",
+    "已复制",
+    "コピーしました"
+  ],
+  "호출 대상이 바뀌었어요": [
+    "The target has changed",
+    "调用目标已更改",
+    "呼び出し先が変更されました"
+  ],
+  "이전 프롬프트는 클립보드에 있어요. 현재 창에서는 다시 선택해 주세요.": [
+    "The previous prompt is on the clipboard. Select again in the current window.",
+    "上一个提示词已复制到剪贴板。请在当前窗口中重新选择。",
+    "前のプロンプトはクリップボードにあります。現在のウィンドウで選び直してください。"
+  ],
+  "{0} 프롬프트는 클립보드에 복사해 두었어요.": [
+    "{0} The prompt has been copied to the clipboard.",
+    "{0} 提示词已复制到剪贴板。",
+    "{0} プロンプトはクリップボードにコピー済みです。"
+  ],
+  "라이브러리를 다시 읽지 못했어요": [
+    "Could not reload the library",
+    "无法重新读取库",
+    "ライブラリを再読み込みできませんでした"
+  ],
+  "프롬프트를 저장하지 못했어요": [
+    "Could not save the prompt",
+    "无法保存提示词",
+    "プロンプトを保存できませんでした"
+  ],
+  "프롬프트를 복제하지 못했어요": [
+    "Could not duplicate the prompt",
+    "无法复制提示词副本",
+    "プロンプトを複製できませんでした"
+  ],
+  "카테고리를 저장하지 못했어요": [
+    "Could not save the category",
+    "无法保存分类",
+    "カテゴリを保存できませんでした"
+  ],
+  "카테고리를 삭제하지 못했어요": [
+    "Could not delete the category",
+    "无法删除分类",
+    "カテゴリを削除できませんでした"
+  ],
+  "카테고리 순서를 바꾸지 못했어요": [
+    "Could not reorder categories",
+    "无法更改分类顺序",
+    "カテゴリの順序を変更できませんでした"
+  ],
+  "내보냈어요": [
+    "Exported",
+    "已导出",
+    "エクスポートしました"
+  ],
+  "프롬프트 {0}개를 파일로 저장했어요.": [
+    "Saved {0} prompts to a file.",
+    "已将 {0} 个提示词保存到文件。",
+    "{0}件のプロンプトをファイルに保存しました。"
+  ],
+  "가져오지 못했어요": [
+    "Could not import",
+    "无法导入",
+    "インポートできませんでした"
+  ],
+  "가져왔어요": [
+    "Imported",
+    "已导入",
+    "インポートしました"
+  ],
+  "이제 프롬프트 {0}개, 카테고리 {1}개가 있어요.": [
+    "Your library now has {0} prompts and {1} categories.",
+    "库中现有 {0} 个提示词和 {1} 个分类。",
+    "プロンプトは{0}件、カテゴリは{1}件になりました。"
+  ],
+  "데이터 폴더를 열지 못했어요": [
+    "Could not open the data folder",
+    "无法打开数据文件夹",
+    "データフォルダを開けませんでした"
+  ],
+  "프롬프트를 옮기지 못했어요": [
+    "Could not move the prompt",
+    "无法移动提示词",
+    "プロンプトを移動できませんでした"
+  ],
+  "옮겼어요": [
+    "Moved",
+    "已移动",
+    "移動しました"
+  ],
+  "‘{0}’ — ‘{1}’ 카테고리로 옮겼어요.": [
+    "Moved “{0}” to “{1}”.",
+    "已将“{0}”移至“{1}”分类。",
+    "「{0}」を「{1}」カテゴリに移動しました。"
+  ],
+  "일괄 변경을 저장하지 못했어요": [
+    "Could not save bulk changes",
+    "无法保存批量更改",
+    "一括変更を保存できませんでした"
+  ],
+  "{0}개 변경을 저장했어요": [
+    "Saved {0} changes",
+    "已保存 {0} 项更改",
+    "{0}件の変更を保存しました"
+  ],
+  "라이브러리 창을 열지 못했어요": [
+    "Could not open the library window",
+    "无法打开库窗口",
+    "ライブラリウィンドウを開けませんでした"
+  ],
+  "프롬프트박스를 끝내지 못했어요": [
+    "Could not quit PromptBox",
+    "无法退出 PromptBox",
+    "PromptBoxを終了できませんでした"
+  ],
+  "‘{0}’ 검색 결과": [
+    "Search results for “{0}”",
+    "“{0}”的搜索结果",
+    "「{0}」の検索結果"
+  ],
+  "기본 예제": [
+    "Built-in examples",
+    "内置示例",
+    "標準サンプル"
+  ],
+  "기본 예제 언어": [
+    "Example language",
+    "示例语言",
+    "サンプルの言語"
+  ],
+  "기본 예제 언어 변경": [
+    "Change example language",
+    "更改示例语言",
+    "サンプルの言語を変更"
+  ],
+  "변경 중…": [
+    "Changing…",
+    "正在更改…",
+    "変更中…"
+  ],
+  "기본 예제 언어를 바꾸지 못했어요": [
+    "Could not change the example language",
+    "无法更改示例语言",
+    "サンプルの言語を変更できませんでした"
+  ],
+  "지원하지 않는 예제 언어예요.": [
+    "Unsupported example language.",
+    "不支持的示例语言。",
+    "対応していないサンプル言語です。"
+  ],
+  "기본 예제 {0}개의 언어를 바꿨어요.": [
+    "Changed the language of {0} built-in examples.",
+    "已更改 {0} 个内置示例的语言。",
+    "標準サンプル {0} 件の言語を変更しました。"
+  ],
+  "화면 언어를 바꿔도 저장된 프롬프트는 바뀌지 않아요. 기본 예제는 여기서 별도로 바꿀 수 있어요.": [
+    "Changing the interface language does not change saved prompts. Change the built-in examples separately here.",
+    "更改界面语言不会修改已保存的提示词。您可以在这里单独更改内置示例。",
+    "画面の言語を変えても保存済みのプロンプトは変わりません。標準サンプルはこちらで別途変更できます。"
+  ],
+  "수정하지 않은 예제 {0}개가 바뀌어요. 직접 작성·수정한 항목은 보존하고, 삭제한 예제는 다시 추가하지 않아요.": [
+    "{0} unedited examples will change. Personal and edited items are preserved; deleted examples are not restored.",
+    "将更改 {0} 个未修改的示例。保留自建或修改过的条目，不恢复已删除的示例。",
+    "未編集のサンプル {0} 件を変更します。自作・編集済みの項目は保持し、削除済みのサンプルは復元しません。"
+  ],
+  "변경 전 라이브러리를 백업하며 즐겨찾기와 사용 기록을 유지해요. 입력값은 번역하지 않아요.": [
+    "A backup is saved before changes. Favorites and usage history are retained. Input values are not translated.",
+    "更改前会备份库，并保留收藏和使用记录。不会翻译输入值。",
+    "変更前にライブラリをバックアップします。お気に入りと使用履歴を保持し、入力値は翻訳しません。"
+  ],
+  "클립보드 변수를 채우지 못했어요": [
+    "Couldn't fill the clipboard variable",
+    "无法填入剪贴板变量",
+    "クリップボード変数に入力できませんでした"
+  ],
+  "클립보드를 읽지 못해 실행을 멈췄어요. 다시 시도해 주세요.": [
+    "Stopped because the clipboard couldn't be read. Please try again.",
+    "无法读取剪贴板，操作已停止。请重试。",
+    "クリップボードを読み取れなかったため処理を停止しました。もう一度お試しください。"
+  ],
+  "시작 안내": [
+    "Getting started",
+    "入门指南",
+    "はじめに"
+  ],
+  "예제로 시작하기": [
+    "Start with an example",
+    "从示例开始",
+    "サンプルから始める"
+  ],
+  "자동 실행 설정": [
+    "Startup settings",
+    "启动设置",
+    "自動起動の設定"
+  ],
+  "브라우저 모드에서도 기본 예제로 변수 채우기와 복사를 바로 체험할 수 있어요.": [
+    "Try filling in variables and copying a built-in example right in your browser.",
+    "在浏览器中也能用内置示例体验填写变量和复制。",
+    "ブラウザーでも標準のサンプルで変数の入力とコピーを試せます。"
+  ],
+  "시스템 변수 삽입": [
+    "Insert system variable",
+    "插入系统变量",
+    "システム変数を挿入"
+  ],
+  "오늘 요일": [
+    "Day of the week",
+    "当前星期",
+    "今日の曜日"
+  ],
+  "진단": [
+    "Diagnostics",
+    "诊断",
+    "診断"
+  ],
+  "진단 정보 복사": [
+    "Copy diagnostic information",
+    "复制诊断信息",
+    "診断情報をコピー"
+  ],
+  "프롬프트 본문과 개인 경로를 제외한 상태 정보만 복사해요.": [
+    "Copies status information only. Prompt contents and personal file paths are excluded.",
+    "仅复制状态信息，不包含提示词正文和个人文件路径。",
+    "状態情報のみコピーします。プロンプト本文や個人のファイルパスは含まれません。"
+  ],
+  "진단 정보를 복사했어요": [
+    "Diagnostic information copied",
+    "诊断信息已复制",
+    "診断情報をコピーしました"
+  ],
+  "최근 크래시 기록: {0}": [
+    "Last crash: {0}",
+    "最近一次崩溃：{0}",
+    "直近のクラッシュ記録：{0}"
+  ],
+  "크래시 기록 없음": [
+    "No crashes recorded",
+    "没有崩溃记录",
+    "クラッシュ記録なし"
+  ],
+  "진단 정보를 불러오지 못했어요": [
+    "Couldn't load diagnostic information",
+    "无法加载诊断信息",
+    "診断情報を読み込めませんでした"
+  ],
+  "도킹 창을 준비하고 있어요. 잠시 후 다시 시도해 주세요.": [
+    "The dock is starting. Try again in a moment.",
+    "停靠面板正在启动，请稍后重试。",
+    "ドッキングパネルを準備中です。しばらくしてからお試しください。"
+  ],
+  "현재 사용 중인 데이터 파일이나 자동 백업 위치에는 내보낼 수 없어요. 다른 파일 이름을 선택해 주세요.": [
+    "Choose a different file name or folder. An export cannot overwrite the current data file or an automatic backup.",
+    "不能将数据导出到正在使用的数据文件或自动备份位置。请选择其他文件名或文件夹。",
+    "使用中のデータファイルや自動バックアップ先にはエクスポートできません。別のファイル名またはフォルダーを選んでください。"
+  ],
+  "원본 라이브러리 파일이 없어 최근 자동 백업에서 복구했어요.": [
+    "The original library file was missing. The latest automatic backup was restored.",
+    "找不到原始库文件，已从最近的自动备份恢复。",
+    "元のライブラリファイルがないため、直近の自動バックアップから復元しました。"
+  ],
+  "도킹 창을 준비하고 있어요. 잠시 뒤 다시 시도해 주세요.": [
+    "The dock is starting. Try again in a moment.",
+    "停靠面板正在启动，请稍后重试。",
+    "ドッキングパネルを準備中です。しばらくしてからお試しください。"
+  ],
+  "데이터 파일과 자동 백업에는 내보낼 수 없어요. 다른 파일 이름이나 폴더를 선택해 주세요.": [
+    "Choose a different file name or folder. An export cannot overwrite the current data file or an automatic backup.",
+    "不能将数据导出到正在使用的数据文件或自动备份位置。请选择其他文件名或文件夹。",
+    "使用中のデータファイルや自動バックアップ先にはエクスポートできません。別のファイル名またはフォルダーを選んでください。"
+  ],
+  "크래시 기록은 있지만 발생 시각을 확인할 수 없어요.": [
+    "A crash was recorded, but its time is unknown.",
+    "有崩溃记录，但无法确定发生时间。",
+    "クラッシュの記録はありますが、発生時刻は不明です。"
+  ],
+  "진단 정보를 복사하는 중…": [
+    "Copying diagnostics…",
+    "正在复制诊断信息…",
+    "診断情報をコピーしています…"
+  ],
+  "라이브러리 파일이 없어 직전 백업에서 복구했어요.": [
+    "The original library file was missing. The latest automatic backup was restored.",
+    "找不到原始库文件，已从最近的自动备份恢复。",
+    "元のライブラリファイルがないため、直近の自動バックアップから復元しました。"
+  ],
+  "기록": [
+    "History",
+    "历史记录",
+    "履歴"
+  ],
+  "버전 기록": [
+    "Version history",
+    "版本历史",
+    "バージョン履歴"
+  ],
+  "저장된 이전 버전 ({0})": [
+    "Previous versions ({0})",
+    "已保存的历史版本（{0}）",
+    "保存済みの過去のバージョン（{0}）"
+  ],
+  "아직 저장된 이전 기록이 없어요.": [
+    "No previous versions have been saved yet.",
+    "还没有保存过历史版本。",
+    "過去のバージョンはまだ保存されていません。"
+  ],
+  "프롬프트를 편집해 저장하면 최근 10개 버전이 자동으로 보관돼요.": [
+    "When you save changes to a prompt, its 10 most recent previous versions are kept automatically.",
+    "每次编辑并保存提示词时，系统都会自动保留最近的 10 个历史版本。",
+    "プロンプトを編集して保存すると、変更前のバージョンが直近10件まで自動で保存されます。"
+  ],
+  "버전 기록을 불러오는 중...": [
+    "Loading version history…",
+    "正在加载版本历史…",
+    "バージョン履歴を読み込み中…"
+  ],
+  "버전 기록을 불러오지 못했어요": [
+    "Couldn't load version history",
+    "无法加载版本历史",
+    "バージョン履歴を読み込めませんでした"
+  ],
+  "현재 버전과 비교": [
+    "Compare with current version",
+    "与当前版本比较",
+    "現在のバージョンと比較"
+  ],
+  "이 버전으로 복원": [
+    "Restore this version",
+    "恢复到此版本",
+    "このバージョンに戻す"
+  ],
+  "복원하는 중...": [
+    "Restoring…",
+    "正在恢复…",
+    "復元中…"
+  ],
+  "이전 버전으로 복원했어요": [
+    "Previous version restored",
+    "已恢复到历史版本",
+    "以前のバージョンに戻しました"
+  ],
+  "버전을 복원하지 못했어요": [
+    "Couldn't restore this version",
+    "无法恢复此版本",
+    "このバージョンを復元できませんでした"
+  ],
+  "변경 항목": [
+    "Changed fields",
+    "有更改的字段",
+    "変更された項目"
+  ],
+  "변경 없음": [
+    "No changes",
+    "无更改",
+    "変更なし"
+  ],
+  "사용 현황": [
+    "Usage overview",
+    "使用概览",
+    "利用状況"
+  ],
+  "로컬에 저장된 사용 횟수와 마지막 사용 시각을 기준으로 보여줘요.": [
+    "Figures are based on the usage counts and last-used times saved on this device.",
+    "统计数据来自此设备上保存的使用次数和上次使用时间。",
+    "この端末に保存された使用回数と最終使用日時をもとに集計しています。"
+  ],
+  "전체 프롬프트": [
+    "Total prompts",
+    "提示词总数",
+    "プロンプト総数"
+  ],
+  "총 사용 횟수": [
+    "Total uses",
+    "总使用次数",
+    "合計使用回数"
+  ],
+  "최근 30일 활성": [
+    "Used in the last 30 days",
+    "近 30 天内使用过",
+    "過去30日間に使用"
+  ],
+  "자주 쓰는 프롬프트": [
+    "Most-used prompts",
+    "常用提示词",
+    "よく使うプロンプト"
+  ],
+  "카테고리별 현황": [
+    "Usage by category",
+    "各分类使用情况",
+    "カテゴリ別の利用状況"
+  ],
+  "아직 사용 기록이 없어요. 프롬프트를 복사하거나 붙여넣어 보세요.": [
+    "No usage recorded yet. Copy or paste a prompt to get started.",
+    "还没有使用记录。试试复制或粘贴一个提示词。",
+    "使用履歴はまだありません。プロンプトをコピーするか、貼り付けてみましょう。"
+  ],
+  "미사용 프롬프트 정리하기": [
+    "Organize unused prompts",
+    "整理未使用的提示词",
+    "未使用のプロンプトを整理"
+  ],
+  "{0}개 · {1}회": [
+    "Prompts: {0} · Uses: {1}",
+    "{0} 个提示词 · 使用 {1} 次",
+    "{0} 件 · 使用 {1} 回"
+  ],
+  "전체 {0}개 중 결과 {1}개 · 선택 {2}개": [
+    "Showing {1} of {0} · {2} selected",
+    "共 {0} 项，显示 {1} 项 · 已选 {2} 项",
+    "全 {0} 件中 {1} 件を表示 · {2} 件を選択中"
+  ],
+  "상위 검색·보기 필터가 함께 적용돼 있어요.": [
+    "The library’s search and view filters also apply here.",
+    "这里也会应用库的搜索条件和视图筛选条件。",
+    "ライブラリの検索条件と表示フィルターも適用されています。"
+  ],
+  "상위 필터까지 모두 초기화": [
+    "Reset all filters, including library filters",
+    "重置所有筛选条件，包括库的筛选条件",
+    "ライブラリのフィルターも含めてすべてリセット"
+  ],
+  "현재 라이브러리: 프롬프트 {0}개, 카테고리 {1}개, 즐겨찾기 {2}개": [
+    "Current library: {0} prompts, {1} categories, {2} favorites",
+    "当前库：{0} 个提示词，{1} 个分类，{2} 个收藏",
+    "現在のライブラリ：プロンプト {0} 件、カテゴリ {1} 件、お気に入り {2} 件"
+  ],
+  "교체 전에 현재 라이브러리는 자동 백업으로 보관되며, 이전 버전 기록은 새 라이브러리에 맞게 초기화돼요.": [
+    "Before replacement, the current library is backed up automatically. Version history starts fresh with the new library.",
+    "替换前会自动备份当前库。版本历史将随新库重新开始记录。",
+    "置き換える前に、現在のライブラリは自動でバックアップされます。バージョン履歴は新しいライブラリで最初から記録されます。"
+  ],
+  "먼저 백업 내보내기": [
+    "Export a backup first",
+    "先导出备份",
+    "先にバックアップを書き出す"
+  ],
+  "스마트 검색: tag:태그, cat:카테고리, fav:true, var:true": [
+    "Smart search: tag:tag, cat:category, fav:true, var:true",
+    "智能搜索：tag:标签、cat:分类、fav:true、var:true",
+    "スマート検索：tag:タグ、cat:カテゴリ、fav:true、var:true"
+  ],
+  "복원할 버전을 찾지 못했어요.": [
+    "The version you want to restore could not be found.",
+    "找不到要恢复的版本。",
+    "復元するバージョンが見つかりませんでした。"
+  ],
+  "다른 창에서 프롬프트가 수정되어 복원하지 못했어요. 최신 내용을 확인한 뒤 다시 시도해 주세요.": [
+    "Couldn't restore the version because the prompt changed in another window. Review the latest changes and try again.",
+    "提示词已在其他窗口中修改，无法恢复。请查看最新内容后重试。",
+    "別のウィンドウでプロンプトが変更されたため、復元できませんでした。最新の内容を確認してからもう一度お試しください。"
+  ],
+  "이전 버전 기록을 저장하지 못했어요.": [
+    "Couldn't save the previous version.",
+    "无法保存历史版本。",
+    "以前のバージョンを保存できませんでした。"
+  ],
+  "추가": [
+    "Add",
+    "添加",
+    "追加"
+  ],
+  "변경된 줄만 보기": [
+    "Show changed lines only",
+    "仅显示更改的行",
+    "変更された行のみ表示"
+  ],
+  "전체 줄 보기": [
+    "Show all lines",
+    "显示所有行",
+    "すべての行を表示"
+  ],
+  "다른 창에서 프롬프트가 수정돼 최신 기록을 다시 불러왔어요. 변경 내용을 확인한 뒤 복원해 주세요.": [
+    "This prompt changed in another window. Its version history has been refreshed. Review the changes before restoring.",
+    "提示词已在其他窗口中修改，版本历史已刷新。请先查看更改，再恢复版本。",
+    "別のウィンドウでプロンプトが変更されたため、最新の履歴を読み込みました。変更内容を確認してから復元してください。"
+  ],
+  "삭제된 카테고리 ({0}) — 복원 시 현재 카테고리({1})가 유지돼요.": [
+    "The category {0} was deleted. Restoring this version keeps the current category ({1}).",
+    "分类（{0}）已删除。恢复此版本时将保留当前分类（{1}）。",
+    "カテゴリ（{0}）は削除されています。復元すると現在のカテゴリ（{1}）が維持されます。"
+  ],
+  "클립보드 변수는 복사를 이용하세요": [
+    "Use Copy to fill the clipboard variable",
+    "请使用复制功能填入剪贴板变量",
+    "クリップボード変数を埋めるにはコピーを使ってください"
+  ],
+  "입력 {0}/{1}": [
+    "Filled {0}/{1}",
+    "已填写 {0}/{1}",
+    "入力済み {0}/{1}"
+  ],
+  "약 {0} 토큰 (추정)": [
+    "Estimated tokens: {0}",
+    "约 {0} 个词元",
+    "約 {0} トークン（推定）"
+  ],
+  "미리보기 기준": [
+    "Based on the preview",
+    "根据预览内容计算",
+    "プレビューに基づく値"
+  ],
+  "전체 프롬프트 보기": [
+    "View all prompts",
+    "查看全部提示词",
+    "すべてのプロンプトを表示"
+  ],
+  "선택한 항목이 변경되어 작업을 취소했어요. 목록을 확인한 뒤 다시 실행해 주세요.": [
+    "The selected items changed, so the action was canceled. Check the list and try again.",
+    "所选项目已更改，操作已取消。请检查列表后重试。",
+    "選択した項目が変更されたため、操作をキャンセルしました。一覧を確認してからもう一度お試しください。"
+  ],
+  "복사하고 붙여넣기": [
+    "Copy and paste",
+    "复制并粘贴",
+    "コピーして貼り付け"
+  ],
+  "Ctrl+Enter로 복사": [
+    "Ctrl+Enter to copy",
+    "按 Ctrl+Enter 复制",
+    "Ctrl+Enterでコピー"
+  ],
+  "선택 후 입력": [
+    "Select and fill in",
+    "选择并填写",
+    "選択して入力"
+  ],
+  "교체 전 자동 백업에 실패해 기존 라이브러리를 유지했어요. 백업 파일이 다른 프로그램에서 열려 있는지 확인한 뒤 다시 시도해 주세요.": [
+    "The automatic backup failed, so your current library was kept. Check whether the backup file is open in another program and try again.",
+    "替换前自动备份失败，已保留原有的库。请检查备份文件是否被其他程序打开，然后重试。",
+    "置き換え前の自動バックアップに失敗したため、元のライブラリを保持しました。バックアップファイルが別のプログラムで開かれていないか確認してから、もう一度お試しください。"
+  ],
+  "이전 버전 스냅샷을 저장하지 못해 복원을 취소했어요. 기존 프롬프트는 그대로 유지돼요.": [
+    "Restoration was canceled because a copy of the current version could not be saved. Your prompt is unchanged.",
+    "无法保存恢复前的版本快照，已取消恢复。现有提示词保持不变。",
+    "復元前のバージョンを保存できなかったため、復元をキャンセルしました。プロンプトは元のままです。"
+  ],
+  "저장된 버전 기록 파일이 손상되어 따로 보관하고 새로 시작했어요.": [
+    "The version history file was damaged. It was kept separately, and a new history was started.",
+    "版本历史文件已损坏，已将其单独保存并开始记录新的版本历史。",
+    "バージョン履歴ファイルが破損していたため、別に保管し、新しい履歴の記録を開始しました。"
+  ],
+  "버전 비교": [
+    "Compare versions",
+    "版本比较",
+    "バージョン比較"
+  ],
+  "시각 확인 불가": [
+    "Time unknown",
+    "时间未知",
+    "時刻不明"
+  ],
+  "안내 탭과 읽기 창에서 보여요": [
+    "Shown in the Guide tab and the reading pane",
+    "显示在指南标签页和阅读窗格中",
+    "ガイドタブと閲覧ペインに表示されます"
+  ],
+  "{0}개": [
+    "Items: {0}",
+    "{0} 项",
+    "{0} 件"
+  ],
+  "바로 실행": [
+    "Run now",
+    "立即执行",
+    "すぐに実行"
+  ],
+  "이전 도킹 설정을 복원하지 못했어요.": [
+    "Could not restore the previous dock setting.",
+    "无法恢复之前的停靠设置。",
+    "以前のドック設定を復元できませんでした。"
+  ],
+  "어디서든 단축키로 프롬프트를 찾고, {{변수}}와 시스템 변수({0})를 채워 바로 복사하거나 붙여넣을 수 있어요.": [
+    "Find prompts from anywhere with a shortcut, fill {{variables}} and system variables ({0}), and copy or paste right away.",
+    "随时通过快捷键查找提示词，填写 {{变量}} 和系统变量（{0}），立即复制或粘贴。",
+    "どこからでもショートカットでプロンプトを探し、{{変数}}とシステム変数（{0}）を入力してすぐにコピーまたは貼り付けできます。"
+  ]
+}

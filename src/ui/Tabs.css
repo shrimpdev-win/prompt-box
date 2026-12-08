@@ -1,0 +1,39 @@
+/* Tabs: 32px flat tabs, secondary text, selected = primary semibold + 2px accent underline. */
+.pb-tabs {
+  display: flex;
+  flex: none;
+  gap: 2px;
+  height: 32px;
+}
+
+.pb-tabs__tab {
+  height: 32px;
+  margin: 0;
+  padding: 0 8px;
+  border: 0;
+  background: transparent;
+  color: var(--pb-color-text-secondary);
+  font: var(--pb-font-body);
+  white-space: nowrap;
+}
+
+.pb-tabs__tab:hover {
+  color: var(--pb-color-text-primary);
+}
+
+.pb-tabs__tab[aria-selected='true'] {
+  color: var(--pb-color-text-primary);
+  font-weight: var(--pb-font-weight-strong);
+  box-shadow: inset 0 -2px 0 var(--pb-color-accent);
+}
+
+.pb-tabs__tab:focus-visible {
+  outline-offset: -2px;
+  box-shadow: inset 0 0 0 1px var(--pb-color-focus-inner);
+}
+
+.pb-tabs__tab[aria-selected='true']:focus-visible {
+  box-shadow:
+    inset 0 -2px 0 var(--pb-color-accent),
+    inset 0 0 0 1px var(--pb-color-focus-inner);
+}

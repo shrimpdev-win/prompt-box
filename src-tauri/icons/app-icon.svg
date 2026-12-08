@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="bg" x1="120" y1="64" x2="904" y2="960" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1D78E8"/>
+      <stop offset="52%" stop-color="#0C56BC"/>
+      <stop offset="100%" stop-color="#073782"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="512" y1="0" x2="512" y2="1024" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.34"/>
+      <stop offset="45%" stop-color="#FFFFFF" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#001233" stop-opacity="0.22"/>
+    </linearGradient>
+    <linearGradient id="pill" x1="396" y1="406" x2="628" y2="514" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0EA5E9"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+    <linearGradient id="cardShadow" x1="512" y1="264" x2="512" y2="856" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#031D4E" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#031D4E" stop-opacity="0.46"/>
+    </linearGradient>
+  </defs>
+  <!-- Fluent squircle container -->
+  <rect x="24" y="24" width="976" height="976" rx="228" fill="url(#bg)"/>
+  <rect x="34" y="34" width="956" height="956" rx="218" fill="none" stroke="url(#rim)" stroke-width="18"/>
+  <!-- Stacked back prompt card (box depth) -->
+  <rect x="236" y="168" width="552" height="176" rx="68" fill="#8DC8FF" fill-opacity="0.36"/>
+  <!-- Soft drop shadow behind front prompt card -->
+  <rect x="176" y="276" width="672" height="560" rx="108" fill="url(#cardShadow)"/>
+  <!-- Main crisp white prompt card -->
+  <rect x="176" y="252" width="672" height="552" rx="108" fill="#FFFFFF"/>
+  <!-- Bold curly variable braces { } -->
+  <path d="M364 374 C318 374 304 396 304 432 V458 C304 484 290 498 266 504 C290 510 304 524 304 550 V576 C304 612 318 634 364 634"
+        fill="none" stroke="#0C56BC" stroke-width="58" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M660 374 C706 374 720 396 720 432 V458 C720 484 734 498 758 504 C734 510 720 524 720 550 V576 C720 612 706 634 660 634"
+        fill="none" stroke="#0C56BC" stroke-width="58" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Highlighted variable pill inside braces -->
+  <rect x="408" y="446" width="208" height="116" rx="58" fill="url(#pill)"/>
+  <circle cx="468" cy="504" r="20" fill="#FFFFFF"/>
+  <rect x="506" y="488" width="66" height="32" rx="16" fill="#FFFFFF" fill-opacity="0.92"/>
+  <!-- Bottom prompt text bar -->
+  <rect x="308" y="694" width="268" height="44" rx="22" fill="#CBD9EE"/>
+  <rect x="604" y="694" width="112" height="44" rx="22" fill="#38BDF8"/>
+</svg>

@@ -1,0 +1,1149 @@
+{
+  "revision": 3,
+  "locales": {
+    "ko": {
+      "categories": [
+        {
+          "id": "cat-coding",
+          "name": "코딩",
+          "icon": "code"
+        },
+        {
+          "id": "cat-writing",
+          "name": "글쓰기",
+          "icon": "pen"
+        },
+        {
+          "id": "cat-translate",
+          "name": "번역",
+          "icon": "translate"
+        },
+        {
+          "id": "cat-summary",
+          "name": "요약·정리",
+          "icon": "list"
+        },
+        {
+          "id": "cat-work",
+          "name": "업무·메일",
+          "icon": "mail"
+        },
+        {
+          "id": "cat-study",
+          "name": "학습",
+          "icon": "book"
+        },
+        {
+          "id": "cat-marketing",
+          "name": "마케팅",
+          "icon": "megaphone"
+        },
+        {
+          "id": "cat-image",
+          "name": "이미지 생성",
+          "icon": "image"
+        }
+      ],
+      "samples": {
+        "pb3-dev-00": {
+          "categoryId": "cat-coding",
+          "contentFingerprint": "d647a225ca7083fb",
+          "templateFingerprint": "5b2d013a19e769d4",
+          "templateLength": 636
+        },
+        "pb3-dev-01": {
+          "categoryId": "cat-coding",
+          "contentFingerprint": "2a6b6678f5e10ee3",
+          "templateFingerprint": "e9ad1b7ab622e23c",
+          "templateLength": 663
+        },
+        "pb3-dev-02": {
+          "categoryId": "cat-coding",
+          "contentFingerprint": "c1b3d96c8000d135",
+          "templateFingerprint": "456ae6f200c4d86c",
+          "templateLength": 617
+        },
+        "pb3-dev-03": {
+          "categoryId": "cat-coding",
+          "contentFingerprint": "c666cdf5674668a5",
+          "templateFingerprint": "dffc546a510472e1",
+          "templateLength": 660
+        },
+        "pb3-dev-04": {
+          "categoryId": "cat-coding",
+          "contentFingerprint": "4c69d520291ed433",
+          "templateFingerprint": "9aa2b494b675ab15",
+          "templateLength": 689
+        },
+        "pb3-writing-00": {
+          "categoryId": "cat-writing",
+          "contentFingerprint": "f617320025e45d2b",
+          "templateFingerprint": "9c98fe078555d630",
+          "templateLength": 559
+        },
+        "pb3-writing-01": {
+          "categoryId": "cat-writing",
+          "contentFingerprint": "bccee6b39bb3f83a",
+          "templateFingerprint": "625d921ae1428c71",
+          "templateLength": 551
+        },
+        "pb3-writing-02": {
+          "categoryId": "cat-writing",
+          "contentFingerprint": "b37fb1de10ae5d20",
+          "templateFingerprint": "bb63bb3e5dd5dddd",
+          "templateLength": 564
+        },
+        "pb3-writing-03": {
+          "categoryId": "cat-writing",
+          "contentFingerprint": "5fa27eb3e3eda8bd",
+          "templateFingerprint": "d0097b4f7c10e4e9",
+          "templateLength": 590
+        },
+        "pb3-writing-04": {
+          "categoryId": "cat-writing",
+          "contentFingerprint": "ef7ea355a53b16b9",
+          "templateFingerprint": "47931036f957355f",
+          "templateLength": 549
+        },
+        "pb3-translation-00": {
+          "categoryId": "cat-translate",
+          "contentFingerprint": "0e73a48ffe7784d0",
+          "templateFingerprint": "ecb59f9f8fcbb854",
+          "templateLength": 527
+        },
+        "pb3-translation-01": {
+          "categoryId": "cat-translate",
+          "contentFingerprint": "f1199c6d0be44516",
+          "templateFingerprint": "cf082aaaa9c0373b",
+          "templateLength": 556
+        },
+        "pb3-translation-02": {
+          "categoryId": "cat-translate",
+          "contentFingerprint": "c0f5462f7dcfea2d",
+          "templateFingerprint": "f70dbe1c531218c5",
+          "templateLength": 542
+        },
+        "pb3-translation-03": {
+          "categoryId": "cat-translate",
+          "contentFingerprint": "96ef8658a7576123",
+          "templateFingerprint": "02167dfc8516feb4",
+          "templateLength": 548
+        },
+        "pb3-translation-04": {
+          "categoryId": "cat-translate",
+          "contentFingerprint": "84f8c7a081a772a5",
+          "templateFingerprint": "d764c612fe8bb47a",
+          "templateLength": 586
+        },
+        "pb3-summary-00": {
+          "categoryId": "cat-summary",
+          "contentFingerprint": "a75f5f2b18f8ff59",
+          "templateFingerprint": "ed55acfc0343162c",
+          "templateLength": 539
+        },
+        "pb3-summary-01": {
+          "categoryId": "cat-summary",
+          "contentFingerprint": "0073628430289d8b",
+          "templateFingerprint": "346b938db66e3d81",
+          "templateLength": 566
+        },
+        "pb3-summary-02": {
+          "categoryId": "cat-summary",
+          "contentFingerprint": "cd0b8d2fa7c998bf",
+          "templateFingerprint": "9654f5aba494f460",
+          "templateLength": 569
+        },
+        "pb3-summary-03": {
+          "categoryId": "cat-summary",
+          "contentFingerprint": "9cc0c190829e660e",
+          "templateFingerprint": "02f568038d75df1e",
+          "templateLength": 578
+        },
+        "pb3-summary-04": {
+          "categoryId": "cat-summary",
+          "contentFingerprint": "19ed3cae897bd739",
+          "templateFingerprint": "d9a22e6446f46063",
+          "templateLength": 578
+        },
+        "pb3-work-00": {
+          "categoryId": "cat-work",
+          "contentFingerprint": "584bc37571716732",
+          "templateFingerprint": "ceb1916c77ff15e7",
+          "templateLength": 592
+        },
+        "pb3-work-01": {
+          "categoryId": "cat-work",
+          "contentFingerprint": "02e855882df9a155",
+          "templateFingerprint": "6c22fbfcc397c81e",
+          "templateLength": 591
+        },
+        "pb3-work-02": {
+          "categoryId": "cat-work",
+          "contentFingerprint": "40bfced41e0770d8",
+          "templateFingerprint": "693d74663e109b14",
+          "templateLength": 612
+        },
+        "pb3-work-03": {
+          "categoryId": "cat-work",
+          "contentFingerprint": "da747fcb7e756490",
+          "templateFingerprint": "0ba6fd12a951f082",
+          "templateLength": 589
+        },
+        "pb3-work-04": {
+          "categoryId": "cat-work",
+          "contentFingerprint": "a56df04b44a850b6",
+          "templateFingerprint": "ee06e061b5c29eb7",
+          "templateLength": 622
+        },
+        "pb3-study-00": {
+          "categoryId": "cat-study",
+          "contentFingerprint": "7311c58268562678",
+          "templateFingerprint": "e50901eb230c9842",
+          "templateLength": 602
+        },
+        "pb3-study-01": {
+          "categoryId": "cat-study",
+          "contentFingerprint": "269132e21b9706a0",
+          "templateFingerprint": "2b2b470824b6389e",
+          "templateLength": 604
+        },
+        "pb3-study-02": {
+          "categoryId": "cat-study",
+          "contentFingerprint": "c843807ec6ea00c4",
+          "templateFingerprint": "c7813f87d699565b",
+          "templateLength": 623
+        },
+        "pb3-study-03": {
+          "categoryId": "cat-study",
+          "contentFingerprint": "1689821e94732fe7",
+          "templateFingerprint": "6a11dfcd514a90a0",
+          "templateLength": 605
+        },
+        "pb3-study-04": {
+          "categoryId": "cat-study",
+          "contentFingerprint": "6292defc97a1454e",
+          "templateFingerprint": "1028de881d5df29b",
+          "templateLength": 609
+        },
+        "pb3-marketing-00": {
+          "categoryId": "cat-marketing",
+          "contentFingerprint": "26f64ae8340741a1",
+          "templateFingerprint": "27ca81e50c0c06ea",
+          "templateLength": 587
+        },
+        "pb3-marketing-01": {
+          "categoryId": "cat-marketing",
+          "contentFingerprint": "4d951173220cb5b5",
+          "templateFingerprint": "365fcf5a983188c9",
+          "templateLength": 620
+        },
+        "pb3-marketing-02": {
+          "categoryId": "cat-marketing",
+          "contentFingerprint": "7d77edb93782a1c5",
+          "templateFingerprint": "f5ac90aa7a164309",
+          "templateLength": 593
+        },
+        "pb3-marketing-03": {
+          "categoryId": "cat-marketing",
+          "contentFingerprint": "96cdccd69d37ac3c",
+          "templateFingerprint": "74653670fb83e038",
+          "templateLength": 628
+        },
+        "pb3-marketing-04": {
+          "categoryId": "cat-marketing",
+          "contentFingerprint": "7b5abe532718e644",
+          "templateFingerprint": "fad90a7b21638962",
+          "templateLength": 608
+        },
+        "pb3-image-00": {
+          "categoryId": "cat-image",
+          "contentFingerprint": "5fc8ee7ea7a1931a",
+          "templateFingerprint": "4cf577f9e960a29b",
+          "templateLength": 621
+        },
+        "pb3-image-01": {
+          "categoryId": "cat-image",
+          "contentFingerprint": "81524c550f0e9b61",
+          "templateFingerprint": "20521b290e737e6f",
+          "templateLength": 629
+        },
+        "pb3-image-02": {
+          "categoryId": "cat-image",
+          "contentFingerprint": "2c75a70e63229cb7",
+          "templateFingerprint": "6f8598934ab30f06",
+          "templateLength": 589
+        },
+        "pb3-image-03": {
+          "categoryId": "cat-image",
+          "contentFingerprint": "5a07f4551fb4fe01",
+          "templateFingerprint": "b248b394f229ee58",
+          "templateLength": 620
+        },
+        "pb3-image-04": {
+          "categoryId": "cat-image",
+          "contentFingerprint": "4f8a7f6050805a79",
+          "templateFingerprint": "190651ae1a0fbef6",
+          "templateLength": 635
+        }
+      }
+    },
+    "en": {
+      "categories": [
+        {
+          "id": "cat-coding",
+          "name": "Coding",
+          "icon": "code"
+        },
+        {
+          "id": "cat-writing",
+          "name": "Writing",
+          "icon": "pen"
+        },
+        {
+          "id": "cat-translate",
+          "name": "Translation",
+          "icon": "translate"
+        },
+        {
+          "id": "cat-summary",
+          "name": "Summaries",
+          "icon": "list"
+        },
+        {
+          "id": "cat-work",
+          "name": "Work & email",
+          "icon": "mail"
+        },
+        {
+          "id": "cat-study",
+          "name": "Learning",
+          "icon": "book"
+        },
+        {
+          "id": "cat-marketing",
+          "name": "Marketing",
+          "icon": "megaphone"
+        },
+        {
+          "id": "cat-image",
+          "name": "Image creation",
+          "icon": "image"
+        }
+      ],
+      "samples": {
+        "pb3-dev-00": {
+          "categoryId": "cat-coding",
+          "contentFingerprint": "596f273fbb7c2a68",
+          "templateFingerprint": "bb6e32e55e4bfe11",
+          "templateLength": 1388
+        },
+        "pb3-dev-01": {
+          "categoryId": "cat-coding",
+          "contentFingerprint": "d1dd69919aed2518",
+          "templateFingerprint": "110e48b254705f98",
+          "templateLength": 1481
+        },
+        "pb3-dev-02": {
+          "categoryId": "cat-coding",
+          "contentFingerprint": "61a452c4b1dbf439",
+          "templateFingerprint": "64c2452c7207e108",
+          "templateLength": 1329
+        },
+        "pb3-dev-03": {
+          "categoryId": "cat-coding",
+          "contentFingerprint": "3c243829c40ce766",
+          "templateFingerprint": "ccfd5978c5a9d283",
+          "templateLength": 1427
+        },
+        "pb3-dev-04": {
+          "categoryId": "cat-coding",
+          "contentFingerprint": "fb137fa56ac05675",
+          "templateFingerprint": "e922c6f7ce49d7fc",
+          "templateLength": 1418
+        },
+        "pb3-writing-00": {
+          "categoryId": "cat-writing",
+          "contentFingerprint": "4b2806ce6dcd4b66",
+          "templateFingerprint": "47d85d599c36957b",
+          "templateLength": 1335
+        },
+        "pb3-writing-01": {
+          "categoryId": "cat-writing",
+          "contentFingerprint": "46a705231dd31504",
+          "templateFingerprint": "5d693be1cdbb05d6",
+          "templateLength": 1321
+        },
+        "pb3-writing-02": {
+          "categoryId": "cat-writing",
+          "contentFingerprint": "5366776b18f8fc97",
+          "templateFingerprint": "7784a616122b63e4",
+          "templateLength": 1319
+        },
+        "pb3-writing-03": {
+          "categoryId": "cat-writing",
+          "contentFingerprint": "27dc8ed4d0099bfd",
+          "templateFingerprint": "1d48f249d7eca64d",
+          "templateLength": 1431
+        },
+        "pb3-writing-04": {
+          "categoryId": "cat-writing",
+          "contentFingerprint": "0c27547b7e850a8a",
+          "templateFingerprint": "f57ceabb9f32a854",
+          "templateLength": 1310
+        },
+        "pb3-translation-00": {
+          "categoryId": "cat-translate",
+          "contentFingerprint": "3b7ecbe4932f0e67",
+          "templateFingerprint": "2d14183ebba13f07",
+          "templateLength": 1297
+        },
+        "pb3-translation-01": {
+          "categoryId": "cat-translate",
+          "contentFingerprint": "01834237fc359eac",
+          "templateFingerprint": "eab17393b4e92e50",
+          "templateLength": 1335
+        },
+        "pb3-translation-02": {
+          "categoryId": "cat-translate",
+          "contentFingerprint": "9f1012bc5efd4500",
+          "templateFingerprint": "200045081c8fda51",
+          "templateLength": 1318
+        },
+        "pb3-translation-03": {
+          "categoryId": "cat-translate",
+          "contentFingerprint": "7d3c192dcbfd9484",
+          "templateFingerprint": "17e977e8e25e187a",
+          "templateLength": 1246
+        },
+        "pb3-translation-04": {
+          "categoryId": "cat-translate",
+          "contentFingerprint": "7dccc8b6bb88a885",
+          "templateFingerprint": "ad058a4249e0f9fb",
+          "templateLength": 1301
+        },
+        "pb3-summary-00": {
+          "categoryId": "cat-summary",
+          "contentFingerprint": "20cf718d6151dfc8",
+          "templateFingerprint": "d40cd5f38c029c7f",
+          "templateLength": 1244
+        },
+        "pb3-summary-01": {
+          "categoryId": "cat-summary",
+          "contentFingerprint": "e1c8c96246e58956",
+          "templateFingerprint": "095778a25413dac0",
+          "templateLength": 1302
+        },
+        "pb3-summary-02": {
+          "categoryId": "cat-summary",
+          "contentFingerprint": "73af902486473814",
+          "templateFingerprint": "a718de0401944417",
+          "templateLength": 1242
+        },
+        "pb3-summary-03": {
+          "categoryId": "cat-summary",
+          "contentFingerprint": "adddae595936c2ef",
+          "templateFingerprint": "6c8e549ab8d6356a",
+          "templateLength": 1311
+        },
+        "pb3-summary-04": {
+          "categoryId": "cat-summary",
+          "contentFingerprint": "b9bc1057d307b0b7",
+          "templateFingerprint": "6d7c43aebc8d6a04",
+          "templateLength": 1258
+        },
+        "pb3-work-00": {
+          "categoryId": "cat-work",
+          "contentFingerprint": "a23dd411d2295e72",
+          "templateFingerprint": "d16adb57f55551f7",
+          "templateLength": 1316
+        },
+        "pb3-work-01": {
+          "categoryId": "cat-work",
+          "contentFingerprint": "6dcdc76f7d100fb4",
+          "templateFingerprint": "0748e917d6aacb1b",
+          "templateLength": 1373
+        },
+        "pb3-work-02": {
+          "categoryId": "cat-work",
+          "contentFingerprint": "af3beb2fdc5649b0",
+          "templateFingerprint": "db98fe8cba8c9f30",
+          "templateLength": 1415
+        },
+        "pb3-work-03": {
+          "categoryId": "cat-work",
+          "contentFingerprint": "2d1fced6d3efb40d",
+          "templateFingerprint": "18868d275b419d34",
+          "templateLength": 1361
+        },
+        "pb3-work-04": {
+          "categoryId": "cat-work",
+          "contentFingerprint": "5e7d9f1620b7ead7",
+          "templateFingerprint": "81f576cd45870bb7",
+          "templateLength": 1329
+        },
+        "pb3-study-00": {
+          "categoryId": "cat-study",
+          "contentFingerprint": "e25c9fc0d9028d16",
+          "templateFingerprint": "1266dbe45f22f97f",
+          "templateLength": 1414
+        },
+        "pb3-study-01": {
+          "categoryId": "cat-study",
+          "contentFingerprint": "f2cfa8bb10c8553d",
+          "templateFingerprint": "c1271f3ea05f8477",
+          "templateLength": 1371
+        },
+        "pb3-study-02": {
+          "categoryId": "cat-study",
+          "contentFingerprint": "396d92252398d89f",
+          "templateFingerprint": "b88762b02ae09c37",
+          "templateLength": 1469
+        },
+        "pb3-study-03": {
+          "categoryId": "cat-study",
+          "contentFingerprint": "0e1e55293f8b0cba",
+          "templateFingerprint": "efd938900bbdc0ed",
+          "templateLength": 1441
+        },
+        "pb3-study-04": {
+          "categoryId": "cat-study",
+          "contentFingerprint": "a410fe2755b7d47e",
+          "templateFingerprint": "677aed0d824f0044",
+          "templateLength": 1363
+        },
+        "pb3-marketing-00": {
+          "categoryId": "cat-marketing",
+          "contentFingerprint": "b5e77c4f08df7eb1",
+          "templateFingerprint": "7d0422d8f5b34344",
+          "templateLength": 1419
+        },
+        "pb3-marketing-01": {
+          "categoryId": "cat-marketing",
+          "contentFingerprint": "7e6842da03d585e9",
+          "templateFingerprint": "7cb90fe61f6eb87a",
+          "templateLength": 1452
+        },
+        "pb3-marketing-02": {
+          "categoryId": "cat-marketing",
+          "contentFingerprint": "6b338c518157f16d",
+          "templateFingerprint": "4035a457de8e616a",
+          "templateLength": 1326
+        },
+        "pb3-marketing-03": {
+          "categoryId": "cat-marketing",
+          "contentFingerprint": "42e454190c8b19c7",
+          "templateFingerprint": "987e405fa40fabe2",
+          "templateLength": 1444
+        },
+        "pb3-marketing-04": {
+          "categoryId": "cat-marketing",
+          "contentFingerprint": "4995742cdf58fdc9",
+          "templateFingerprint": "fd3f7dd4a0d726dc",
+          "templateLength": 1454
+        },
+        "pb3-image-00": {
+          "categoryId": "cat-image",
+          "contentFingerprint": "7b8a0225967735c0",
+          "templateFingerprint": "d712b6f9c2a51263",
+          "templateLength": 1441
+        },
+        "pb3-image-01": {
+          "categoryId": "cat-image",
+          "contentFingerprint": "a70533b3b810f497",
+          "templateFingerprint": "464444d77da18e2c",
+          "templateLength": 1470
+        },
+        "pb3-image-02": {
+          "categoryId": "cat-image",
+          "contentFingerprint": "fe68eb41f91e6073",
+          "templateFingerprint": "92bd9c3617910adc",
+          "templateLength": 1346
+        },
+        "pb3-image-03": {
+          "categoryId": "cat-image",
+          "contentFingerprint": "7d8072a4d46a50b0",
+          "templateFingerprint": "223cf3bcb427b1ad",
+          "templateLength": 1485
+        },
+        "pb3-image-04": {
+          "categoryId": "cat-image",
+          "contentFingerprint": "a064b7158fdeb463",
+          "templateFingerprint": "4d7d4fdf509d130a",
+          "templateLength": 1424
+        }
+      }
+    },
+    "zh": {
+      "categories": [
+        {
+          "id": "cat-coding",
+          "name": "编程",
+          "icon": "code"
+        },
+        {
+          "id": "cat-writing",
+          "name": "写作",
+          "icon": "pen"
+        },
+        {
+          "id": "cat-translate",
+          "name": "翻译",
+          "icon": "translate"
+        },
+        {
+          "id": "cat-summary",
+          "name": "摘要整理",
+          "icon": "list"
+        },
+        {
+          "id": "cat-work",
+          "name": "工作与邮件",
+          "icon": "mail"
+        },
+        {
+          "id": "cat-study",
+          "name": "学习",
+          "icon": "book"
+        },
+        {
+          "id": "cat-marketing",
+          "name": "营销",
+          "icon": "megaphone"
+        },
+        {
+          "id": "cat-image",
+          "name": "图像创作",
+          "icon": "image"
+        }
+      ],
+      "samples": {
+        "pb3-dev-00": {
+          "categoryId": "cat-coding",
+          "contentFingerprint": "fa3d4fcd405142ce",
+          "templateFingerprint": "49339d2908fe9daf",
+          "templateLength": 491
+        },
+        "pb3-dev-01": {
+          "categoryId": "cat-coding",
+          "contentFingerprint": "4d5da578eb730342",
+          "templateFingerprint": "cdc3ae2d3955f283",
+          "templateLength": 499
+        },
+        "pb3-dev-02": {
+          "categoryId": "cat-coding",
+          "contentFingerprint": "69f9eda7d53d8c61",
+          "templateFingerprint": "1b38c96758804d51",
+          "templateLength": 469
+        },
+        "pb3-dev-03": {
+          "categoryId": "cat-coding",
+          "contentFingerprint": "69b587617379c4a6",
+          "templateFingerprint": "8e630ee1f4af14e9",
+          "templateLength": 482
+        },
+        "pb3-dev-04": {
+          "categoryId": "cat-coding",
+          "contentFingerprint": "6e28c5821cd13d2b",
+          "templateFingerprint": "5a2e4d868ea65170",
+          "templateLength": 472
+        },
+        "pb3-writing-00": {
+          "categoryId": "cat-writing",
+          "contentFingerprint": "0ffa63c6a9c82e79",
+          "templateFingerprint": "c1342b9bbc7029c8",
+          "templateLength": 450
+        },
+        "pb3-writing-01": {
+          "categoryId": "cat-writing",
+          "contentFingerprint": "1524b455c2edd410",
+          "templateFingerprint": "54431aae64ce7bfb",
+          "templateLength": 432
+        },
+        "pb3-writing-02": {
+          "categoryId": "cat-writing",
+          "contentFingerprint": "66eb77769132b298",
+          "templateFingerprint": "c9c20aaf9f251957",
+          "templateLength": 433
+        },
+        "pb3-writing-03": {
+          "categoryId": "cat-writing",
+          "contentFingerprint": "55e3fb0a70ae62a9",
+          "templateFingerprint": "b248ae91a36f484b",
+          "templateLength": 490
+        },
+        "pb3-writing-04": {
+          "categoryId": "cat-writing",
+          "contentFingerprint": "a85db9b4b509ef45",
+          "templateFingerprint": "ba73c0227cedbd37",
+          "templateLength": 424
+        },
+        "pb3-translation-00": {
+          "categoryId": "cat-translate",
+          "contentFingerprint": "bb7c0f4fc6b37c28",
+          "templateFingerprint": "f987ebbc2ce8e71c",
+          "templateLength": 423
+        },
+        "pb3-translation-01": {
+          "categoryId": "cat-translate",
+          "contentFingerprint": "5320427332d2db38",
+          "templateFingerprint": "36d30dd5ad50aac5",
+          "templateLength": 427
+        },
+        "pb3-translation-02": {
+          "categoryId": "cat-translate",
+          "contentFingerprint": "3d1368f0ecbefbdf",
+          "templateFingerprint": "028b8b8669d7bd91",
+          "templateLength": 432
+        },
+        "pb3-translation-03": {
+          "categoryId": "cat-translate",
+          "contentFingerprint": "249d0f07f1c7dce8",
+          "templateFingerprint": "bdeac2012cfbd448",
+          "templateLength": 416
+        },
+        "pb3-translation-04": {
+          "categoryId": "cat-translate",
+          "contentFingerprint": "41f579938c180f66",
+          "templateFingerprint": "6be9fe493f1d486f",
+          "templateLength": 453
+        },
+        "pb3-summary-00": {
+          "categoryId": "cat-summary",
+          "contentFingerprint": "a322d3520abb6adf",
+          "templateFingerprint": "aebe3740e40ecc42",
+          "templateLength": 424
+        },
+        "pb3-summary-01": {
+          "categoryId": "cat-summary",
+          "contentFingerprint": "8edcd5f91fb631ac",
+          "templateFingerprint": "e2fb0f21bf18d3d7",
+          "templateLength": 444
+        },
+        "pb3-summary-02": {
+          "categoryId": "cat-summary",
+          "contentFingerprint": "63b3228d8212e17d",
+          "templateFingerprint": "d8be9291c9f4a887",
+          "templateLength": 420
+        },
+        "pb3-summary-03": {
+          "categoryId": "cat-summary",
+          "contentFingerprint": "17c20e5c6782e347",
+          "templateFingerprint": "68e9966d44d30b95",
+          "templateLength": 452
+        },
+        "pb3-summary-04": {
+          "categoryId": "cat-summary",
+          "contentFingerprint": "553427cf485aea5e",
+          "templateFingerprint": "8fe9f1ee6882fdd2",
+          "templateLength": 425
+        },
+        "pb3-work-00": {
+          "categoryId": "cat-work",
+          "contentFingerprint": "40dbef199b343970",
+          "templateFingerprint": "488f410ec4f6a310",
+          "templateLength": 449
+        },
+        "pb3-work-01": {
+          "categoryId": "cat-work",
+          "contentFingerprint": "8f7c08316cb99b3d",
+          "templateFingerprint": "b4f8a264eb53c0fb",
+          "templateLength": 450
+        },
+        "pb3-work-02": {
+          "categoryId": "cat-work",
+          "contentFingerprint": "f8e6df3b0d635a28",
+          "templateFingerprint": "0e279ebf877c5537",
+          "templateLength": 488
+        },
+        "pb3-work-03": {
+          "categoryId": "cat-work",
+          "contentFingerprint": "7ab8cac14dd2f3e3",
+          "templateFingerprint": "17cf359fbba0e8f7",
+          "templateLength": 457
+        },
+        "pb3-work-04": {
+          "categoryId": "cat-work",
+          "contentFingerprint": "cee7b062856f543e",
+          "templateFingerprint": "4d1a30e2f08b4c1d",
+          "templateLength": 457
+        },
+        "pb3-study-00": {
+          "categoryId": "cat-study",
+          "contentFingerprint": "0f4ec64e03924171",
+          "templateFingerprint": "99442bb567818710",
+          "templateLength": 456
+        },
+        "pb3-study-01": {
+          "categoryId": "cat-study",
+          "contentFingerprint": "087dcb0d095d2d06",
+          "templateFingerprint": "4f7677fb20227f06",
+          "templateLength": 449
+        },
+        "pb3-study-02": {
+          "categoryId": "cat-study",
+          "contentFingerprint": "c3be96902a37571e",
+          "templateFingerprint": "b5ee3c4b1035d8c1",
+          "templateLength": 482
+        },
+        "pb3-study-03": {
+          "categoryId": "cat-study",
+          "contentFingerprint": "9e7e8173d66bc226",
+          "templateFingerprint": "b01e4a947179dff3",
+          "templateLength": 477
+        },
+        "pb3-study-04": {
+          "categoryId": "cat-study",
+          "contentFingerprint": "fb9f9e2099ad7b05",
+          "templateFingerprint": "da0743d41a6a55a4",
+          "templateLength": 466
+        },
+        "pb3-marketing-00": {
+          "categoryId": "cat-marketing",
+          "contentFingerprint": "bc089ff7d55a3eb6",
+          "templateFingerprint": "7e04af295c7c3753",
+          "templateLength": 460
+        },
+        "pb3-marketing-01": {
+          "categoryId": "cat-marketing",
+          "contentFingerprint": "facef1d63438741f",
+          "templateFingerprint": "6d704f60e596ca09",
+          "templateLength": 495
+        },
+        "pb3-marketing-02": {
+          "categoryId": "cat-marketing",
+          "contentFingerprint": "91c4b9a82a4209f5",
+          "templateFingerprint": "1c3c8cd13139cbaa",
+          "templateLength": 463
+        },
+        "pb3-marketing-03": {
+          "categoryId": "cat-marketing",
+          "contentFingerprint": "403fa583557b8b15",
+          "templateFingerprint": "aae7b86a69af0255",
+          "templateLength": 482
+        },
+        "pb3-marketing-04": {
+          "categoryId": "cat-marketing",
+          "contentFingerprint": "e0634b616714694a",
+          "templateFingerprint": "9c718dbc688ae93f",
+          "templateLength": 454
+        },
+        "pb3-image-00": {
+          "categoryId": "cat-image",
+          "contentFingerprint": "2e1bdeb88ab729de",
+          "templateFingerprint": "9e7d9baa744eed0e",
+          "templateLength": 471
+        },
+        "pb3-image-01": {
+          "categoryId": "cat-image",
+          "contentFingerprint": "bd325d7ee1f3241e",
+          "templateFingerprint": "4191fa63858f402d",
+          "templateLength": 476
+        },
+        "pb3-image-02": {
+          "categoryId": "cat-image",
+          "contentFingerprint": "cc32241484d40ca5",
+          "templateFingerprint": "96ffa3866af3bc63",
+          "templateLength": 454
+        },
+        "pb3-image-03": {
+          "categoryId": "cat-image",
+          "contentFingerprint": "b7014f8fb317f5c4",
+          "templateFingerprint": "523a0f653c1a3de7",
+          "templateLength": 484
+        },
+        "pb3-image-04": {
+          "categoryId": "cat-image",
+          "contentFingerprint": "8c4dd3e194ff6ba0",
+          "templateFingerprint": "f1eca8dae4db458d",
+          "templateLength": 479
+        }
+      }
+    },
+    "ja": {
+      "categories": [
+        {
+          "id": "cat-coding",
+          "name": "コーディング",
+          "icon": "code"
+        },
+        {
+          "id": "cat-writing",
+          "name": "文章作成",
+          "icon": "pen"
+        },
+        {
+          "id": "cat-translate",
+          "name": "翻訳",
+          "icon": "translate"
+        },
+        {
+          "id": "cat-summary",
+          "name": "要約・整理",
+          "icon": "list"
+        },
+        {
+          "id": "cat-work",
+          "name": "業務・メール",
+          "icon": "mail"
+        },
+        {
+          "id": "cat-study",
+          "name": "学習",
+          "icon": "book"
+        },
+        {
+          "id": "cat-marketing",
+          "name": "マーケティング",
+          "icon": "megaphone"
+        },
+        {
+          "id": "cat-image",
+          "name": "画像制作",
+          "icon": "image"
+        }
+      ],
+      "samples": {
+        "pb3-dev-00": {
+          "categoryId": "cat-coding",
+          "contentFingerprint": "1143d4ad09ce6500",
+          "templateFingerprint": "ad27be4d248cd4a3",
+          "templateLength": 580
+        },
+        "pb3-dev-01": {
+          "categoryId": "cat-coding",
+          "contentFingerprint": "9e5316750a847c6c",
+          "templateFingerprint": "6ba19e5400cad715",
+          "templateLength": 608
+        },
+        "pb3-dev-02": {
+          "categoryId": "cat-coding",
+          "contentFingerprint": "82ee1d7c40287604",
+          "templateFingerprint": "d35ede4248230b92",
+          "templateLength": 548
+        },
+        "pb3-dev-03": {
+          "categoryId": "cat-coding",
+          "contentFingerprint": "485f7556942f00d9",
+          "templateFingerprint": "6a73d1c5485e9c9a",
+          "templateLength": 575
+        },
+        "pb3-dev-04": {
+          "categoryId": "cat-coding",
+          "contentFingerprint": "41745f2d0168ceaa",
+          "templateFingerprint": "88509a65add43761",
+          "templateLength": 585
+        },
+        "pb3-writing-00": {
+          "categoryId": "cat-writing",
+          "contentFingerprint": "c882a8b08c9b171a",
+          "templateFingerprint": "85a374e0f9032d1f",
+          "templateLength": 508
+        },
+        "pb3-writing-01": {
+          "categoryId": "cat-writing",
+          "contentFingerprint": "d7de0e397d1dcbec",
+          "templateFingerprint": "d7d7ae76b576d623",
+          "templateLength": 498
+        },
+        "pb3-writing-02": {
+          "categoryId": "cat-writing",
+          "contentFingerprint": "3d91b1fc80b4096e",
+          "templateFingerprint": "16b040028880e6b4",
+          "templateLength": 496
+        },
+        "pb3-writing-03": {
+          "categoryId": "cat-writing",
+          "contentFingerprint": "f4de8abd54e26e35",
+          "templateFingerprint": "67d2c6716b9c7a49",
+          "templateLength": 547
+        },
+        "pb3-writing-04": {
+          "categoryId": "cat-writing",
+          "contentFingerprint": "6df2521eff2eb300",
+          "templateFingerprint": "3deffce18c8ff902",
+          "templateLength": 505
+        },
+        "pb3-translation-00": {
+          "categoryId": "cat-translate",
+          "contentFingerprint": "209f365ced23f241",
+          "templateFingerprint": "146bcba3efd78a14",
+          "templateLength": 482
+        },
+        "pb3-translation-01": {
+          "categoryId": "cat-translate",
+          "contentFingerprint": "f30ed0078bfa3553",
+          "templateFingerprint": "2748891eebd238bd",
+          "templateLength": 481
+        },
+        "pb3-translation-02": {
+          "categoryId": "cat-translate",
+          "contentFingerprint": "9fae2423d5ae1942",
+          "templateFingerprint": "e916477b4c7d7077",
+          "templateLength": 484
+        },
+        "pb3-translation-03": {
+          "categoryId": "cat-translate",
+          "contentFingerprint": "da3ef03cf2ff2191",
+          "templateFingerprint": "e1d9f6180bef2ed9",
+          "templateLength": 475
+        },
+        "pb3-translation-04": {
+          "categoryId": "cat-translate",
+          "contentFingerprint": "4ae0a28bd83073df",
+          "templateFingerprint": "4dffa4207aac5bc7",
+          "templateLength": 507
+        },
+        "pb3-summary-00": {
+          "categoryId": "cat-summary",
+          "contentFingerprint": "28aa8c5c85e7ff11",
+          "templateFingerprint": "833144baecdcd84e",
+          "templateLength": 486
+        },
+        "pb3-summary-01": {
+          "categoryId": "cat-summary",
+          "contentFingerprint": "f86034a73f01ff7e",
+          "templateFingerprint": "d7089082f6bf8399",
+          "templateLength": 498
+        },
+        "pb3-summary-02": {
+          "categoryId": "cat-summary",
+          "contentFingerprint": "70f7ac9a278c92fb",
+          "templateFingerprint": "22ac508d0f9da265",
+          "templateLength": 483
+        },
+        "pb3-summary-03": {
+          "categoryId": "cat-summary",
+          "contentFingerprint": "30a7030efe000474",
+          "templateFingerprint": "10ffb9525859033b",
+          "templateLength": 509
+        },
+        "pb3-summary-04": {
+          "categoryId": "cat-summary",
+          "contentFingerprint": "3a98d1b18a91c823",
+          "templateFingerprint": "872002719a9500a4",
+          "templateLength": 486
+        },
+        "pb3-work-00": {
+          "categoryId": "cat-work",
+          "contentFingerprint": "9070c99a6f8cec9a",
+          "templateFingerprint": "292287e4afbb3365",
+          "templateLength": 507
+        },
+        "pb3-work-01": {
+          "categoryId": "cat-work",
+          "contentFingerprint": "e385f89b9661b77b",
+          "templateFingerprint": "705a9938d2501722",
+          "templateLength": 513
+        },
+        "pb3-work-02": {
+          "categoryId": "cat-work",
+          "contentFingerprint": "04de1634ec3a6a96",
+          "templateFingerprint": "5ec8f8e6f9fa2c35",
+          "templateLength": 548
+        },
+        "pb3-work-03": {
+          "categoryId": "cat-work",
+          "contentFingerprint": "70cb2dd384e91806",
+          "templateFingerprint": "993e42a16e4921f9",
+          "templateLength": 524
+        },
+        "pb3-work-04": {
+          "categoryId": "cat-work",
+          "contentFingerprint": "4d417592ab9e3614",
+          "templateFingerprint": "973991387ba05444",
+          "templateLength": 527
+        },
+        "pb3-study-00": {
+          "categoryId": "cat-study",
+          "contentFingerprint": "2e6932a552d78a47",
+          "templateFingerprint": "ec58864bd07500ef",
+          "templateLength": 530
+        },
+        "pb3-study-01": {
+          "categoryId": "cat-study",
+          "contentFingerprint": "7bec06bbd77bd9ff",
+          "templateFingerprint": "74f4e0f71f856b00",
+          "templateLength": 520
+        },
+        "pb3-study-02": {
+          "categoryId": "cat-study",
+          "contentFingerprint": "744466dc77e224fe",
+          "templateFingerprint": "df88ada7b50e0bb9",
+          "templateLength": 568
+        },
+        "pb3-study-03": {
+          "categoryId": "cat-study",
+          "contentFingerprint": "471f6186f9a9487b",
+          "templateFingerprint": "388aa160c0cbba40",
+          "templateLength": 543
+        },
+        "pb3-study-04": {
+          "categoryId": "cat-study",
+          "contentFingerprint": "1746731a8a20712b",
+          "templateFingerprint": "c702c5253d062fcf",
+          "templateLength": 529
+        },
+        "pb3-marketing-00": {
+          "categoryId": "cat-marketing",
+          "contentFingerprint": "85ef197e5b729ced",
+          "templateFingerprint": "1df29c59263ecd12",
+          "templateLength": 531
+        },
+        "pb3-marketing-01": {
+          "categoryId": "cat-marketing",
+          "contentFingerprint": "d75645609713ccfc",
+          "templateFingerprint": "1f24c0112129a36b",
+          "templateLength": 587
+        },
+        "pb3-marketing-02": {
+          "categoryId": "cat-marketing",
+          "contentFingerprint": "b164914a3a4bcb07",
+          "templateFingerprint": "42f3eca7bfed42e9",
+          "templateLength": 549
+        },
+        "pb3-marketing-03": {
+          "categoryId": "cat-marketing",
+          "contentFingerprint": "cb9efcc621229ca3",
+          "templateFingerprint": "e5b58a49e16e4d87",
+          "templateLength": 584
+        },
+        "pb3-marketing-04": {
+          "categoryId": "cat-marketing",
+          "contentFingerprint": "e7321000166749b9",
+          "templateFingerprint": "a1ff170d93f00940",
+          "templateLength": 527
+        },
+        "pb3-image-00": {
+          "categoryId": "cat-image",
+          "contentFingerprint": "8d2c2e4ed862988f",
+          "templateFingerprint": "381b54857314c234",
+          "templateLength": 561
+        },
+        "pb3-image-01": {
+          "categoryId": "cat-image",
+          "contentFingerprint": "02784d1083700482",
+          "templateFingerprint": "ee34ddf38406f9a1",
+          "templateLength": 545
+        },
+        "pb3-image-02": {
+          "categoryId": "cat-image",
+          "contentFingerprint": "ed4c343a4bfcd583",
+          "templateFingerprint": "21a9eb30f719921c",
+          "templateLength": 516
+        },
+        "pb3-image-03": {
+          "categoryId": "cat-image",
+          "contentFingerprint": "2f3c65e731e5e54e",
+          "templateFingerprint": "bfd9fb62d488ea34",
+          "templateLength": 550
+        },
+        "pb3-image-04": {
+          "categoryId": "cat-image",
+          "contentFingerprint": "2e539113e8f43769",
+          "templateFingerprint": "863a59770003e607",
+          "templateLength": 567
+        }
+      }
+    }
+  }
+}

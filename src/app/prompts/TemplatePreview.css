@@ -1,0 +1,18 @@
+/* Read-only template, monospace, variables as accent chips (the mockup's preview box). */
+.pb-template-preview {
+  min-width: 0;
+  padding: 8px 10px;
+  border: 1px solid var(--pb-color-card-stroke);
+  border-radius: var(--pb-radius-control);
+  background-color: var(--pb-color-card);
+  color: var(--pb-color-text-tertiary);
+  font: var(--pb-font-code);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.pb-template-preview--compact {
+  flex: none;
+  max-height: 120px;
+  overflow-y: auto;
+}

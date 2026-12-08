@@ -1,0 +1,111 @@
+/* Shared label / hint / error layout for TextBox, TextArea and Select. */
+.pb-field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+
+.pb-field__label-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  min-width: 0;
+}
+
+.pb-field__label {
+  min-width: 0;
+  color: var(--pb-color-text-primary);
+  font: var(--pb-font-body);
+  overflow-wrap: anywhere;
+}
+
+.pb-field__label--disabled {
+  color: var(--pb-color-text-disabled);
+}
+
+.pb-field__label-action {
+  display: flex;
+  align-items: center;
+  flex: none;
+  margin-left: auto;
+}
+
+.pb-field__messages {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.pb-field__hint {
+  color: var(--pb-color-text-secondary);
+  font: var(--pb-font-caption);
+}
+
+.pb-field__error {
+  display: flex;
+  align-items: flex-start;
+  gap: 4px;
+  color: var(--pb-color-critical);
+  font: var(--pb-font-caption);
+}
+
+.pb-field__error .pb-icon {
+  margin-top: 1px;
+}
+
+/*
+ * Label on the left (labelPosition="start"): a two-column grid, label column
+ * --pb-field-label-width wide (56px, the mockup's fill form). Hints and errors
+ * line up under the control. A multi-line field puts its label action (붙여넣기)
+ * under the label.
+ */
+.pb-field--inline {
+  display: grid;
+  grid-template-columns: var(--pb-field-label-width, 56px) minmax(0, 1fr);
+  align-items: center;
+  column-gap: 8px;
+  row-gap: 2px;
+}
+
+.pb-field--inline > .pb-field__label {
+  grid-column: 1;
+  color: var(--pb-color-text-tertiary);
+}
+
+.pb-field--inline > :not(.pb-field__label):not(.pb-field__label-row) {
+  grid-column: 2;
+}
+
+.pb-field--inline > .pb-field__label-row {
+  grid-column: 1;
+  grid-row: 1 / span 2;
+  align-self: start;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+  padding-top: 5px;
+}
+
+.pb-field--inline > .pb-field__label-row .pb-field__label {
+  color: var(--pb-color-text-tertiary);
+}
+
+.pb-field--inline > .pb-field__label-row .pb-field__label-action {
+  margin-left: -4px;
+}
+
+.pb-field--inline > .pb-field__label-row ~ .pb-textarea {
+  grid-row: 1 / span 2;
+  align-self: stretch;
+}
+
+.pb-field--inline > .pb-field__label:has(+ .pb-textarea) {
+  align-self: start;
+  padding-top: 6px;
+}
+
+.pb-field--inline > .pb-field__label-row ~ .pb-field__messages {
+  grid-row: 3;
+}

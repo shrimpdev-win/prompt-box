@@ -1,0 +1,15 @@
+/* Kbd: shortcut badge (11px secondary text, hairline stroke). */
+.pb-kbd {
+  display: inline-block;
+  flex: none;
+  padding: 0 4px;
+  border: 1px solid var(--pb-color-kbd-stroke);
+  border-radius: 3px;
+  background-color: var(--pb-color-kbd-fill);
+  color: var(--pb-color-text-secondary);
+  font-family: inherit;
+  font-size: var(--pb-font-size-caption);
+  font-weight: 400;
+  line-height: 14px;
+  white-space: nowrap;
+}

@@ -1,0 +1,6 @@
+{
+  "identifier": "com.promptbox.quality",
+  "productName": "PromptBox Quality",
+  "mainBinaryName": "prompt-box-quality",
+  "bundle": { "active": false }
+}

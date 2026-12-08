@@ -1,0 +1,70 @@
+[package]
+name = "prompt-box"
+version = "0.3.0"
+description = "PromptBox - Desktop prompt library with variables, quick access, and dock panel"
+license = "GPL-3.0-only"
+authors = ["shrimpdev-win <shrimpdev001@gmail.com>"]
+homepage = "https://github.com/shrimpdev-win/prompt-box"
+repository = "https://github.com/shrimpdev-win/prompt-box"
+edition = "2024"
+default-run = "prompt-box"
+
+[features]
+quality-runner = []
+
+[[bin]]
+name = "prompt-box-quality"
+path = "src/quality_main.rs"
+required-features = ["quality-runner"]
+
+# See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
+
+[lib]
+# The `_lib` suffix may seem redundant but it is necessary
+# to make the lib name unique and wouldn't conflict with the bin name.
+# This seems to be only an issue on Windows, see https://github.com/rust-lang/cargo/issues/8519
+name = "prompt_box_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+# `unstable` exposes WindowBuilder for the invisible native popup owner.
+tauri = { version = "2", features = ["tray-icon", "unstable"] }
+tauri-plugin-opener = "2"
+tauri-plugin-clipboard-manager = "2"
+tauri-plugin-dialog = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+unicode-normalization = "0.1"
+uuid = { version = "1", features = ["v4"] }
+
+[target.'cfg(not(any(target_os = "android", target_os = "ios")))'.dependencies]
+tauri-plugin-global-shortcut = "2"
+tauri-plugin-single-instance = "2"
+tauri-plugin-window-state = "2"
+# Start with Windows (used from Rust only; the webview has no autostart permission).
+tauri-plugin-autostart = "2"
+
+# Paste into the previous app (foreground window, SendInput).
+[target.'cfg(windows)'.dependencies]
+windows-sys = { version = "0.61", features = [
+  "Win32_Foundation",
+  "Win32_Globalization",
+  "Win32_Security",
+  "Win32_System_Threading",
+  "Win32_UI_Input_KeyboardAndMouse",
+  "Win32_UI_WindowsAndMessaging",
+] }
+
+[dev-dependencies]
+tempfile = "3"
+
+# Read the optimization guideline for more details: https://tauri.app/concept/size/#cargo-configuration
+[profile.release]
+codegen-units = 1
+lto = true
+opt-level = 3
+panic = "abort"
+strip = true

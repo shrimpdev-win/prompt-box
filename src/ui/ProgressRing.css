@@ -1,0 +1,55 @@
+/* ProgressRing: rotating accent arc whose length breathes (indeterminate). */
+.pb-progress-ring {
+  display: inline-flex;
+  flex: none;
+  color: var(--pb-color-accent);
+  vertical-align: middle;
+}
+
+.pb-progress-ring__svg {
+  display: block;
+  overflow: visible;
+  animation: pb-progress-ring-rotate 2s linear infinite;
+}
+
+.pb-progress-ring__arc {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-dasharray: 1 100;
+  animation: pb-progress-ring-dash 2s ease-in-out infinite;
+}
+
+@keyframes pb-progress-ring-rotate {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes pb-progress-ring-dash {
+  0% {
+    stroke-dasharray: 1 100;
+    stroke-dashoffset: 0;
+  }
+  50% {
+    stroke-dasharray: 60 100;
+    stroke-dashoffset: -20;
+  }
+  100% {
+    stroke-dasharray: 1 100;
+    stroke-dashoffset: -100;
+  }
+}
+
+/* The ring must keep moving to mean "busy": reduced motion gets a slow, steady spin. */
+@media (prefers-reduced-motion: reduce) {
+  .pb-progress-ring__svg {
+    animation-duration: 3s !important;
+    animation-iteration-count: infinite !important;
+  }
+
+  .pb-progress-ring__arc {
+    animation: none !important;
+    stroke-dasharray: 30 100;
+  }
+}

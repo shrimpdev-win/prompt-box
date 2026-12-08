@@ -1,0 +1,28 @@
+name: Interactive Windows checks
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  native:
+    # A logged-in desktop session is required for hotkeys, foreground windows and SendInput.
+    runs-on: [self-hosted, Windows, X64, promptbox-interactive]
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - uses: dtolnay/rust-toolchain@stable
+      - run: npm ci
+      - run: npm run test:native
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: native-results
+          path: |
+            qa-artifacts/native-results.json
+            qa-artifacts/native-monitors.json
+            qa-artifacts/native-*.png
+            qa-artifacts/screen-reader-summary.json

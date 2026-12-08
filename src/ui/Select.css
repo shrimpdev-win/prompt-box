@@ -1,0 +1,60 @@
+/* Select: native <select> as a 28px drop-down (white fill, darker bottom edge, 10px chevron). */
+.pb-select {
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-width: 0;
+}
+
+.pb-select__control {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  min-width: 0;
+  height: var(--pb-control-height);
+  margin: 0;
+  padding: 0 24px 0 7px;
+  border: 1px solid var(--pb-color-input-stroke);
+  border-bottom-color: var(--pb-color-input-stroke-bottom);
+  border-radius: var(--pb-radius-control);
+  background-color: var(--pb-color-control-fill);
+  color: var(--pb-color-text-primary);
+  font: var(--pb-font-body);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  overflow: hidden;
+  transition:
+    background-color var(--pb-duration-faster) linear,
+    color var(--pb-duration-faster) linear;
+}
+
+.pb-select__control:not(:disabled):hover {
+  background-color: var(--pb-color-control-fill-hover);
+}
+
+.pb-select__control:not(:disabled):active {
+  background-color: var(--pb-color-control-fill-pressed);
+}
+
+.pb-select__control:disabled {
+  border-color: var(--pb-color-input-stroke);
+  background-color: var(--pb-color-control-fill-disabled);
+  color: var(--pb-color-text-disabled);
+}
+
+/* The dropdown list itself is native; keep its colours on-theme. */
+.pb-select__control option {
+  background-color: var(--pb-color-flyout);
+  color: var(--pb-color-text-primary);
+}
+
+.pb-select__chevron {
+  position: absolute;
+  right: 8px;
+  color: var(--pb-color-text-secondary);
+  pointer-events: none;
+}
+
+.pb-select--disabled .pb-select__chevron {
+  color: var(--pb-color-text-disabled);
+}

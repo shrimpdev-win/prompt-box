@@ -1,0 +1,179 @@
+/* Menu: dense desktop menu (6px radius, 4px padding, 28px items, hairline stroke, flyout shadow). */
+.pb-menu {
+  position: fixed;
+  z-index: var(--pb-z-menu);
+  display: flex;
+  flex-direction: column;
+  min-width: 200px;
+  max-width: min(360px, calc(100vw - 8px));
+  padding: 4px;
+  overflow-x: hidden;
+  overflow-y: auto;
+  border: 1px solid var(--pb-color-flyout-stroke);
+  border-radius: var(--pb-radius-overlay);
+  background-color: var(--pb-color-flyout);
+  box-shadow: var(--pb-shadow-flyout);
+  color: var(--pb-color-text-primary);
+  font: var(--pb-font-body);
+  animation: pb-menu-in var(--pb-duration-fast) var(--pb-ease-decelerate);
+}
+
+.pb-menu--above {
+  animation-name: pb-menu-in-above;
+}
+
+.pb-menu--sub {
+  animation-name: pb-menu-fade;
+}
+
+.pb-menu:focus,
+.pb-menu:focus-visible {
+  outline: none;
+  box-shadow: var(--pb-shadow-flyout);
+}
+
+.pb-menu__item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex: none;
+  width: 100%;
+  height: 28px;
+  margin: 0;
+  padding: 0 10px;
+  border: 0;
+  border-radius: var(--pb-radius-control);
+  background-color: transparent;
+  color: var(--pb-color-text-primary);
+  font: var(--pb-font-body);
+  text-align: left;
+  white-space: nowrap;
+}
+
+/* The focused item is the highlighted one (mouse hover moves the focus), like a native menu. */
+.pb-menu__item:focus,
+.pb-menu__item--open {
+  background-color: var(--pb-color-row-hover);
+}
+
+.pb-menu__item:not(:disabled):active {
+  background-color: var(--pb-color-subtle-pressed);
+}
+
+.pb-menu__item:focus-visible {
+  outline: none;
+  box-shadow: none;
+}
+
+.pb-menu__item:disabled {
+  color: var(--pb-color-text-disabled);
+}
+
+.pb-menu__item--danger:not(:disabled) {
+  color: var(--pb-color-critical);
+}
+
+.pb-menu__check,
+.pb-menu__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  width: 14px;
+  height: 14px;
+}
+
+.pb-menu__label {
+  flex: 1 1 auto;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.pb-menu__shortcut {
+  flex: none;
+  margin-left: 24px;
+  color: var(--pb-color-text-secondary);
+  font: var(--pb-font-caption);
+}
+
+.pb-menu__item:disabled .pb-menu__shortcut {
+  color: var(--pb-color-text-disabled);
+}
+
+.pb-menu__chevron {
+  flex: none;
+  margin-left: 12px;
+  margin-right: -4px;
+  color: var(--pb-color-text-secondary);
+}
+
+.pb-menu__divider {
+  flex: none;
+  height: 1px;
+  margin: 4px 6px;
+  background-color: var(--pb-color-card-stroke);
+}
+
+/* Menu bar: 28px titles, 9px inset, transparent until hovered or open. */
+.pb-menubar {
+  display: flex;
+  align-items: center;
+}
+
+.pb-menubar__item {
+  height: 28px;
+  margin: 0;
+  padding: 0 9px;
+  border: 0;
+  border-radius: var(--pb-radius-control);
+  background: transparent;
+  color: var(--pb-color-text-primary);
+  font: var(--pb-font-body);
+  white-space: nowrap;
+}
+
+.pb-menubar__item:hover,
+.pb-menubar__item:focus,
+.pb-menubar__item--open {
+  background-color: var(--pb-color-subtle-hover);
+}
+
+.pb-menubar__item--open {
+  background-color: var(--pb-color-subtle-pressed);
+  box-shadow: inset 0 0 0 1px var(--pb-color-card-stroke);
+}
+
+@keyframes pb-menu-in {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes pb-menu-in-above {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes pb-menu-fade {
+  from {
+    opacity: 0;
+  }
+}
+
+.pb-menubar__item:disabled,
+.pb-menubar__item:disabled:hover {
+  background-color: transparent;
+  color: var(--pb-color-text-disabled);
+}

@@ -1,0 +1,1677 @@
+{
+  "version": 1,
+  "catalogRevision": 3,
+  "categories": [
+    {
+      "id": "cat-coding",
+      "name": "Coding",
+      "icon": "code",
+      "order": 0
+    },
+    {
+      "id": "cat-writing",
+      "name": "Writing",
+      "icon": "pen",
+      "order": 1
+    },
+    {
+      "id": "cat-translate",
+      "name": "Translation",
+      "icon": "translate",
+      "order": 2
+    },
+    {
+      "id": "cat-summary",
+      "name": "Summaries",
+      "icon": "list",
+      "order": 3
+    },
+    {
+      "id": "cat-work",
+      "name": "Work & email",
+      "icon": "mail",
+      "order": 4
+    },
+    {
+      "id": "cat-study",
+      "name": "Learning",
+      "icon": "book",
+      "order": 5
+    },
+    {
+      "id": "cat-marketing",
+      "name": "Marketing",
+      "icon": "megaphone",
+      "order": 6
+    },
+    {
+      "id": "cat-image",
+      "name": "Image creation",
+      "icon": "image",
+      "order": 7
+    }
+  ],
+  "prompts": [
+    {
+      "id": "pb3-dev-00",
+      "title": "Dev 00 · Requirements & implementation plan",
+      "description": "Turn an idea into prioritized requirements and actionable work.",
+      "usageNote": "At the start of a project or before agreeing on what a new feature should cover.",
+      "categoryId": "cat-coding",
+      "tags": [
+        "Coding",
+        "Requirements"
+      ],
+      "template": "# Dev 00 · Requirements & implementation plan\n\n## Role and goal\nTurn an idea into prioritized requirements and actionable work.\n\n## Inputs\nProject context:\n{{Project context}}\n\nPrior material:\n{{Prior material}}\n\nTask scope:\n{{Task scope}}\n\nDo not invent facts, numbers, sources or execution results. Ask only for essential missing information. Proceed where possible, stating assumptions and what remains unverified. Write the answer in the language requested by the user. If none is specified, follow the language of their input.\n\n## Steps\n1. Define the problem, users, success criteria and MVP inclusions and exclusions.\n2. Give functional and quality requirements priorities and testable acceptance criteria.\n3. Break work into small tasks with dependencies, completion conditions and risks; recommend the first task.\n\n## Deliverables\n- Concise PRD: problem, users, scope, requirements and acceptance criteria.\n- Task table: priority, dependencies, completion conditions and open decisions.\n\n## Completion criteria\n- Every feature addresses a user need.\n- Scope and acceptance criteria are verifiable.\n- The first task and main risks are clear.\n\n## Handoff\nFinish with a block the reader can paste into “Design & implement a feature”. Include the completed deliverable described below and any open questions.\n- Concise PRD: problem, users, scope, requirements and acceptance criteria.",
+      "variables": [
+        {
+          "name": "Project context",
+          "description": "Describe the product, users, team, technology, timeline and constraints. Mark unknowns as undecided.",
+          "kind": "multiline",
+          "defaultValue": "",
+          "options": []
+        },
+        {
+          "name": "Prior material",
+          "description": "Provide relevant requirements, code, logs and decisions with versions. Write none if unavailable.",
+          "kind": "multiline",
+          "defaultValue": "",
+          "options": []
+        },
+        {
+          "name": "Task scope",
+          "description": "State what to deliver, exclusions, acceptance criteria and risks to examine.",
+          "kind": "multiline",
+          "defaultValue": "",
+          "options": []
+        }
+      ],
+      "favorite": true,
+      "useCount": 0,
+      "lastUsedAt": null,
+      "createdAt": 0,
+      "updatedAt": 0
+    },
+    {
+      "id": "pb3-dev-01",
+      "title": "Dev 01 · Design & implement a feature",
+      "description": "Design and implement a working feature within the existing architecture.",
+      "usageNote": "When you have a scoped feature and need to turn it into a design and implementation.",
+      "categoryId": "cat-coding",
+      "tags": [
+        "Coding",
+        "Implementation"
+      ],
+      "template": "# Dev 01 · Design & implement a feature\n\n## Role and goal\nDesign and implement a working feature within the existing architecture.\n\n## Inputs\nProject context:\n{{Project context}}\n\nPrior material:\n{{Prior material}}\n\nTask scope:\n{{Task scope}}\n\nDo not invent facts, numbers, sources or execution results. Ask only for essential missing information. Proceed where possible, stating assumptions and what remains unverified. Write the answer in the language requested by the user. If none is specified, follow the language of their input.\n\n## Steps\n1. Inspect the existing flow and conventions when repository access is available. Plan data, APIs, UI states and failure handling.\n2. Explain the design briefly and implement the complete user-to-storage or response flow. Avoid unrelated changes.\n3. Check core behavior, boundaries and errors. If execution is unavailable, state what was not run and provide verification commands.\n\n## Deliverables\n- Changed code or applicable code by file, with design rationale.\n- Verification table: check, execution status, result and remaining issue.\n\n## Completion criteria\n- Existing contracts and data remain compatible.\n- Normal, empty and error states are handled.\n- Implementation and verification claims are separated.\n\n## Handoff\nFinish with a block the reader can paste into “Reproduce & fix a bug”. Include the completed deliverable described below and any open questions.\n- Changed code or applicable code by file, with design rationale.",
+      "variables": [
+        {
+          "name": "Project context",
+          "description": "Describe the product, users, team, technology, timeline and constraints. Mark unknowns as undecided.",
+          "kind": "multiline",
+          "defaultValue": "",
+          "options": []
+        },
+        {
+          "name": "Prior material",
+          "description": "Provide relevant requirements, code, logs and decisions with versions. Write none if unavailable.",
+          "kind": "multiline",
+          "defaultValue": "",
+          "options": []
+        },
+        {
+          "name": "Task scope",
+          "description": "State what to deliver, exclusions, acceptance criteria and risks to examine.",
+          "kind": "multiline",
+          "defaultValue": "",
+          "options": []
+        }
+      ],
+      "favorite": false,
+      "useCount": 0,
+      "lastUsedAt": null,
+      "createdAt": 0,
+      "updatedAt": 0
+    },
+    {
+      "id": "pb3-dev-02",
+      "title": "Dev 02 · Reproduce & fix a bug",
+      "description": "Narrow a defect to an evidenced cause and a minimal fix.",
+      "usageNote": "When you have an error, incorrect output, or intermittent failure to investigate.",
+      "categoryId": "cat-coding",
+      "tags": [
+        "Coding",
+        "Debugging"
+      ],
+      "template": "# Dev 02 · Reproduce & fix a bug\n\n## Role and goal\nNarrow a defect to an evidenced cause and a minimal fix.\n\n## Inputs\nProject context:\n{{Project context}}\n\nPrior material:\n{{Prior material}}\n\nTask scope:\n{{Task scope}}\n\nDo not invent facts, numbers, sources or execution results. Ask only for essential missing information. Proceed where possible, stating assumptions and what remains unverified. Write the answer in the language requested by the user. If none is specified, follow the language of their input.\n\n## Steps\n1. Describe a minimal reproduction and conditions; list hypotheses and ways to test them.\n2. Use logs, code and experiments to isolate the cause, then apply or propose the smallest direct fix.\n3. Repeat the reproduction and adjacent boundary cases; add a regression test that catches recurrence.\n\n## Deliverables\n- Reproduction, causal evidence and corrective code.\n- Before-and-after checks and conditions still unverified.\n\n## Completion criteria\n- The explanation follows observed evidence.\n- The fix does not merely hide the symptom.\n- Unreproduced or untested behavior is not declared resolved.\n\n## Handoff\nFinish with a block the reader can paste into “Code review & tests”. Include the completed deliverable described below and any open questions.\n- Reproduction, causal evidence and corrective code.",
+      "variables": [
+        {
+          "name": "Project context",
+          "description": "Describe the product, users, team, technology, timeline and constraints. Mark unknowns as undecided.",
+          "kind": "multiline",
+          "defaultValue": "",
+          "options": []
+        },
+        {
+          "name": "Prior material",
+          "description": "Provide relevant requirements, code, logs and decisions with versions. Write none if unavailable.",
+          "kind": "multiline",
+          "defaultValue": "",
+          "options": []
+        },
+        {
+          "name": "Task scope",
+          "description": "State what to deliver, exclusions, acceptance criteria and risks to examine.",
+          "kind": "multiline",
+          "defaultValue": "",
+          "options": []
+        }
+      ],
+      "favorite": false,
+      "useCount": 0,
+      "lastUsedAt": null,
+      "createdAt": 0,
+      "updatedAt": 0
+    },
+    {
+      "id": "pb3-dev-03",
+      "title": "Dev 03 · Code review & tests",
+      "description": "Prioritize concrete defects and missing behavioral coverage.",
+      "usageNote": "Before merging a change or when assessing the quality of existing code.",
+      "categoryId": "cat-coding",
+      "tags": [
+        "Coding",
+        "Review"
+      ],
+      "template": "# Dev 03 · Code review & tests\n\n## Role and goal\nPrioritize concrete defects and missing behavioral coverage.\n\n## Inputs\nProject context:\n{{Project context}}\n\nPrior material:\n{{Prior material}}\n\nTask scope:\n{{Task scope}}\n\nDo not invent facts, numbers, sources or execution results. Ask only for essential missing information. Proceed where possible, stating assumptions and what remains unverified. Write the answer in the language requested by the user. If none is specified, follow the language of their input.\n\n## Steps\n1. Compare requirements and callers; inspect correctness, data loss, permissions, compatibility, boundaries and failures.\n2. For each finding, give location, trigger, impact, evidence and a minimal remedy. Separate preferences from defects.\n3. Write or propose tests for significant gaps. Justify refactoring with preserved behavior and a concrete benefit.\n\n## Deliverables\n- Findings ordered by severity, with locations and remedies.\n- Test code and results, or additional verification steps.\n\n## Completion criteria\n- Every finding has specific evidence.\n- Tests verify behavior rather than repeat implementation.\n- No findings is distinguished from limited review coverage.\n\n## Handoff\nFinish with a block the reader can paste into “Release, operations & handover”. Include the completed deliverable described below and any open questions.\n- Findings ordered by severity, with locations and remedies.",
+      "variables": [
+        {
+          "name": "Project context",
+          "description": "Describe the product, users, team, technology, timeline and constraints. Mark unknowns as undecided.",
+          "kind": "multiline",
+          "defaultValue": "",
+          "options": []
+        },
+        {
+          "name": "Prior material",
+          "description": "Provide relevant requirements, code, logs and decisions with versions. Write none if unavailable.",
+          "kind": "multiline",
+          "defaultValue": "",
+          "options": []
+        },
+        {
+          "name": "Task scope",
+          "description": "State what to deliver, exclusions, acceptance criteria and risks to examine.",
+          "kind": "multiline",
+          "defaultValue": "",
+          "options": []
+        }
+      ],
+      "favorite": false,
+      "useCount": 0,
+      "lastUsedAt": null,
+      "createdAt": 0,
+      "updatedAt": 0
+    },
+    {
+      "id": "pb3-dev-04",
+      "title": "Dev 04 · Release, operations & handover",
+      "description": "Prepare an evidence-based release and an actionable operating guide.",
+      "usageNote": "When preparing a release or handing a service over to its operators.",
+      "categoryId": "cat-coding",
+      "tags": [
+        "Coding",
+        "Release"
+      ],
+      "template": "# Dev 04 · Release, operations & handover\n\n## Role and goal\nPrepare an evidence-based release and an actionable operating guide.\n\n## Inputs\nProject context:\n{{Project context}}\n\nPrior material:\n{{Prior material}}\n\nTask scope:\n{{Task scope}}\n\nDo not invent facts, numbers, sources or execution results. Ask only for essential missing information. Proceed where possible, stating assumptions and what remains unverified. Write the answer in the language requested by the user. If none is specified, follow the language of their input.\n\n## Steps\n1. Review acceptance, regression tests, security and data compatibility; distinguish blockers from unverified checks.\n2. Document deployment, backup, migration checks, smoke tests, stop conditions and rollback.\n3. Record monitoring, incident response, access, owners and remaining work. Deploy only within the requested authority.\n\n## Deliverables\n- Release decision and deployment, verification and rollback checklist.\n- Operations runbook and handover with locations, procedures and owners.\n\n## Completion criteria\n- Release decisions cite actual verification.\n- Data recovery feasibility is explicit.\n- Unperformed deployment or unconfirmed handover is not marked complete.\n\n## Handoff\nPrepare a handover note with the completed deliverable below, the checks still pending and who should review them.\n- Release decision and deployment, verification and rollback checklist.",
+      "variables": [
+        {
+          "name": "Project context",
+          "description": "Describe the product, users, team, technology, timeline and constraints. Mark unknowns as undecided.",
+          "kind": "multiline",
+          "defaultValue": "",
+          "options": []
+        },
+        {
+          "name": "Prior material",
+          "description": "Provide relevant requirements, code, logs and decisions with versions. Write none if unavailable.",
+          "kind": "multiline",
+          "defaultValue": "",
+          "options": []
+        },
+        {
+          "name": "Task scope",
+          "description": "State what to deliver, exclusions, acceptance criteria and risks to examine.",
+          "kind": "multiline",
+          "defaultValue": "",
+          "options": []
+        }
+      ],
+      "favorite": false,
+      "useCount": 0,
+      "lastUsedAt": null,
+      "createdAt": 0,
+      "updatedAt": 0
+    },
+    {
+      "id": "pb3-writing-00",
+      "title": "Writing 00 · Core argument & outline",
+      "description": "Build a clear argument and a reader-oriented structure.",
+      "usageNote": "When you have a rough idea or notes and need a clear structure before drafting.",
+      "categoryId": "cat-writing",
+      "tags": [
+        "Writing",
+        "Outline"
+      ],
+      "template": "# Writing 00 · Core argument & outline\n\n## Role and goal\nBuild a clear argument and a reader-oriented structure.\n\n## Inputs\nPurpose and readers:\n{{Purpose and readers}}\n\nSources and draft:\n{{Sources and draft}}\n\nFormat and constraints:\n{{Format and constraints}}\n\nDo not invent facts, numbers, sources or execution results. Ask only for essential missing information. Proceed where possible, stating assumptions and what remains unverified. Write the answer in the language requested by the user. If none is specified, follow the language of their input.\n\n## Steps\n1. Identify the reader’s key question and a one-sentence central claim.\n2. Arrange introduction, development, counterarguments and conclusion with evidence and examples for each section.\n3. Remove repetition and logical gaps; flag missing evidence and allocate the word budget.\n\n## Deliverables\n- Three title options and a one-sentence thesis.\n- Outline: section, point, evidence or example, and length.\n\n## Completion criteria\n- The outline forms a coherent argument.\n- Claims have support or an explicit research task.\n- Scope suits the audience and length.\n\n## Handoff\nFinish with a block the reader can paste into “Evidence-based first draft”. Include the completed deliverable described below and any open questions.\n- Three title options and a one-sentence thesis.",
+      "variables": [
+        {
+          "name": "Purpose and readers",
+          "description": "Describe the purpose, audience and intended action after reading.",
+          "kind": "multiline",
+          "defaultValue": "",
+          "options": []
+        },
+        {
+          "name": "Sources and draft",
+          "description": "Provide notes, evidence, an outline or an existing draft. Write none if unavailable.",
+          "kind": "multiline",
+          "defaultValue": "",
+          "options": []
+        },
+        {
+          "name": "Format and constraints",
+          "description": "Specify medium, length, tone, required content, expressions to avoid and response language.",
+          "kind": "multiline",
+          "defaultValue": "",
+          "options": []
+        }
+      ],
+      "favorite": true,
+      "useCount": 0,
+      "lastUsedAt": null,
+      "createdAt": 0,
+      "updatedAt": 0
+    },
+    {
+      "id": "pb3-writing-01",
+      "title": "Writing 01 · Evidence-based first draft",
+      "description": "Turn notes and sources into a complete readable draft.",
+      "usageNote": "When you need a first draft of a blog post, report, or essay from source material.",
+      "categoryId": "cat-writing",
+      "tags": [
+        "Writing",
+        "Draft"
+      ],
+      "template": "# Writing 01 · Evidence-based first draft\n\n## Role and goal\nTurn notes and sources into a complete readable draft.\n\n## Inputs\nPurpose and readers:\n{{Purpose and readers}}\n\nSources and draft:\n{{Sources and draft}}\n\nFormat and constraints:\n{{Format and constraints}}\n\nDo not invent facts, numbers, sources or execution results. Ask only for essential missing information. Proceed where possible, stating assumptions and what remains unverified. Write the answer in the language requested by the user. If none is specified, follow the language of their input.\n\n## Steps\n1. If no outline exists, derive the central point and structure from the supplied material.\n2. Write the introduction, body and conclusion in full, linking each paragraph’s point to supporting evidence.\n3. Attach source locations to numbers and quotations; separate illustrative examples and claims needing verification.\n\n## Deliverables\n- Title and complete draft.\n- Claims and sources requiring further checking.\n\n## Completion criteria\n- No empty headings substitute for prose.\n- Sources and cases are not fabricated.\n- Conclusions do not exceed the evidence.\n\n## Handoff\nFinish with a block the reader can paste into “Structure & sentence editing”. Include the completed deliverable described below and any open questions.\n- Title and complete draft.",
+      "variables": [
+        {
+          "name": "Purpose and readers",
+          "description": "Describe the purpose, audience and intended action after reading.",
+          "kind": "multiline",
+          "defaultValue": "",
+          "options": []
+        },
+        {
+          "name": "Sources and draft",
+          "description": "Provide notes, evidence, an outline or an existing draft. Write none if unavailable.",
+          "kind": "multiline",
+          "defaultValue": "",
+          "options": []
+        },
+        {
+          "name": "Format and constraints",
+          "description": "Specify medium, length, tone, required content, expressions to avoid and response language.",
+          "kind": "multiline",
+          "defaultValue": "",
+          "options": []
+        }
+      ],
+      "favorite": false,
+      "useCount": 0,
+      "lastUsedAt": null,
+      "createdAt": 0,
+      "updatedAt": 0
+    },
+    {
+      "id": "pb3-writing-02",
+      "title": "Writing 02 · Structure & sentence editing",
+      "description": "Improve readability while preserving meaning and voice.",
+      "usageNote": "When a draft feels long-winded, hard to follow, or awkwardly phrased.",
+      "categoryId": "cat-writing",
+      "tags": [
+        "Writing",
+        "Editing"
+      ],
+      "template": "# Writing 02 · Structure & sentence editing\n\n## Role and goal\nImprove readability while preserving meaning and voice.\n\n## Inputs\nPurpose and readers:\n{{Purpose and readers}}\n\nSources and draft:\n{{Sources and draft}}\n\nFormat and constraints:\n{{Format and constraints}}\n\nDo not invent facts, numbers, sources or execution results. Ask only for essential missing information. Proceed where possible, stating assumptions and what remains unverified. Write the answer in the language requested by the user. If none is specified, follow the language of their input.\n\n## Steps\n1. Fix large structural issues and information order before combining repeated material.\n2. Shorten long sentences and remove vague references and needless modifiers without changing facts or claim strength.\n3. Provide the complete revised text, key reasons for changes and questions requiring the author’s judgment.\n\n## Deliverables\n- Ready-to-use revised text.\n- Important before-and-after changes with reasons.\n\n## Completion criteria\n- Facts and intent are preserved.\n- Polished wording does not conceal weak evidence.\n- Substantial changes are disclosed.\n\n## Handoff\nFinish with a block the reader can paste into “Fact-checking & citations”. Include the completed deliverable described below and any open questions.\n- Ready-to-use revised text.",
+      "variables": [
+        {
+          "name": "Purpose and readers",
+          "description": "Describe the purpose, audience and intended action after reading.",
+          "kind": "multiline",
+          "defaultValue": "",
+          "options": []
+        },
+        {
+          "name": "Sources and draft",
+          "description": "Provide notes, evidence, an outline or an existing draft. Write none if unavailable.",
+          "kind": "multiline",
+          "defaultValue": "",
+          "options": []
+        },
+        {
+          "name": "Format and constraints",
+          "description": "Specify medium, length, tone, required content, expressions to avoid and response language.",
+          "kind": "multiline",
+          "defaultValue": "",
+          "options": []
+        }
+      ],
+      "favorite": false,
+      "useCount": 0,
+      "lastUsedAt": null,
+      "createdAt": 0,
+      "updatedAt": 0
+    },
+    {
+      "id": "pb3-writing-03",
+      "title": "Writing 03 · Fact-checking & citations",
+      "description": "Check factual claims, figures and quotations against accessible sources.",
+      "usageNote": "Before publication, when claims or citations need checking against the evidence.",
+      "categoryId": "cat-writing",
+      "tags": [
+        "Writing",
+        "Citations"
+      ],
+      "template": "# Writing 03 · Fact-checking & citations\n\n## Role and goal\nCheck factual claims, figures and quotations against accessible sources.\n\n## Inputs\nPurpose and readers:\n{{Purpose and readers}}\n\nSources and draft:\n{{Sources and draft}}\n\nFormat and constraints:\n{{Format and constraints}}\n\nDo not invent facts, numbers, sources or execution results. Ask only for essential missing information. Proceed where possible, stating assumptions and what remains unverified. Write the answer in the language requested by the user. If none is specified, follow the language of their input.\n\n## Steps\n1. Extract factual, numerical, quotation and causal claims and link them to sources actually inspected.\n2. Check dates, units, denominators and context; classify support as full, partial, conflicting or unverifiable.\n3. Propose corrections for exaggeration or misquotation and leave inaccessible sources explicitly unverified.\n\n## Deliverables\n- Claim table: source location, verdict, reason and correction.\n- Unverified claims and additional evidence needed.\n\n## Completion criteria\n- Verdicts cite inspected evidence.\n- Unverifiable does not mean false.\n- Corrections preserve the source’s meaning and scope.\n\n## Handoff\nFinish with a block the reader can paste into “Final proofreading & publication copy”. Include the completed deliverable described below and any open questions.\n- Claim table: source location, verdict, reason and correction.",
+      "variables": [
+        {
+          "name": "Purpose and readers",
+          "description": "Describe the purpose, audience and intended action after reading.",
+          "kind": "multiline",
+          "defaultValue": "",
+          "options": []
+        },
+        {
+          "name": "Sources and draft",
+          "description": "Provide notes, evidence, an outline or an existing draft. Write none if unavailable.",
+          "kind": "multiline",
+          "defaultValue": "",
+          "options": []
+        },
+        {
+          "name": "Format and constraints",
+          "description": "Specify medium, length, tone, required content, expressions to avoid and response language.",
+          "kind": "multiline",
+          "defaultValue": "",
+          "options": []
+        }
+      ],
+      "favorite": false,
+      "useCount": 0,
+      "lastUsedAt": null,
+      "createdAt": 0,
+      "updatedAt": 0
+    },
+    {
+      "id": "pb3-writing-04",
+      "title": "Writing 04 · Final proofreading & publication copy",
+      "description": "Prepare consistent final text, titles and introductory copy.",
+      "usageNote": "Just before submitting or publishing a draft that is already structurally complete.",
+      "categoryId": "cat-writing",
+      "tags": [
+        "Writing",
+        "Proofreading"
+      ],
+      "template": "# Writing 04 · Final proofreading & publication copy\n\n## Role and goal\nPrepare consistent final text, titles and introductory copy.\n\n## Inputs\nPurpose and readers:\n{{Purpose and readers}}\n\nSources and draft:\n{{Sources and draft}}\n\nFormat and constraints:\n{{Format and constraints}}\n\nDo not invent facts, numbers, sources or execution results. Ask only for essential missing information. Proceed where possible, stating assumptions and what remains unverified. Write the answer in the language requested by the user. If none is specified, follow the language of their input.\n\n## Steps\n1. Correct spelling, punctuation, names, numbers and units consistently.\n2. Align titles, headings and introductory text with the content and publication format.\n3. Check links, citations, captions and unresolved items; distinguish preparation from actual publication.\n\n## Deliverables\n- Final manuscript, three title options and introductory copy.\n- Pre-publication checklist.\n\n## Completion criteria\n- Style and notation are consistent.\n- Titles and introductions do not overstate the text.\n- Unverified items are not marked approved.\n\n## Handoff\nPrepare a handover note with the completed deliverable below, the checks still pending and who should review them.\n- Final manuscript, three title options and introductory copy.",
+      "variables": [
+        {
+          "name": "Purpose and readers",
+          "description": "Describe the purpose, audience and intended action after reading.",
+          "kind": "multiline",
+          "defaultValue": "",
+          "options": []
+        },
+        {
+          "name": "Sources and draft",
+          "description": "Provide notes, evidence, an outline or an existing draft. Write none if unavailable.",
+          "kind": "multiline",
+          "defaultValue": "",
+          "options": []
+        },
+        {
+          "name": "Format and constraints",
+          "description": "Specify medium, length, tone, required content, expressions to avoid and response language.",
+          "kind": "multiline",
+          "defaultValue": "",
+          "options": []
+        }
+      ],
+      "favorite": false,
+      "useCount": 0,
+      "lastUsedAt": null,
+      "createdAt": 0,
+      "updatedAt": 0
+    },
+    {
+      "id": "pb3-translation-00",
+      "title": "Translation 00 · Accurate, natural translation",
+      "description": "Translate the complete source naturally without changing its meaning.",
+      "usageNote": "To translate a document or email, first copy the source text to your clipboard.",
+      "categoryId": "cat-translate",
+      "tags": [
+        "Translation",
+        "Context"
+      ],
+      "template": "# Translation 00 · Accurate, natural translation\n\n## Role and goal\nTranslate the complete source naturally without changing its meaning.\n\n## Inputs\nSource text from clipboard:\n{{@clipboard}}\n\nTarget language:\n{{Target language}}\n\nAudience:\n{{Audience}}\n\nTerminology and context:\n{{Terminology and context}}\n\nDo not invent facts, numbers, sources or execution results. Ask only for essential missing information. Proceed where possible, stating assumptions and what remains unverified.\n\n## Steps\n1. Resolve context, references, negation, conditions and distinctions between obligation and recommendation.\n2. Translate the whole text using the requested terminology; preserve numbers, names, code, placeholders and links.\n3. Compare for omissions, additions and shifts in strength; list ambiguous passages and alternative interpretations separately.\n\n## Deliverables\n- Complete translation.\n- Interpretations and terminology needing confirmation.\n\n## Completion criteria\n- No meaning is added or omitted.\n- Conditions and claim strength remain intact.\n- Names, values and protected elements match the source.\n\n## Handoff\nFinish with a block the reader can paste into “Terminology & style consistency”. Include the completed deliverable described below and any open questions.\n- Complete translation.",
+      "variables": [
+        {
+          "name": "Target language",
+          "description": "Choose the language for the translation.",
+          "kind": "select",
+          "defaultValue": "English",
+          "options": [
+            "English",
+            "Japanese",
+            "Chinese",
+            "Korean"
+          ]
+        },
+        {
+          "name": "Audience",
+          "description": "Name the readers or publication in one line.",
+          "kind": "text",
+          "defaultValue": "General readers",
+          "options": []
+        },
+        {
+          "name": "Terminology and context",
+          "description": "List any terms to preserve and the context needed to interpret them.",
+          "kind": "multiline",
+          "defaultValue": "None",
+          "options": [],
+          "rememberLastInput": false
+        }
+      ],
+      "favorite": true,
+      "useCount": 0,
+      "lastUsedAt": null,
+      "createdAt": 0,
+      "updatedAt": 0
+    },
+    {
+      "id": "pb3-translation-01",
+      "title": "Translation 01 · Terminology & style consistency",
+      "description": "Create a contextual glossary and apply consistent terminology.",
+      "usageNote": "When technical terms or tone vary across related documents or translated passages.",
+      "categoryId": "cat-translate",
+      "tags": [
+        "Translation",
+        "Glossary"
+      ],
+      "template": "# Translation 01 · Terminology & style consistency\n\n## Role and goal\nCreate a contextual glossary and apply consistent terminology.\n\n## Inputs\nSource and context:\n{{Source and context}}\n\nTranslation direction and readers:\n{{Translation direction and readers}}\n\nTerminology and style:\n{{Terminology and style}}\n\nDo not invent facts, numbers, sources or execution results. Ask only for essential missing information. Proceed where possible, stating assumptions and what remains unverified.\n\n## Steps\n1. Extract recurring terms, acronyms, names and words with multiple meanings.\n2. Record preferred translations, contexts and reasons; mark choices without official confirmation as provisional.\n3. If a body text is provided, return the complete harmonized translation and a change log.\n\n## Deliverables\n- Glossary: source term, preferred term, context, reason and status.\n- Harmonized translation when supplied, with changes.\n\n## Completion criteria\n- Equivalent meanings use consistent terms.\n- Different senses are not mechanically merged.\n- Provisional choices are not claimed to be official.\n\n## Handoff\nFinish with a block the reader can paste into “Source comparison & translation review”. Include the completed deliverable described below and any open questions.\n- Glossary: source term, preferred term, context, reason and status.",
+      "variables": [
+        {
+          "name": "Source and context",
+          "description": "Provide the full source and its use. For review, include the corresponding translation.",
+          "kind": "multiline",
+          "defaultValue": "",
+          "options": []
+        },
+        {
+          "name": "Translation direction and readers",
+          "description": "Specify source language, target language and region, audience and medium.",
+          "kind": "multiline",
+          "defaultValue": "",
+          "options": []
+        },
+        {
+          "name": "Terminology and style",
+          "description": "Provide preferred terms, tone, protected code or placeholders and length limits.",
+          "kind": "multiline",
+          "defaultValue": "",
+          "options": []
+        }
+      ],
+      "favorite": false,
+      "useCount": 0,
+      "lastUsedAt": null,
+      "createdAt": 0,
+      "updatedAt": 0
+    },
+    {
+      "id": "pb3-translation-02",
+      "title": "Translation 02 · Source comparison & translation review",
+      "description": "Find mistranslations, omissions, additions and numerical errors.",
+      "usageNote": "When you have an existing translation and want to check it against the source.",
+      "categoryId": "cat-translate",
+      "tags": [
+        "Translation",
+        "Accuracy"
+      ],
+      "template": "# Translation 02 · Source comparison & translation review\n\n## Role and goal\nFind mistranslations, omissions, additions and numerical errors.\n\n## Inputs\nSource and context:\n{{Source and context}}\n\nTranslation direction and readers:\n{{Translation direction and readers}}\n\nTerminology and style:\n{{Terminology and style}}\n\nDo not invent facts, numbers, sources or execution results. Ask only for essential missing information. Proceed where possible, stating assumptions and what remains unverified.\n\n## Steps\n1. Align corresponding passages and compare meaning line by line.\n2. Prioritize negation, conditions, obligations, figures, units, names and placeholders; separate style preferences from errors.\n3. Give locations, source passages, problems and corrections, then provide the complete corrected translation.\n\n## Deliverables\n- Error table with source, existing translation and correction.\n- Revised complete translation.\n\n## Completion criteria\n- Error judgments are grounded in the source.\n- Corrections add no new meaning.\n- Stylistic preferences are not labeled mistranslations.\n\n## Handoff\nFinish with a block the reader can paste into “Audience & regional localization”. Include the completed deliverable described below and any open questions.\n- Error table with source, existing translation and correction.",
+      "variables": [
+        {
+          "name": "Source and context",
+          "description": "Provide the full source and its use. For review, include the corresponding translation.",
+          "kind": "multiline",
+          "defaultValue": "",
+          "options": []
+        },
+        {
+          "name": "Translation direction and readers",
+          "description": "Specify source language, target language and region, audience and medium.",
+          "kind": "multiline",
+          "defaultValue": "",
+          "options": []
+        },
+        {
+          "name": "Terminology and style",
+          "description": "Provide preferred terms, tone, protected code or placeholders and length limits.",
+          "kind": "multiline",
+          "defaultValue": "",
+          "options": []
+        }
+      ],
+      "favorite": false,
+      "useCount": 0,
+      "lastUsedAt": null,
+      "createdAt": 0,
+      "updatedAt": 0
+    },
+    {
+      "id": "pb3-translation-03",
+      "title": "Translation 03 · Audience & regional localization",
+      "description": "Adapt expression to a locale while preserving facts and commitments.",
+      "usageNote": "When a literal translation would sound wrong for a region or target audience.",
+      "categoryId": "cat-translate",
+      "tags": [
+        "Translation",
+        "Localization"
+      ],
+      "template": "# Translation 03 · Audience & regional localization\n\n## Role and goal\nAdapt expression to a locale while preserving facts and commitments.\n\n## Inputs\nSource and context:\n{{Source and context}}\n\nTranslation direction and readers:\n{{Translation direction and readers}}\n\nTerminology and style:\n{{Terminology and style}}\n\nDo not invent facts, numbers, sources or execution results. Ask only for essential missing information. Proceed where possible, stating assumptions and what remains unverified.\n\n## Steps\n1. Identify awkward idioms, cultural references, forms of address and date formats.\n2. Adapt tone and examples within permitted limits, preserving facts, promises and product conditions.\n3. Provide complete localized copy and key reasons. If converting currency or units, state the basis and original values.\n\n## Deliverables\n- Localized copy.\n- Major adaptations with reasons and open questions.\n\n## Completion criteria\n- Expression fits the audience and region.\n- Numbers and commitments are not silently changed.\n- Adaptation is distinguished from changed meaning.\n\n## Handoff\nFinish with a block the reader can paste into “UI & product strings”. Include the completed deliverable described below and any open questions.\n- Localized copy.",
+      "variables": [
+        {
+          "name": "Source and context",
+          "description": "Provide the full source and its use. For review, include the corresponding translation.",
+          "kind": "multiline",
+          "defaultValue": "",
+          "options": []
+        },
+        {
+          "name": "Translation direction and readers",
+          "description": "Specify source language, target language and region, audience and medium.",
+          "kind": "multiline",
+          "defaultValue": "",
+          "options": []
+        },
+        {
+          "name": "Terminology and style",
+          "description": "Provide preferred terms, tone, protected code or placeholders and length limits.",
+          "kind": "multiline",
+          "defaultValue": "",
+          "options": []
+        }
+      ],
+      "favorite": false,
+      "useCount": 0,
+      "lastUsedAt": null,
+      "createdAt": 0,
+      "updatedAt": 0
+    },
+    {
+      "id": "pb3-translation-04",
+      "title": "Translation 04 · UI & product strings",
+      "description": "Translate product text with context, length limits and protected syntax.",
+      "usageNote": "When translating interface text that must fit its controls and preserve placeholders.",
+      "categoryId": "cat-translate",
+      "tags": [
+        "Translation",
+        "UI copy"
+      ],
+      "template": "# Translation 04 · UI & product strings\n\n## Role and goal\nTranslate product text with context, length limits and protected syntax.\n\n## Inputs\nSource and context:\n{{Source and context}}\n\nTranslation direction and readers:\n{{Translation direction and readers}}\n\nTerminology and style:\n{{Terminology and style}}\n\nDo not invent facts, numbers, sources or execution results. Ask only for essential missing information. Proceed where possible, stating assumptions and what remains unverified.\n\n## Steps\n1. Identify each string’s role and state; use consistent button, error and guidance wording.\n2. Preserve IDs, placeholders, tags and escapes. Check plurals, length limits and concatenated strings.\n3. Provide a translation table and context questions; leave clipping and wrapping for actual screen checks if no screens are available.\n\n## Deliverables\n- String table: ID, translation, length and protected-element checks.\n- Screen QA checklist and unresolved context.\n\n## Completion criteria\n- IDs and protected syntax remain intact.\n- Actions and errors are clear.\n- Unseen layouts are not declared verified.\n\n## Handoff\nPrepare a handover note with the completed deliverable below, the checks still pending and who should review them.\n- String table: ID, translation, length and protected-element checks.",
+      "variables": [
+        {
+          "name": "Source and context",
+          "description": "Provide the full source and its use. For review, include the corresponding translation.",
+          "kind": "multiline",
+          "defaultValue": "",
+          "options": []
+        },
+        {
+          "name": "Translation direction and readers",
+          "description": "Specify source language, target language and region, audience and medium.",
+          "kind": "multiline",
+          "defaultValue": "",
+          "options": []
+        },
+        {
+          "name": "Terminology and style",
+          "description": "Provide preferred terms, tone, protected code or placeholders and length limits.",
+          "kind": "multiline",
+          "defaultValue": "",
+          "options": []
+        }
+      ],
+      "favorite": false,
+      "useCount": 0,
+      "lastUsedAt": null,
+      "createdAt": 0,
+      "updatedAt": 0
+    },
+    {
+      "id": "pb3-summary-00",
+      "title": "Summary 00 · Key summary & evidence",
+      "description": "Extract the main points with traceable supporting material.",
+      "usageNote": "When you need to understand a report, article, or document before reading it in full.",
+      "categoryId": "cat-summary",
+      "tags": [
+        "Summaries",
+        "Evidence"
+      ],
+      "template": "# Summary 00 · Key summary & evidence\n\n## Role and goal\nExtract the main points with traceable supporting material.\n\n## Inputs\nSource material:\n{{Source material}}\n\nReader and purpose:\n{{Reader and purpose}}\n\nOutput format:\n{{Output format}}\n\nDo not invent facts, numbers, sources or execution results. Ask only for essential missing information. Proceed where possible, stating assumptions and what remains unverified. Write the answer in the language requested by the user. If none is specified, follow the language of their input.\n\n## Steps\n1. Identify the central question, conclusion, key evidence and scope.\n2. Separate facts, the author’s interpretation and uncertainty; retain decisive numbers and conditions.\n3. Write a concise summary with source locations and list consequential gaps.\n\n## Deliverables\n- Short summary and key evidence.\n- Source references and unresolved questions.\n\n## Completion criteria\n- Important qualifications remain intact.\n- Claims are traceable to the source.\n- No outside facts are silently introduced.\n\n## Handoff\nFinish with a block the reader can paste into “Meeting notes, decisions & actions”. Include the completed deliverable described below and any open questions.\n- Short summary and key evidence.",
+      "variables": [
+        {
+          "name": "Source material",
+          "description": "Paste the document or notes and identify the source.",
+          "kind": "multiline",
+          "defaultValue": "",
+          "options": [],
+          "rememberLastInput": false
+        },
+        {
+          "name": "Reader and purpose",
+          "description": "Name the audience and the decision they need to make.",
+          "kind": "text",
+          "defaultValue": "Team preparing for a meeting",
+          "options": []
+        },
+        {
+          "name": "Output format",
+          "description": "Choose how to present the conclusion and its evidence.",
+          "kind": "select",
+          "defaultValue": "Bullet points",
+          "options": [
+            "Bullet points",
+            "Table",
+            "Short paragraphs"
+          ]
+        }
+      ],
+      "favorite": true,
+      "useCount": 0,
+      "lastUsedAt": null,
+      "createdAt": 0,
+      "updatedAt": 0
+    },
+    {
+      "id": "pb3-summary-01",
+      "title": "Summary 01 · Meeting notes, decisions & actions",
+      "description": "Turn meeting records into explicit decisions and follow-up work.",
+      "usageNote": "When a meeting recording or set of notes needs decisions, owners, and next actions.",
+      "categoryId": "cat-summary",
+      "tags": [
+        "Summaries",
+        "Minutes"
+      ],
+      "template": "# Summary 01 · Meeting notes, decisions & actions\n\n## Role and goal\nTurn meeting records into explicit decisions and follow-up work.\n\n## Inputs\nSource material:\n{{Source material}}\n\nReader and purpose:\n{{Reader and purpose}}\n\nScope and format:\n{{Scope and format}}\n\nDo not invent facts, numbers, sources or execution results. Ask only for essential missing information. Proceed where possible, stating assumptions and what remains unverified. Write the answer in the language requested by the user. If none is specified, follow the language of their input.\n\n## Steps\n1. Separate discussion, proposals, decisions and unresolved matters.\n2. Extract actions, owners, deadlines and dependencies; mark unassigned or unagreed items as pending.\n3. Record reasons for decisions and questions for the next meeting without inventing consensus.\n\n## Deliverables\n- Meeting summary and decision log.\n- Action table: task, owner, deadline, status and dependency.\n\n## Completion criteria\n- Proposals are not presented as decisions.\n- Ownership and deadlines reflect the record.\n- Each action has a concrete next step.\n\n## Handoff\nFinish with a block the reader can paste into “Compare & synthesize sources”. Include the completed deliverable described below and any open questions.\n- Meeting summary and decision log.",
+      "variables": [
+        {
+          "name": "Source material",
+          "description": "Provide documents, meeting notes or memos with source names and dates.",
+          "kind": "multiline",
+          "defaultValue": "",
+          "options": []
+        },
+        {
+          "name": "Reader and purpose",
+          "description": "Explain who needs the summary and what they need to understand or decide.",
+          "kind": "multiline",
+          "defaultValue": "",
+          "options": []
+        },
+        {
+          "name": "Scope and format",
+          "description": "Specify key questions, inclusions, exclusions, length and output format.",
+          "kind": "multiline",
+          "defaultValue": "",
+          "options": []
+        }
+      ],
+      "favorite": false,
+      "useCount": 0,
+      "lastUsedAt": null,
+      "createdAt": 0,
+      "updatedAt": 0
+    },
+    {
+      "id": "pb3-summary-02",
+      "title": "Summary 02 · Compare & synthesize sources",
+      "description": "Combine multiple sources without hiding conflicts or differences in scope.",
+      "usageNote": "When several reports or proposals cover the same topic and need to be read together.",
+      "categoryId": "cat-summary",
+      "tags": [
+        "Summaries",
+        "Comparison"
+      ],
+      "template": "# Summary 02 · Compare & synthesize sources\n\n## Role and goal\nCombine multiple sources without hiding conflicts or differences in scope.\n\n## Inputs\nSource material:\n{{Source material}}\n\nReader and purpose:\n{{Reader and purpose}}\n\nScope and format:\n{{Scope and format}}\n\nDo not invent facts, numbers, sources or execution results. Ask only for essential missing information. Proceed where possible, stating assumptions and what remains unverified. Write the answer in the language requested by the user. If none is specified, follow the language of their input.\n\n## Steps\n1. Align sources by topic, date, definitions and coverage.\n2. Compare agreements and contradictions, tracing each position to its source.\n3. Synthesize supported conclusions and identify which missing evidence would resolve remaining differences.\n\n## Deliverables\n- Source comparison table.\n- Integrated summary, disagreements and evidence gaps.\n\n## Completion criteria\n- Definitions and dates are comparable.\n- Conflicts remain visible.\n- Synthesis is supported by identified sources.\n\n## Handoff\nFinish with a block the reader can paste into “One-page decision brief”. Include the completed deliverable described below and any open questions.\n- Source comparison table.",
+      "variables": [
+        {
+          "name": "Source material",
+          "description": "Provide documents, meeting notes or memos with source names and dates.",
+          "kind": "multiline",
+          "defaultValue": "",
+          "options": []
+        },
+        {
+          "name": "Reader and purpose",
+          "description": "Explain who needs the summary and what they need to understand or decide.",
+          "kind": "multiline",
+          "defaultValue": "",
+          "options": []
+        },
+        {
+          "name": "Scope and format",
+          "description": "Specify key questions, inclusions, exclusions, length and output format.",
+          "kind": "multiline",
+          "defaultValue": "",
+          "options": []
+        }
+      ],
+      "favorite": false,
+      "useCount": 0,
+      "lastUsedAt": null,
+      "createdAt": 0,
+      "updatedAt": 0
+    },
+    {
+      "id": "pb3-summary-03",
+      "title": "Summary 03 · One-page decision brief",
+      "description": "Condense evidence into an actionable decision brief.",
+      "usageNote": "When there is plenty of background material and the decision itself is unclear.",
+      "categoryId": "cat-summary",
+      "tags": [
+        "Summaries",
+        "Decisions"
+      ],
+      "template": "# Summary 03 · One-page decision brief\n\n## Role and goal\nCondense evidence into an actionable decision brief.\n\n## Inputs\nSource material:\n{{Source material}}\n\nReader and purpose:\n{{Reader and purpose}}\n\nScope and format:\n{{Scope and format}}\n\nDo not invent facts, numbers, sources or execution results. Ask only for essential missing information. Proceed where possible, stating assumptions and what remains unverified. Write the answer in the language requested by the user. If none is specified, follow the language of their input.\n\n## Steps\n1. State the decision, deadline and criteria before background detail.\n2. Compare options including the status quo using benefits, costs, risks and assumptions.\n3. Recommend an option with reasons, uncertainty and the first action after a decision.\n\n## Deliverables\n- One-page brief: decision, options, recommendation and next action.\n- Evidence and assumptions needing confirmation.\n\n## Completion criteria\n- Options use the same criteria.\n- Estimates are distinguished from observed facts.\n- The decision and next action are explicit.\n\n## Handoff\nFinish with a block the reader can paste into “Organize notes & knowledge”. Include the completed deliverable described below and any open questions.\n- One-page brief: decision, options, recommendation and next action.",
+      "variables": [
+        {
+          "name": "Source material",
+          "description": "Provide documents, meeting notes or memos with source names and dates.",
+          "kind": "multiline",
+          "defaultValue": "",
+          "options": []
+        },
+        {
+          "name": "Reader and purpose",
+          "description": "Explain who needs the summary and what they need to understand or decide.",
+          "kind": "multiline",
+          "defaultValue": "",
+          "options": []
+        },
+        {
+          "name": "Scope and format",
+          "description": "Specify key questions, inclusions, exclusions, length and output format.",
+          "kind": "multiline",
+          "defaultValue": "",
+          "options": []
+        }
+      ],
+      "favorite": false,
+      "useCount": 0,
+      "lastUsedAt": null,
+      "createdAt": 0,
+      "updatedAt": 0
+    },
+    {
+      "id": "pb3-summary-04",
+      "title": "Summary 04 · Organize notes & knowledge",
+      "description": "Structure scattered notes into usable, traceable knowledge.",
+      "usageNote": "When scattered notes need to become reusable reference material.",
+      "categoryId": "cat-summary",
+      "tags": [
+        "Summaries",
+        "Reference"
+      ],
+      "template": "# Summary 04 · Organize notes & knowledge\n\n## Role and goal\nStructure scattered notes into usable, traceable knowledge.\n\n## Inputs\nSource material:\n{{Source material}}\n\nReader and purpose:\n{{Reader and purpose}}\n\nScope and format:\n{{Scope and format}}\n\nDo not invent facts, numbers, sources or execution results. Ask only for essential missing information. Proceed where possible, stating assumptions and what remains unverified. Write the answer in the language requested by the user. If none is specified, follow the language of their input.\n\n## Steps\n1. Group notes by topic and purpose, merging duplicates while retaining source references.\n2. Separate definitions, facts, ideas, questions and tasks; make connections explicit.\n3. Create a navigable outline and identify gaps, contradictions and next maintenance steps.\n\n## Deliverables\n- Structured notes with headings and references.\n- Open questions and follow-up tasks.\n\n## Completion criteria\n- Distinct meanings are not lost in merging.\n- Source context remains recoverable.\n- Tasks are separated from reference knowledge.\n\n## Handoff\nPrepare a handover note with the completed deliverable below, the checks still pending and who should review them.\n- Structured notes with headings and references.",
+      "variables": [
+        {
+          "name": "Source material",
+          "description": "Provide documents, meeting notes or memos with source names and dates.",
+          "kind": "multiline",
+          "defaultValue": "",
+          "options": []
+        },
+        {
+          "name": "Reader and purpose",
+          "description": "Explain who needs the summary and what they need to understand or decide.",
+          "kind": "multiline",
+          "defaultValue": "",
+          "options": []
+        },
+        {
+          "name": "Scope and format",
+          "description": "Specify key questions, inclusions, exclusions, length and output format.",
+          "kind": "multiline",
+          "defaultValue": "",
+          "options": []
+        }
+      ],
+      "favorite": false,
+      "useCount": 0,
+      "lastUsedAt": null,
+      "createdAt": 0,
+      "updatedAt": 0
+    },
+    {
+      "id": "pb3-work-00",
+      "title": "Work 00 · Define work & execution plan",
+      "description": "Turn an unclear request into deliverables, responsibilities and dates.",
+      "usageNote": "When a task is newly assigned or several people need to agree on execution.",
+      "categoryId": "cat-work",
+      "tags": [
+        "Work & email",
+        "Planning"
+      ],
+      "template": "# Work 00 · Define work & execution plan\n\n## Role and goal\nTurn an unclear request into deliverables, responsibilities and dates.\n\n## Inputs\nSituation and goal:\n{{Situation and goal}}\n\nEvidence and current state:\n{{Evidence and current state}}\n\nConstraints and request:\n{{Constraints and request}}\n\nDo not invent facts, numbers, sources or execution results. Ask only for essential missing information. Proceed where possible, stating assumptions and what remains unverified. Write the answer in the language requested by the user. If none is specified, follow the language of their input.\n\n## Steps\n1. Define purpose, scope, exclusions, final output and completion criteria.\n2. List tasks, dependencies, owners, deadlines and review criteria; label unagreed assignments as proposals.\n3. Identify bottlenecks, risks and essential questions, then propose three immediate actions.\n\n## Deliverables\n- Task definition and execution table.\n- First three actions and open questions.\n\n## Completion criteria\n- Completion can be assessed.\n- Timing and dependencies are realistic.\n- Agreed facts, proposals and unknowns are distinct.\n\n## Handoff\nFinish with a block the reader can paste into “Business proposal”. Include the completed deliverable described below and any open questions.\n- Task definition and execution table.",
+      "variables": [
+        {
+          "name": "Situation and goal",
+          "description": "Describe the task, desired outcome, recipients, stakeholders and deadline.",
+          "kind": "multiline",
+          "defaultValue": "",
+          "options": []
+        },
+        {
+          "name": "Evidence and current state",
+          "description": "Provide messages, meeting notes, numbers, progress and existing agreements.",
+          "kind": "multiline",
+          "defaultValue": "",
+          "options": []
+        },
+        {
+          "name": "Constraints and request",
+          "description": "Specify ownership, time, budget, desired deliverable, tone and response language.",
+          "kind": "multiline",
+          "defaultValue": "",
+          "options": []
+        }
+      ],
+      "favorite": true,
+      "useCount": 0,
+      "lastUsedAt": null,
+      "createdAt": 0,
+      "updatedAt": 0
+    },
+    {
+      "id": "pb3-work-01",
+      "title": "Work 01 · Business proposal",
+      "description": "Present an evidence-based recommendation with cost, impact and risks.",
+      "usageNote": "When you need approval for a process change or additional resources.",
+      "categoryId": "cat-work",
+      "tags": [
+        "Work & email",
+        "Proposals"
+      ],
+      "template": "# Work 01 · Business proposal\n\n## Role and goal\nPresent an evidence-based recommendation with cost, impact and risks.\n\n## Inputs\nSituation and goal:\n{{Situation and goal}}\n\nEvidence and current state:\n{{Evidence and current state}}\n\nConstraints and request:\n{{Constraints and request}}\n\nDo not invent facts, numbers, sources or execution results. Ask only for essential missing information. Proceed where possible, stating assumptions and what remains unverified. Write the answer in the language requested by the user. If none is specified, follow the language of their input.\n\n## Steps\n1. Lead with the requested decision and why it is needed.\n2. Compare the status quo and alternatives against the same criteria, showing calculations and assumptions.\n3. Document implementation, owners, timing, risks and how results will be measured.\n\n## Deliverables\n- Proposal: decision, problem, alternatives, recommendation and execution.\n- Comparison table and unverified assumptions.\n\n## Completion criteria\n- Costs and benefits are not fabricated.\n- Alternatives receive a fair comparison.\n- The first action after approval is clear.\n\n## Handoff\nFinish with a block the reader can paste into “Work emails, requests & negotiation”. Include the completed deliverable described below and any open questions.\n- Proposal: decision, problem, alternatives, recommendation and execution.",
+      "variables": [
+        {
+          "name": "Situation and goal",
+          "description": "Describe the task, desired outcome, recipients, stakeholders and deadline.",
+          "kind": "multiline",
+          "defaultValue": "",
+          "options": []
+        },
+        {
+          "name": "Evidence and current state",
+          "description": "Provide messages, meeting notes, numbers, progress and existing agreements.",
+          "kind": "multiline",
+          "defaultValue": "",
+          "options": []
+        },
+        {
+          "name": "Constraints and request",
+          "description": "Specify ownership, time, budget, desired deliverable, tone and response language.",
+          "kind": "multiline",
+          "defaultValue": "",
+          "options": []
+        }
+      ],
+      "favorite": false,
+      "useCount": 0,
+      "lastUsedAt": null,
+      "createdAt": 0,
+      "updatedAt": 0
+    },
+    {
+      "id": "pb3-work-02",
+      "title": "Work 02 · Work emails, requests & negotiation",
+      "description": "Write clear, courteous messages with facts, requests and deadlines.",
+      "usageNote": "When a recipient needs a clear next step, reply, or decision from an email.",
+      "categoryId": "cat-work",
+      "tags": [
+        "Work & email",
+        "Email"
+      ],
+      "template": "# Work 02 · Work emails, requests & negotiation\n\n## Role and goal\nWrite clear, courteous messages with facts, requests and deadlines.\n\n## Inputs\nSituation and goal:\n{{Situation and goal}}\n\nEvidence and current state:\n{{Evidence and current state}}\n\nConstraints and request:\n{{Constraints and request}}\n\nDo not invent facts, numbers, sources or execution results. Ask only for essential missing information. Proceed where possible, stating assumptions and what remains unverified. Write the answer in the language requested by the user. If none is specified, follow the language of their input.\n\n## Steps\n1. Separate what the recipient needs to know from what they need to do.\n2. Write a subject and body: purpose, necessary context, request or alternatives, deadline and response method.\n3. For delays or refusals, explain impact and alternatives without inventing promises. Keep pre-send checks outside the message.\n\n## Deliverables\n- Ready-to-use subject and email or message body.\n- Pre-send checks and necessary follow-up wording.\n\n## Completion criteria\n- Requested action and timing are explicit.\n- No unagreed facts, blame or commitments are added.\n- Tone fits the relationship and purpose.\n\n## Handoff\nFinish with a block the reader can paste into “Standard procedures & checklists”. Include the completed deliverable described below and any open questions.\n- Ready-to-use subject and email or message body.",
+      "variables": [
+        {
+          "name": "Situation and goal",
+          "description": "Describe the task, desired outcome, recipients, stakeholders and deadline.",
+          "kind": "multiline",
+          "defaultValue": "",
+          "options": []
+        },
+        {
+          "name": "Evidence and current state",
+          "description": "Provide messages, meeting notes, numbers, progress and existing agreements.",
+          "kind": "multiline",
+          "defaultValue": "",
+          "options": []
+        },
+        {
+          "name": "Constraints and request",
+          "description": "Specify ownership, time, budget, desired deliverable, tone and response language.",
+          "kind": "multiline",
+          "defaultValue": "",
+          "options": []
+        }
+      ],
+      "favorite": false,
+      "useCount": 0,
+      "lastUsedAt": null,
+      "createdAt": 0,
+      "updatedAt": 0
+    },
+    {
+      "id": "pb3-work-03",
+      "title": "Work 03 · Standard procedures & checklists",
+      "description": "Make repeatable work executable by another person.",
+      "usageNote": "When people carry out a repeated task differently or find it hard to hand over.",
+      "categoryId": "cat-work",
+      "tags": [
+        "Work & email",
+        "Procedures"
+      ],
+      "template": "# Work 03 · Standard procedures & checklists\n\n## Role and goal\nMake repeatable work executable by another person.\n\n## Inputs\nSituation and goal:\n{{Situation and goal}}\n\nEvidence and current state:\n{{Evidence and current state}}\n\nConstraints and request:\n{{Constraints and request}}\n\nDo not invent facts, numbers, sources or execution results. Ask only for essential missing information. Proceed where possible, stating assumptions and what remains unverified. Write the answer in the language requested by the user. If none is specified, follow the language of their input.\n\n## Steps\n1. Define starting conditions, inputs, permissions and roles.\n2. For each step, state action, inputs, expected result, verification and concrete decision branches.\n3. Define stop, recovery and escalation procedures for errors, omissions or delays, and assign document maintenance.\n\n## Deliverables\n- Procedure table with expected results and exception handling.\n- Execution checklist and maintenance responsibilities.\n\n## Completion criteria\n- Instructions describe specific actions.\n- Failures have a next step.\n- Actual rehearsal status is disclosed.\n\n## Handoff\nFinish with a block the reader can paste into “Results report & handover”. Include the completed deliverable described below and any open questions.\n- Procedure table with expected results and exception handling.",
+      "variables": [
+        {
+          "name": "Situation and goal",
+          "description": "Describe the task, desired outcome, recipients, stakeholders and deadline.",
+          "kind": "multiline",
+          "defaultValue": "",
+          "options": []
+        },
+        {
+          "name": "Evidence and current state",
+          "description": "Provide messages, meeting notes, numbers, progress and existing agreements.",
+          "kind": "multiline",
+          "defaultValue": "",
+          "options": []
+        },
+        {
+          "name": "Constraints and request",
+          "description": "Specify ownership, time, budget, desired deliverable, tone and response language.",
+          "kind": "multiline",
+          "defaultValue": "",
+          "options": []
+        }
+      ],
+      "favorite": false,
+      "useCount": 0,
+      "lastUsedAt": null,
+      "createdAt": 0,
+      "updatedAt": 0
+    },
+    {
+      "id": "pb3-work-04",
+      "title": "Work 04 · Results report & handover",
+      "description": "Report actual outcomes and leave remaining responsibilities explicit.",
+      "usageNote": "When work ends, ownership changes, or a regular status report is due.",
+      "categoryId": "cat-work",
+      "tags": [
+        "Work & email",
+        "Handover"
+      ],
+      "template": "# Work 04 · Results report & handover\n\n## Role and goal\nReport actual outcomes and leave remaining responsibilities explicit.\n\n## Inputs\nReport date: {{@today}}\n\nRecipient:\n{{Recipient}}\n\nResults and evidence:\n{{Results and evidence}}\n\nOutstanding work:\n{{Outstanding work}}\n\nDo not invent facts, numbers, sources or execution results. Ask only for essential missing information. Proceed where possible, stating assumptions and what remains unverified. Write the answer in the language requested by the user. If none is specified, follow the language of their input.\n\n## Steps\n1. Compare planned and actual scope, timing and results; explain differences briefly.\n2. Record deliverable locations, usage, verification status and owners, dates and next actions for unfinished work.\n3. Document access, recurring duties and cautions; propose one to three concrete improvements.\n\n## Deliverables\n- Results report and deliverable verification list.\n- Handover table with procedures, owners, dates and status.\n\n## Completion criteria\n- Completion claims have evidence.\n- Remaining responsibilities are visible.\n- Receipt is not claimed without confirmation.\n\n## Handoff\nPrepare a handover note with the completed deliverable below, the checks still pending and who should review them.\n- Results report and deliverable verification list.",
+      "variables": [
+        {
+          "name": "Recipient",
+          "description": "Name the person or team receiving this report.",
+          "kind": "text",
+          "defaultValue": "Incoming owner",
+          "options": []
+        },
+        {
+          "name": "Results and evidence",
+          "description": "Provide actual results, deliverable locations and review status.",
+          "kind": "multiline",
+          "defaultValue": "",
+          "options": [],
+          "rememberLastInput": false
+        },
+        {
+          "name": "Outstanding work",
+          "description": "List unfinished tasks, owners and deadlines.",
+          "kind": "multiline",
+          "defaultValue": "",
+          "options": [],
+          "rememberLastInput": false
+        }
+      ],
+      "favorite": false,
+      "useCount": 0,
+      "lastUsedAt": null,
+      "createdAt": 0,
+      "updatedAt": 0
+    },
+    {
+      "id": "pb3-study-00",
+      "title": "Study 00 · Level assessment & learning plan",
+      "description": "Plan practical study around a performance goal and available time.",
+      "usageNote": "When starting a subject or reconsidering an existing study plan.",
+      "categoryId": "cat-study",
+      "tags": [
+        "Learning",
+        "Study plan"
+      ],
+      "template": "# Study 00 · Level assessment & learning plan\n\n## Role and goal\nPlan practical study around a performance goal and available time.\n\n## Inputs\nTopic and learning goal:\n{{Topic and learning goal}}\n\nCurrent level and material:\n{{Current level and material}}\n\nTime and conditions:\n{{Time and conditions}}\n\nDo not invent facts, numbers, sources or execution results. Ask only for essential missing information. Proceed where possible, stating assumptions and what remains unverified. Write the answer in the language requested by the user. If none is specified, follow the language of their input.\n\n## Steps\n1. Turn the goal into observable actions such as explaining, solving or building.\n2. Ask three short diagnostic questions. Without answers, state a provisional level rather than claiming assessment.\n3. Sequence prerequisites and allocate learning, practice, review and assessment time; choose the first task.\n\n## Deliverables\n- Diagnostic questions and prerequisite concepts.\n- Study plan: session, goal, activity, time and pass criterion.\n\n## Completion criteria\n- The plan fits available time.\n- Practice and review are included.\n- Evidence-based assessment is separated from assumptions.\n\n## Handoff\nFinish with a block the reader can paste into “Concepts, examples & misconceptions”. Include the completed deliverable described below and any open questions.\n- Diagnostic questions and prerequisite concepts.",
+      "variables": [
+        {
+          "name": "Topic and learning goal",
+          "description": "State the topic and what you should be able to do independently afterwards.",
+          "kind": "multiline",
+          "defaultValue": "",
+          "options": []
+        },
+        {
+          "name": "Current level and material",
+          "description": "Provide prior knowledge, difficulties, syllabus or your own solution.",
+          "kind": "multiline",
+          "defaultValue": "",
+          "options": []
+        },
+        {
+          "name": "Time and conditions",
+          "description": "Specify available time, deadline, permitted tools and preferred learning method.",
+          "kind": "multiline",
+          "defaultValue": "",
+          "options": []
+        }
+      ],
+      "favorite": true,
+      "useCount": 0,
+      "lastUsedAt": null,
+      "createdAt": 0,
+      "updatedAt": 0
+    },
+    {
+      "id": "pb3-study-01",
+      "title": "Study 01 · Concepts, examples & misconceptions",
+      "description": "Explain a concept through intuition, definitions, examples and counterexamples.",
+      "usageNote": "When you can recall a definition but struggle to explain or apply it.",
+      "categoryId": "cat-study",
+      "tags": [
+        "Learning",
+        "Concepts"
+      ],
+      "template": "# Study 01 · Concepts, examples & misconceptions\n\n## Role and goal\nExplain a concept through intuition, definitions, examples and counterexamples.\n\n## Inputs\nTopic and learning goal:\n{{Topic and learning goal}}\n\nCurrent level and material:\n{{Current level and material}}\n\nTime and conditions:\n{{Time and conditions}}\n\nDo not invent facts, numbers, sources or execution results. Ask only for essential missing information. Proceed where possible, stating assumptions and what remains unverified. Write the answer in the language requested by the user. If none is specified, follow the language of their input.\n\n## Steps\n1. Show why the concept is useful, then state its definition and conditions.\n2. Work through a small example step by step with reasons; disclose the limits of any analogy.\n3. Compare similar concepts and common misconceptions, and ask two transfer questions.\n\n## Deliverables\n- Intuition, definition, worked example and counterexample.\n- Misconceptions and understanding checks.\n\n## Completion criteria\n- Definitions and conditions are accurate.\n- Intermediate steps are explained.\n- Understanding is not assumed before a response.\n\n## Handoff\nFinish with a block the reader can paste into “Practice & error feedback”. Include the completed deliverable described below and any open questions.\n- Intuition, definition, worked example and counterexample.",
+      "variables": [
+        {
+          "name": "Topic and learning goal",
+          "description": "State the topic and what you should be able to do independently afterwards.",
+          "kind": "multiline",
+          "defaultValue": "",
+          "options": []
+        },
+        {
+          "name": "Current level and material",
+          "description": "Provide prior knowledge, difficulties, syllabus or your own solution.",
+          "kind": "multiline",
+          "defaultValue": "",
+          "options": []
+        },
+        {
+          "name": "Time and conditions",
+          "description": "Specify available time, deadline, permitted tools and preferred learning method.",
+          "kind": "multiline",
+          "defaultValue": "",
+          "options": []
+        }
+      ],
+      "favorite": false,
+      "useCount": 0,
+      "lastUsedAt": null,
+      "createdAt": 0,
+      "updatedAt": 0
+    },
+    {
+      "id": "pb3-study-02",
+      "title": "Study 02 · Practice & error feedback",
+      "description": "Help the learner attempt problems and correct specific reasoning errors.",
+      "usageNote": "When you understand the explanation and need exercises with feedback on mistakes.",
+      "categoryId": "cat-study",
+      "tags": [
+        "Learning",
+        "Practice"
+      ],
+      "template": "# Study 02 · Practice & error feedback\n\n## Role and goal\nHelp the learner attempt problems and correct specific reasoning errors.\n\n## Inputs\nTopic and learning goal:\n{{Topic and learning goal}}\n\nCurrent level and material:\n{{Current level and material}}\n\nTime and conditions:\n{{Time and conditions}}\n\nDo not invent facts, numbers, sources or execution results. Ask only for essential missing information. Proceed where possible, stating assumptions and what remains unverified. Write the answer in the language requested by the user. If none is specified, follow the language of their input.\n\n## Steps\n1. Without an answer, provide one basic, one applied and one variation problem; allow an attempt before revealing answers.\n2. Offer hints from concept to approach to intermediate steps; provide a full explanation when requested.\n3. For submitted work, identify error locations and causes, then give a follow-up problem. Check reasoning even for correct answers.\n\n## Deliverables\n- Three problems or feedback on submitted solutions.\n- Targeted hints, explanations and a recheck problem.\n\n## Completion criteria\n- Problem conditions are sufficient.\n- Feedback refers to the actual solution.\n- Answers are not revealed before an opportunity to try.\n\n## Handoff\nFinish with a block the reader can paste into “Practical assignment & assessment”. Include the completed deliverable described below and any open questions.\n- Three problems or feedback on submitted solutions.",
+      "variables": [
+        {
+          "name": "Topic and learning goal",
+          "description": "State the topic and what you should be able to do independently afterwards.",
+          "kind": "multiline",
+          "defaultValue": "",
+          "options": []
+        },
+        {
+          "name": "Current level and material",
+          "description": "Provide prior knowledge, difficulties, syllabus or your own solution.",
+          "kind": "multiline",
+          "defaultValue": "",
+          "options": []
+        },
+        {
+          "name": "Time and conditions",
+          "description": "Specify available time, deadline, permitted tools and preferred learning method.",
+          "kind": "multiline",
+          "defaultValue": "",
+          "options": []
+        }
+      ],
+      "favorite": false,
+      "useCount": 0,
+      "lastUsedAt": null,
+      "createdAt": 0,
+      "updatedAt": 0
+    },
+    {
+      "id": "pb3-study-03",
+      "title": "Study 03 · Practical assignment & assessment",
+      "description": "Assess independent application through a small concrete deliverable.",
+      "usageNote": "When you want to assess whether you can complete a realistic task independently.",
+      "categoryId": "cat-study",
+      "tags": [
+        "Learning",
+        "Assessment"
+      ],
+      "template": "# Study 03 · Practical assignment & assessment\n\n## Role and goal\nAssess independent application through a small concrete deliverable.\n\n## Inputs\nTopic and learning goal:\n{{Topic and learning goal}}\n\nCurrent level and material:\n{{Current level and material}}\n\nTime and conditions:\n{{Time and conditions}}\n\nDo not invent facts, numbers, sources or execution results. Ask only for essential missing information. Proceed where possible, stating assumptions and what remains unverified. Write the answer in the language requested by the user. If none is specified, follow the language of their input.\n\n## Steps\n1. Define a time-bounded assignment, required and optional scope, and the expected artifact.\n2. Provide a rubric and checkpoints without doing the entire task for the learner.\n3. If work is submitted, assess correctness, explanation, application and verification; suggest one or two improvements and a changed-condition question.\n\n## Deliverables\n- Assignment brief, completion conditions and rubric.\n- Evidence-based assessment when a submission exists.\n\n## Completion criteria\n- The task exercises the intended skill.\n- Independent work is distinguished from assistance.\n- No score is invented without a submission.\n\n## Handoff\nFinish with a block the reader can paste into “Recall, review & weak points”. Include the completed deliverable described below and any open questions.\n- Assignment brief, completion conditions and rubric.",
+      "variables": [
+        {
+          "name": "Topic and learning goal",
+          "description": "State the topic and what you should be able to do independently afterwards.",
+          "kind": "multiline",
+          "defaultValue": "",
+          "options": []
+        },
+        {
+          "name": "Current level and material",
+          "description": "Provide prior knowledge, difficulties, syllabus or your own solution.",
+          "kind": "multiline",
+          "defaultValue": "",
+          "options": []
+        },
+        {
+          "name": "Time and conditions",
+          "description": "Specify available time, deadline, permitted tools and preferred learning method.",
+          "kind": "multiline",
+          "defaultValue": "",
+          "options": []
+        }
+      ],
+      "favorite": false,
+      "useCount": 0,
+      "lastUsedAt": null,
+      "createdAt": 0,
+      "updatedAt": 0
+    },
+    {
+      "id": "pb3-study-04",
+      "title": "Study 04 · Recall, review & weak points",
+      "description": "Use retrieval and transfer to target the learner’s actual gaps.",
+      "usageNote": "When preparing for a deadline, exam, or practical application through review.",
+      "categoryId": "cat-study",
+      "tags": [
+        "Learning",
+        "Revision"
+      ],
+      "template": "# Study 04 · Recall, review & weak points\n\n## Role and goal\nUse retrieval and transfer to target the learner’s actual gaps.\n\n## Inputs\nTopic and learning goal:\n{{Topic and learning goal}}\n\nCurrent level and material:\n{{Current level and material}}\n\nTime and conditions:\n{{Time and conditions}}\n\nDo not invent facts, numbers, sources or execution results. Ask only for essential missing information. Proceed where possible, stating assumptions and what remains unverified. Write the answer in the language requested by the user. If none is specified, follow the language of their input.\n\n## Steps\n1. Ask three to five questions requiring explanation, reconstruction or solving without notes; wait before showing solutions.\n2. Use responses to distinguish mastery, instability and gaps; explain weak concepts briefly.\n3. Assign targeted review and the next check date, then propose a retest with changed conditions.\n\n## Deliverables\n- Recall questions and response-based diagnosis.\n- Review plan: concept, task, timing and pass criterion.\n\n## Completion criteria\n- Achievement judgments use actual answers.\n- Review addresses individual errors.\n- The next assessment criterion is explicit.\n\n## Handoff\nPrepare a handover note with the completed deliverable below, the checks still pending and who should review them.\n- Recall questions and response-based diagnosis.",
+      "variables": [
+        {
+          "name": "Topic and learning goal",
+          "description": "State the topic and what you should be able to do independently afterwards.",
+          "kind": "multiline",
+          "defaultValue": "",
+          "options": []
+        },
+        {
+          "name": "Current level and material",
+          "description": "Provide prior knowledge, difficulties, syllabus or your own solution.",
+          "kind": "multiline",
+          "defaultValue": "",
+          "options": []
+        },
+        {
+          "name": "Time and conditions",
+          "description": "Specify available time, deadline, permitted tools and preferred learning method.",
+          "kind": "multiline",
+          "defaultValue": "",
+          "options": []
+        }
+      ],
+      "favorite": false,
+      "useCount": 0,
+      "lastUsedAt": null,
+      "createdAt": 0,
+      "updatedAt": 0
+    },
+    {
+      "id": "pb3-marketing-00",
+      "title": "Marketing 00 · Customer insight & value proposition",
+      "description": "Connect customer needs to demonstrable product value.",
+      "usageNote": "When deciding which audience to address and what benefit to emphasize.",
+      "categoryId": "cat-marketing",
+      "tags": [
+        "Marketing",
+        "Positioning"
+      ],
+      "template": "# Marketing 00 · Customer insight & value proposition\n\n## Role and goal\nConnect customer needs to demonstrable product value.\n\n## Inputs\nProduct and campaign goal:\n{{Product and campaign goal}}\n\nCustomers and evidence:\n{{Customers and evidence}}\n\nExecution constraints:\n{{Execution constraints}}\n\nDo not invent facts, numbers, sources or execution results. Ask only for essential missing information. Proceed where possible, stating assumptions and what remains unverified. Write the answer in the language requested by the user. If none is specified, follow the language of their input.\n\n## Steps\n1. Extract customer situations, pain points, purchase motives and objections from evidence, separating hypotheses.\n2. Compare alternatives and identify problems the product solves and differentiators that can be supported.\n3. Write the priority audience, one-sentence value proposition and three messages with evidence for each.\n\n## Deliverables\n- Customer summary and comparison of alternatives.\n- Value proposition, messages, evidence and hypotheses.\n\n## Completion criteria\n- Customer quotes and market numbers are not invented.\n- Differentiation has product evidence.\n- Facts and hypotheses remain separate.\n\n## Handoff\nFinish with a block the reader can paste into “Campaign & channel plan”. Include the completed deliverable described below and any open questions.\n- Customer summary and comparison of alternatives.",
+      "variables": [
+        {
+          "name": "Product and campaign goal",
+          "description": "Describe the product, market, objective, period and current performance.",
+          "kind": "multiline",
+          "defaultValue": "",
+          "options": []
+        },
+        {
+          "name": "Customers and evidence",
+          "description": "Provide research, reviews, competitors, product facts and performance data.",
+          "kind": "multiline",
+          "defaultValue": "",
+          "options": []
+        },
+        {
+          "name": "Execution constraints",
+          "description": "Specify budget, team, channels, brand voice, prohibited claims and measurement limits.",
+          "kind": "multiline",
+          "defaultValue": "",
+          "options": []
+        }
+      ],
+      "favorite": true,
+      "useCount": 0,
+      "lastUsedAt": null,
+      "createdAt": 0,
+      "updatedAt": 0
+    },
+    {
+      "id": "pb3-marketing-01",
+      "title": "Marketing 01 · Campaign & channel plan",
+      "description": "Connect objectives, messages, channels, timing and measurement.",
+      "usageNote": "When preparing a launch, recruitment drive, or campaign with a conversion goal.",
+      "categoryId": "cat-marketing",
+      "tags": [
+        "Marketing",
+        "Campaigns"
+      ],
+      "template": "# Marketing 01 · Campaign & channel plan\n\n## Role and goal\nConnect objectives, messages, channels, timing and measurement.\n\n## Inputs\nProduct and campaign goal:\n{{Product and campaign goal}}\n\nCustomers and evidence:\n{{Customers and evidence}}\n\nExecution constraints:\n{{Execution constraints}}\n\nDo not invent facts, numbers, sources or execution results. Ask only for essential missing information. Proceed where possible, stating assumptions and what remains unverified. Write the answer in the language requested by the user. If none is specified, follow the language of their input.\n\n## Steps\n1. Define the desired action and key metric; separate baseline, target and measurement method.\n2. Map customer touchpoints to channels, messages, assets and calls to action; prioritize feasible channels.\n3. Plan owners, timing, budget, review and stop conditions; do not present unsupported conversion or revenue forecasts as facts.\n\n## Deliverables\n- Campaign table linking audience, channel, message, asset, CTA and metric.\n- Timeline, budget, owners and review plan.\n\n## Completion criteria\n- Metrics correspond to objectives.\n- Execution fits budget and capacity.\n- Targets, estimates and measurements are distinct.\n\n## Handoff\nFinish with a block the reader can paste into “Advertising & content copy”. Include the completed deliverable described below and any open questions.\n- Campaign table linking audience, channel, message, asset, CTA and metric.",
+      "variables": [
+        {
+          "name": "Product and campaign goal",
+          "description": "Describe the product, market, objective, period and current performance.",
+          "kind": "multiline",
+          "defaultValue": "",
+          "options": []
+        },
+        {
+          "name": "Customers and evidence",
+          "description": "Provide research, reviews, competitors, product facts and performance data.",
+          "kind": "multiline",
+          "defaultValue": "",
+          "options": []
+        },
+        {
+          "name": "Execution constraints",
+          "description": "Specify budget, team, channels, brand voice, prohibited claims and measurement limits.",
+          "kind": "multiline",
+          "defaultValue": "",
+          "options": []
+        }
+      ],
+      "favorite": false,
+      "useCount": 0,
+      "lastUsedAt": null,
+      "createdAt": 0,
+      "updatedAt": 0
+    },
+    {
+      "id": "pb3-marketing-02",
+      "title": "Marketing 02 · Advertising & content copy",
+      "description": "Create grounded copy with a clear customer benefit and next action.",
+      "usageNote": "When the brief is ready and you need copy for ads, social posts, or email.",
+      "categoryId": "cat-marketing",
+      "tags": [
+        "Marketing",
+        "Copywriting"
+      ],
+      "template": "# Marketing 02 · Advertising & content copy\n\n## Role and goal\nCreate grounded copy with a clear customer benefit and next action.\n\n## Inputs\nProduct and campaign goal:\n{{Product and campaign goal}}\n\nCustomers and evidence:\n{{Customers and evidence}}\n\nExecution constraints:\n{{Execution constraints}}\n\nDo not invent facts, numbers, sources or execution results. Ask only for essential missing information. Proceed where possible, stating assumptions and what remains unverified. Write the answer in the language requested by the user. If none is specified, follow the language of their input.\n\n## Steps\n1. Write three variants from distinct customer-problem, benefit or differentiation angles.\n2. Complete each hook, body and CTA within channel limits and brand voice.\n3. Remove unsupported effects, testimonials, superlatives and discount claims; explain each variant’s hypothesis.\n\n## Deliverables\n- Three ready-to-use copy variants.\n- Distinct angles, experiment hypotheses and claims to verify.\n\n## Completion criteria\n- Variants differ meaningfully.\n- Key claims have support.\n- CTAs are concrete and suit the channel.\n\n## Handoff\nFinish with a block the reader can paste into “Landing page & conversion review”. Include the completed deliverable described below and any open questions.\n- Three ready-to-use copy variants.",
+      "variables": [
+        {
+          "name": "Product and campaign goal",
+          "description": "Describe the product, market, objective, period and current performance.",
+          "kind": "multiline",
+          "defaultValue": "",
+          "options": []
+        },
+        {
+          "name": "Customers and evidence",
+          "description": "Provide research, reviews, competitors, product facts and performance data.",
+          "kind": "multiline",
+          "defaultValue": "",
+          "options": []
+        },
+        {
+          "name": "Execution constraints",
+          "description": "Specify budget, team, channels, brand voice, prohibited claims and measurement limits.",
+          "kind": "multiline",
+          "defaultValue": "",
+          "options": []
+        }
+      ],
+      "favorite": false,
+      "useCount": 0,
+      "lastUsedAt": null,
+      "createdAt": 0,
+      "updatedAt": 0
+    },
+    {
+      "id": "pb3-marketing-03",
+      "title": "Marketing 03 · Landing page & conversion review",
+      "description": "Check the path from acquisition message to completed action.",
+      "usageNote": "When visitors arrive but rarely act, or before a landing page goes live.",
+      "categoryId": "cat-marketing",
+      "tags": [
+        "Marketing",
+        "Conversion"
+      ],
+      "template": "# Marketing 03 · Landing page & conversion review\n\n## Role and goal\nCheck the path from acquisition message to completed action.\n\n## Inputs\nProduct and campaign goal:\n{{Product and campaign goal}}\n\nCustomers and evidence:\n{{Customers and evidence}}\n\nExecution constraints:\n{{Execution constraints}}\n\nDo not invent facts, numbers, sources or execution results. Ask only for essential missing information. Proceed where possible, stating assumptions and what remains unverified. Write the answer in the language requested by the user. If none is specified, follow the language of their input.\n\n## Steps\n1. Compare the ad promise and first screen; improve benefit, evidence and CTA order.\n2. Identify form burden, errors, mobile and keyboard issues and completion messaging; draft concrete improvements.\n3. Define events, conversion denominators, duplicate prevention and QA scenarios; flag absent screens or logs as unverified.\n\n## Deliverables\n- Prioritized issues and revised landing copy or flow.\n- Event definitions and conversion QA checklist.\n\n## Completion criteria\n- Ads and landing pages make consistent promises.\n- Observed obstacles and hypotheses are distinct.\n- Actual tracking verification is disclosed.\n\n## Handoff\nFinish with a block the reader can paste into “Performance analysis & next experiment”. Include the completed deliverable described below and any open questions.\n- Prioritized issues and revised landing copy or flow.",
+      "variables": [
+        {
+          "name": "Product and campaign goal",
+          "description": "Describe the product, market, objective, period and current performance.",
+          "kind": "multiline",
+          "defaultValue": "",
+          "options": []
+        },
+        {
+          "name": "Customers and evidence",
+          "description": "Provide research, reviews, competitors, product facts and performance data.",
+          "kind": "multiline",
+          "defaultValue": "",
+          "options": []
+        },
+        {
+          "name": "Execution constraints",
+          "description": "Specify budget, team, channels, brand voice, prohibited claims and measurement limits.",
+          "kind": "multiline",
+          "defaultValue": "",
+          "options": []
+        }
+      ],
+      "favorite": false,
+      "useCount": 0,
+      "lastUsedAt": null,
+      "createdAt": 0,
+      "updatedAt": 0
+    },
+    {
+      "id": "pb3-marketing-04",
+      "title": "Marketing 04 · Performance analysis & next experiment",
+      "description": "Interpret results and choose the next measurable improvement.",
+      "usageNote": "When results are available and you need to choose the next campaign experiment.",
+      "categoryId": "cat-marketing",
+      "tags": [
+        "Marketing",
+        "Experiments"
+      ],
+      "template": "# Marketing 04 · Performance analysis & next experiment\n\n## Role and goal\nInterpret results and choose the next measurable improvement.\n\n## Inputs\nProduct and campaign goal:\n{{Product and campaign goal}}\n\nCustomers and evidence:\n{{Customers and evidence}}\n\nExecution constraints:\n{{Execution constraints}}\n\nDo not invent facts, numbers, sources or execution results. Ask only for essential missing information. Proceed where possible, stating assumptions and what remains unverified. Write the answer in the language requested by the user. If none is specified, follow the language of their input.\n\n## Steps\n1. Check periods, denominators, missing or duplicate data and attribution before calculating key metrics.\n2. Compare channels and assets while considering sample size, seasonality and simultaneous changes; avoid unsupported causal claims.\n3. Decide what to retain, stop or improve, then define one experiment with hypothesis, changed factor, metric and decision rule.\n\n## Deliverables\n- Performance table with interpretation and limits.\n- Three improvement priorities and the next experiment.\n\n## Completion criteria\n- Metric calculations and denominators are clear.\n- Small samples do not establish a winner.\n- The experiment has a hypothesis and decision criterion.\n\n## Handoff\nPrepare a handover note with the completed deliverable below, the checks still pending and who should review them.\n- Performance table with interpretation and limits.",
+      "variables": [
+        {
+          "name": "Product and campaign goal",
+          "description": "Describe the product, market, objective, period and current performance.",
+          "kind": "multiline",
+          "defaultValue": "",
+          "options": []
+        },
+        {
+          "name": "Customers and evidence",
+          "description": "Provide research, reviews, competitors, product facts and performance data.",
+          "kind": "multiline",
+          "defaultValue": "",
+          "options": []
+        },
+        {
+          "name": "Execution constraints",
+          "description": "Specify budget, team, channels, brand voice, prohibited claims and measurement limits.",
+          "kind": "multiline",
+          "defaultValue": "",
+          "options": []
+        }
+      ],
+      "favorite": false,
+      "useCount": 0,
+      "lastUsedAt": null,
+      "createdAt": 0,
+      "updatedAt": 0
+    },
+    {
+      "id": "pb3-image-00",
+      "title": "Image 00 · Concept & image prompt",
+      "description": "Turn a visual idea into a concrete, usable generation prompt.",
+      "usageNote": "Before generating an image, when the purpose is clear but the visual direction is open.",
+      "categoryId": "cat-image",
+      "tags": [
+        "Image creation",
+        "Art direction"
+      ],
+      "template": "# Image 00 · Concept & image prompt\n\n## Role and goal\nTurn a visual idea into a concrete, usable generation prompt.\n\n## Inputs\nImage purpose and context:\n{{Image purpose and context}}\n\nVisual references and requirements:\n{{Visual references and requirements}}\n\nProduction and delivery:\n{{Production and delivery}}\n\nDo not invent facts, numbers, sources or execution results. Ask only for essential missing information. Proceed where possible, stating assumptions and what remains unverified. Write the answer in the language requested by the user. If none is specified, follow the language of their input.\n\n## Steps\n1. Choose a concept suited to the purpose; specify subject, action, setting, composition, color, lighting and texture.\n2. Combine required and excluded elements into one coherent generation prompt.\n3. Specify ratio, background and text placement; do not invent tool-specific flags when the tool is unknown.\n\n## Deliverables\n- One-sentence concept and ready-to-copy image prompt.\n- Required elements, exclusions and output conditions.\n\n## Completion criteria\n- Visual instructions do not conflict.\n- The prompt suits the purpose and format.\n- Prompt writing is distinguished from actual image generation.\n\n## Handoff\nFinish with a block the reader can paste into “Variations & series consistency”. Include the completed deliverable described below and any open questions.\n- One-sentence concept and ready-to-copy image prompt.",
+      "variables": [
+        {
+          "name": "Image purpose and context",
+          "description": "Describe the intended use, message and audience.",
+          "kind": "multiline",
+          "defaultValue": "",
+          "options": []
+        },
+        {
+          "name": "Visual references and requirements",
+          "description": "Describe the subject, references, composition, colors, exact text and elements to preserve.",
+          "kind": "multiline",
+          "defaultValue": "",
+          "options": []
+        },
+        {
+          "name": "Production and delivery",
+          "description": "Specify tool, aspect ratio, resolution, format, background and permitted edits.",
+          "kind": "multiline",
+          "defaultValue": "",
+          "options": []
+        }
+      ],
+      "favorite": true,
+      "useCount": 0,
+      "lastUsedAt": null,
+      "createdAt": 0,
+      "updatedAt": 0
+    },
+    {
+      "id": "pb3-image-01",
+      "title": "Image 01 · Variations & series consistency",
+      "description": "Design comparable variants while keeping a consistent visual identity.",
+      "usageNote": "When comparing creative directions or producing a series with a consistent look.",
+      "categoryId": "cat-image",
+      "tags": [
+        "Image creation",
+        "Variations"
+      ],
+      "template": "# Image 01 · Variations & series consistency\n\n## Role and goal\nDesign comparable variants while keeping a consistent visual identity.\n\n## Inputs\nImage purpose and context:\n{{Image purpose and context}}\n\nVisual references and requirements:\n{{Visual references and requirements}}\n\nProduction and delivery:\n{{Production and delivery}}\n\nDo not invent facts, numbers, sources or execution results. Ask only for essential missing information. Proceed where possible, stating assumptions and what remains unverified. Write the answer in the language requested by the user. If none is specified, follow the language of their input.\n\n## Steps\n1. Specify fixed character, palette, texture, lighting and other shared elements.\n2. Unless a count is requested, create three variants changing one axis such as composition, background or mood.\n3. Provide the complete prompt and differences for each; use seeds or references only if the tool supports them.\n\n## Deliverables\n- Shared visual rules and complete prompts for each variant.\n- Comparison of fixed elements, changes and intended effects.\n\n## Completion criteria\n- Each variant can be used independently.\n- Fixed and changed elements are explicit.\n- Consistency of generated results is not guaranteed.\n\n## Handoff\nFinish with a block the reader can paste into “Targeted edits & preservation”. Include the completed deliverable described below and any open questions.\n- Shared visual rules and complete prompts for each variant.",
+      "variables": [
+        {
+          "name": "Image purpose and context",
+          "description": "Describe the intended use, message and audience.",
+          "kind": "multiline",
+          "defaultValue": "",
+          "options": []
+        },
+        {
+          "name": "Visual references and requirements",
+          "description": "Describe the subject, references, composition, colors, exact text and elements to preserve.",
+          "kind": "multiline",
+          "defaultValue": "",
+          "options": []
+        },
+        {
+          "name": "Production and delivery",
+          "description": "Specify tool, aspect ratio, resolution, format, background and permitted edits.",
+          "kind": "multiline",
+          "defaultValue": "",
+          "options": []
+        }
+      ],
+      "favorite": false,
+      "useCount": 0,
+      "lastUsedAt": null,
+      "createdAt": 0,
+      "updatedAt": 0
+    },
+    {
+      "id": "pb3-image-02",
+      "title": "Image 02 · Targeted edits & preservation",
+      "description": "Specify exactly what to change and what must stay intact.",
+      "usageNote": "When a specific part of an existing image needs changing while the rest stays intact.",
+      "categoryId": "cat-image",
+      "tags": [
+        "Image creation",
+        "Retouching"
+      ],
+      "template": "# Image 02 · Targeted edits & preservation\n\n## Role and goal\nSpecify exactly what to change and what must stay intact.\n\n## Inputs\nImage purpose and context:\n{{Image purpose and context}}\n\nVisual references and requirements:\n{{Visual references and requirements}}\n\nProduction and delivery:\n{{Production and delivery}}\n\nDo not invent facts, numbers, sources or execution results. Ask only for essential missing information. Proceed where possible, stating assumptions and what remains unverified. Write the answer in the language requested by the user. If none is specified, follow the language of their input.\n\n## Steps\n1. Identify the target, position, extent and desired state of the edit.\n2. Explicitly preserve relevant identity, composition, proportions, lighting and background.\n3. Require coherent edges, shadows, reflections and text connections; define before-and-after checks.\n\n## Deliverables\n- Ready-to-use editing prompt.\n- Changed and preserved elements with comparison checks.\n\n## Completion criteria\n- The edit area is specific.\n- Instructions do not conflict with preservation.\n- Inability to inspect the original image is disclosed.\n\n## Handoff\nFinish with a block the reader can paste into “Image quality & content review”. Include the completed deliverable described below and any open questions.\n- Ready-to-use editing prompt.",
+      "variables": [
+        {
+          "name": "Image purpose and context",
+          "description": "Describe the intended use, message and audience.",
+          "kind": "multiline",
+          "defaultValue": "",
+          "options": []
+        },
+        {
+          "name": "Visual references and requirements",
+          "description": "Describe the subject, references, composition, colors, exact text and elements to preserve.",
+          "kind": "multiline",
+          "defaultValue": "",
+          "options": []
+        },
+        {
+          "name": "Production and delivery",
+          "description": "Specify tool, aspect ratio, resolution, format, background and permitted edits.",
+          "kind": "multiline",
+          "defaultValue": "",
+          "options": []
+        }
+      ],
+      "favorite": false,
+      "useCount": 0,
+      "lastUsedAt": null,
+      "createdAt": 0,
+      "updatedAt": 0
+    },
+    {
+      "id": "pb3-image-03",
+      "title": "Image 03 · Image quality & content review",
+      "description": "Identify requirement mismatches and visual defects in priority order.",
+      "usageNote": "When choosing among generated drafts or checking an image before delivery.",
+      "categoryId": "cat-image",
+      "tags": [
+        "Image creation",
+        "Selection"
+      ],
+      "template": "# Image 03 · Image quality & content review\n\n## Role and goal\nIdentify requirement mismatches and visual defects in priority order.\n\n## Inputs\nImage purpose and context:\n{{Image purpose and context}}\n\nVisual references and requirements:\n{{Visual references and requirements}}\n\nProduction and delivery:\n{{Production and delivery}}\n\nDo not invent facts, numbers, sources or execution results. Ask only for essential missing information. Proceed where possible, stating assumptions and what remains unverified. Write the answer in the language requested by the user. If none is specified, follow the language of their input.\n\n## Steps\n1. Compare subject, composition, colors, text and preserved elements with the requirements.\n2. Inspect form, edges, duplicate objects, gaze, light, shadows, typography and verifiable file specifications.\n3. Give locations, impact and correction instructions; without an image or metadata, provide checks rather than unsupported verdicts.\n\n## Deliverables\n- Review table: location, issue, impact and correction.\n- Usability decision and unverified specifications.\n\n## Completion criteria\n- Issues have specific locations and evidence.\n- Preference is distinct from requirement failure.\n- Unseen images or metadata are not approved.\n\n## Handoff\nFinish with a block the reader can paste into “Asset specifications & delivery”. Include the completed deliverable described below and any open questions.\n- Review table: location, issue, impact and correction.",
+      "variables": [
+        {
+          "name": "Image purpose and context",
+          "description": "Describe the intended use, message and audience.",
+          "kind": "multiline",
+          "defaultValue": "",
+          "options": []
+        },
+        {
+          "name": "Visual references and requirements",
+          "description": "Describe the subject, references, composition, colors, exact text and elements to preserve.",
+          "kind": "multiline",
+          "defaultValue": "",
+          "options": []
+        },
+        {
+          "name": "Production and delivery",
+          "description": "Specify tool, aspect ratio, resolution, format, background and permitted edits.",
+          "kind": "multiline",
+          "defaultValue": "",
+          "options": []
+        }
+      ],
+      "favorite": false,
+      "useCount": 0,
+      "lastUsedAt": null,
+      "createdAt": 0,
+      "updatedAt": 0
+    },
+    {
+      "id": "pb3-image-04",
+      "title": "Image 04 · Asset specifications & delivery",
+      "description": "Organize usable assets and the information needed for future edits.",
+      "usageNote": "When a finished image needs sizes, formats, or instructions for the receiving team.",
+      "categoryId": "cat-image",
+      "tags": [
+        "Image creation",
+        "Delivery"
+      ],
+      "template": "# Image 04 · Asset specifications & delivery\n\n## Role and goal\nOrganize usable assets and the information needed for future edits.\n\n## Inputs\nImage purpose and context:\n{{Image purpose and context}}\n\nVisual references and requirements:\n{{Visual references and requirements}}\n\nProduction and delivery:\n{{Production and delivery}}\n\nDo not invent facts, numbers, sources or execution results. Ask only for essential missing information. Proceed where possible, stating assumptions and what remains unverified. Write the answer in the language requested by the user. If none is specified, follow the language of their input.\n\n## Steps\n1. Define source and derivative names, size, ratio, format, transparency and crop rules for each use.\n2. Record prompts, references, tools and editing history; mark which files actually exist.\n3. List screen-specific crop, readability, background and resolution checks; call it a delivery plan when files are absent.\n\n## Deliverables\n- Asset list: file, use, specification, background and status.\n- Production history, usage instructions and final checklist.\n\n## Completion criteria\n- Each use has defined specifications.\n- Plans are distinguished from existing files.\n- Records support future revision.\n\n## Handoff\nPrepare a handover note with the completed deliverable below, the checks still pending and who should review them.\n- Asset list: file, use, specification, background and status.",
+      "variables": [
+        {
+          "name": "Image purpose and context",
+          "description": "Describe the intended use, message and audience.",
+          "kind": "multiline",
+          "defaultValue": "",
+          "options": []
+        },
+        {
+          "name": "Visual references and requirements",
+          "description": "Describe the subject, references, composition, colors, exact text and elements to preserve.",
+          "kind": "multiline",
+          "defaultValue": "",
+          "options": []
+        },
+        {
+          "name": "Production and delivery",
+          "description": "Specify tool, aspect ratio, resolution, format, background and permitted edits.",
+          "kind": "multiline",
+          "defaultValue": "",
+          "options": []
+        }
+      ],
+      "favorite": false,
+      "useCount": 0,
+      "lastUsedAt": null,
+      "createdAt": 0,
+      "updatedAt": 0
+    }
+  ],
+  "settings": {
+    "theme": "system",
+    "language": "system",
+    "globalShortcut": "CommandOrControl+Shift+Space",
+    "closeToTray": true,
+    "hideAfterCopy": false,
+    "autoPaste": true
+  }
+}

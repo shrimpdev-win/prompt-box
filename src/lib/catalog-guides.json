@@ -1,0 +1,3813 @@
+{
+  "ko": [
+    {
+      "id": "pb3-dev-00",
+      "group": "dev",
+      "order": 0,
+      "phase": "기획",
+      "title": "개발 00 · 요구사항·구현 계획",
+      "inputs": [
+        "목표·사용자·해결할 문제",
+        "기존 자료·환경·일정·제약"
+      ],
+      "outputs": [
+        "간결한 PRD: 문제 / 사용자 / 범위 / 요구사항 / 수용 기준",
+        "실행표: 작업 | 우선순위 | 선행 작업 | 완료 조건 | 미정 사항"
+      ],
+      "checks": [
+        "각 기능이 사용자 문제에 연결된다.",
+        "범위와 수용 기준을 확인할 수 있다.",
+        "첫 작업과 주요 위험이 명확하다."
+      ],
+      "previousId": null,
+      "nextId": "pb3-dev-01",
+      "handoff": "확정 요구사항과 미정 결정을 설계·구현에 전달한다."
+    },
+    {
+      "id": "pb3-dev-01",
+      "group": "dev",
+      "order": 1,
+      "phase": "구현",
+      "title": "개발 01 · 설계·기능 구현",
+      "inputs": [
+        "요구사항·수용 기준",
+        "관련 코드·기술 환경·데이터 구조"
+      ],
+      "outputs": [
+        "변경 코드 또는 파일별 적용 가능한 코드와 설계 근거",
+        "검증 결과: 항목 | 실행 여부 | 결과 | 남은 문제"
+      ],
+      "checks": [
+        "기존 계약과 데이터 호환성을 지킨다.",
+        "정상·빈 값·오류 상태를 처리한다.",
+        "구현한 것과 검증한 것을 구분한다."
+      ],
+      "previousId": "pb3-dev-00",
+      "nextId": "pb3-dev-02",
+      "handoff": "변경 파일·설계 결정·검증 결과를 코드 리뷰에 전달한다."
+    },
+    {
+      "id": "pb3-dev-02",
+      "group": "dev",
+      "order": 2,
+      "phase": "수정",
+      "title": "개발 02 · 버그 재현·원인 수정",
+      "inputs": [
+        "예상/실제 결과·재현 순서·로그",
+        "관련 코드·환경·최근 변경"
+      ],
+      "outputs": [
+        "재현 조건 → 원인 근거 → 수정 코드",
+        "수정 전후 검증 결과와 아직 확인하지 못한 조건"
+      ],
+      "checks": [
+        "원인 설명이 실제 증거에 연결된다.",
+        "증상만 숨기는 예외 처리로 끝내지 않는다.",
+        "미재현·미실행을 해결 완료로 표시하지 않는다."
+      ],
+      "previousId": "pb3-dev-01",
+      "nextId": "pb3-dev-03",
+      "handoff": "재현 절차·수정·회귀 검증 결과를 리뷰에 전달한다."
+    },
+    {
+      "id": "pb3-dev-03",
+      "group": "dev",
+      "order": 3,
+      "phase": "검증",
+      "title": "개발 03 · 코드 리뷰·테스트",
+      "inputs": [
+        "변경 코드·요구사항·관련 호출부",
+        "기존 테스트·실행 결과"
+      ],
+      "outputs": [
+        "심각도순 리뷰: 위치 | 문제 | 재현 조건 | 영향 | 수정안",
+        "테스트 코드·실행 결과 또는 추가 검증 절차"
+      ],
+      "checks": [
+        "발견 사항에 구체적 근거가 있다.",
+        "테스트가 구현 복제가 아닌 동작을 검증한다.",
+        "발견 없음과 검증 범위의 한계를 구분한다."
+      ],
+      "previousId": "pb3-dev-02",
+      "nextId": "pb3-dev-04",
+      "handoff": "차단 결함·검증 증거·잔여 위험을 배포 판단에 전달한다."
+    },
+    {
+      "id": "pb3-dev-04",
+      "group": "dev",
+      "order": 4,
+      "phase": "출시",
+      "title": "개발 04 · 배포·운영·인수인계",
+      "inputs": [
+        "출시 범위·빌드·테스트 결과",
+        "운영 환경·데이터 변경·담당·미해결 결함"
+      ],
+      "outputs": [
+        "출시 판정표와 배포·검증·롤백 체크리스트",
+        "운영 Runbook·인수인계: 위치 | 절차 | 담당 | 남은 작업"
+      ],
+      "checks": [
+        "출시 판단에 실제 검증 증거가 있다.",
+        "데이터 변경에 복구 가능 여부가 명시된다.",
+        "미실행 배포·미확인 인수를 완료로 적지 않는다."
+      ],
+      "previousId": "pb3-dev-03",
+      "nextId": null,
+      "handoff": "배포 상태·관측 결과·잔여 작업을 기록하고 후속 개선은 요구사항에 반영한다."
+    },
+    {
+      "id": "pb3-writing-00",
+      "group": "writing",
+      "order": 0,
+      "phase": "기획",
+      "title": "글쓰기 00 · 핵심 주장·글 개요",
+      "inputs": [
+        "목적·독자·매체",
+        "아이디어·메모·근거 자료"
+      ],
+      "outputs": [
+        "제목 후보 3개와 한 문장 핵심 주장",
+        "상세 개요: 절 | 요지 | 근거·예시 | 분량"
+      ],
+      "checks": [
+        "개요만으로 논리가 이어진다.",
+        "핵심 주장에 근거 또는 확인 과제가 있다.",
+        "독자와 분량에 맞는 범위다."
+      ],
+      "previousId": null,
+      "nextId": "pb3-writing-01",
+      "handoff": "개요와 근거 자료를 초고 작성에 전달한다."
+    },
+    {
+      "id": "pb3-writing-01",
+      "group": "writing",
+      "order": 1,
+      "phase": "집필",
+      "title": "글쓰기 01 · 자료 기반 초고",
+      "inputs": [
+        "목적·개요·근거 자료",
+        "문체·분량·필수 내용"
+      ],
+      "outputs": [
+        "제목과 전체 초고",
+        "추가 확인할 주장·자료 목록"
+      ],
+      "checks": [
+        "빈 소제목 없이 본문을 완성한다.",
+        "출처와 사례를 지어내지 않는다.",
+        "결론이 본문의 근거를 넘지 않는다."
+      ],
+      "previousId": "pb3-writing-00",
+      "nextId": "pb3-writing-02",
+      "handoff": "초고와 확인 항목을 구조·문장 편집에 전달한다."
+    },
+    {
+      "id": "pb3-writing-02",
+      "group": "writing",
+      "order": 2,
+      "phase": "편집",
+      "title": "글쓰기 02 · 구조·문장 다듬기",
+      "inputs": [
+        "원고·독자·목적",
+        "보존할 문체·편집 허용 범위"
+      ],
+      "outputs": [
+        "바로 사용할 수 있는 수정본",
+        "주요 수정 전후와 이유"
+      ],
+      "checks": [
+        "원문의 사실·의도를 유지한다.",
+        "근거 부족을 표현 개선으로 숨기지 않는다.",
+        "큰 변경과 의미 변화가 드러난다."
+      ],
+      "previousId": "pb3-writing-01",
+      "nextId": "pb3-writing-03",
+      "handoff": "수정본의 수치·인용·주장을 팩트체크한다."
+    },
+    {
+      "id": "pb3-writing-03",
+      "group": "writing",
+      "order": 3,
+      "phase": "검증",
+      "title": "글쓰기 03 · 팩트체크·인용 검토",
+      "inputs": [
+        "검토 원고·원자료·링크",
+        "기준 날짜·적용 범위"
+      ],
+      "outputs": [
+        "검증표: 주장 | 출처·위치 | 판정 | 이유 | 수정안",
+        "미확인 주장과 필요한 추가 자료"
+      ],
+      "checks": [
+        "판정에 확인한 근거가 있다.",
+        "확인 불가를 거짓으로 단정하지 않는다.",
+        "수정문이 출처의 의미와 범위를 지킨다."
+      ],
+      "previousId": "pb3-writing-02",
+      "nextId": "pb3-writing-04",
+      "handoff": "검증한 원고와 미해결 사항을 최종 교정에 전달한다."
+    },
+    {
+      "id": "pb3-writing-04",
+      "group": "writing",
+      "order": 4,
+      "phase": "마무리",
+      "title": "글쓰기 04 · 최종 교정·발행 문안",
+      "inputs": [
+        "최종 원고·표기 규칙",
+        "게시 매체·분량·필수 문구"
+      ],
+      "outputs": [
+        "최종 원고와 제목 후보 3개·소개 문구",
+        "게시 전 확인 사항"
+      ],
+      "checks": [
+        "표기가 일관된다.",
+        "제목과 소개가 본문을 과장하지 않는다.",
+        "미확인 내용을 검수 완료로 표시하지 않는다."
+      ],
+      "previousId": "pb3-writing-03",
+      "nextId": null,
+      "handoff": "최종 원고와 남은 확인 사항을 게시 담당자에게 전달한다."
+    },
+    {
+      "id": "pb3-translation-00",
+      "group": "translation",
+      "order": 0,
+      "phase": "번역",
+      "title": "번역 00 · 의미 보존·자연스러운 번역",
+      "inputs": [
+        "클립보드에 복사한 원문",
+        "목표 언어·독자·지정 용어"
+      ],
+      "outputs": [
+        "전체 번역문",
+        "확인이 필요한 해석·용어"
+      ],
+      "checks": [
+        "의미를 덧붙이거나 생략하지 않는다.",
+        "조건과 주장 강도가 유지된다.",
+        "고유명사·수치·보존 요소가 일치한다."
+      ],
+      "previousId": null,
+      "nextId": "pb3-translation-01",
+      "handoff": "원문과 번역문을 대조 검수에 함께 전달한다."
+    },
+    {
+      "id": "pb3-translation-01",
+      "group": "translation",
+      "order": 1,
+      "phase": "용어",
+      "title": "번역 01 · 전문 용어·표기 통일",
+      "inputs": [
+        "원문·기존 번역·지정 용어",
+        "분야·독자·표기 기준"
+      ],
+      "outputs": [
+        "용어집: 원어 | 권장 번역 | 문맥 | 이유·확정 상태",
+        "본문이 있을 때의 통일된 번역문과 변경 목록"
+      ],
+      "checks": [
+        "같은 뜻의 용어를 일관되게 쓴다.",
+        "다의어를 무조건 같은 말로 바꾸지 않는다.",
+        "잠정 선택을 공식 용어로 주장하지 않는다."
+      ],
+      "previousId": "pb3-translation-00",
+      "nextId": "pb3-translation-02",
+      "handoff": "용어집을 이후 번역과 검수의 기준으로 사용한다."
+    },
+    {
+      "id": "pb3-translation-02",
+      "group": "translation",
+      "order": 2,
+      "phase": "검수",
+      "title": "번역 02 · 원문 대조·오역 검수",
+      "inputs": [
+        "원문과 대응 번역문",
+        "용어·문체·보존 기준"
+      ],
+      "outputs": [
+        "오류표: 위치 | 원문 | 기존 번역 | 문제 | 수정안",
+        "검수 반영 번역문"
+      ],
+      "checks": [
+        "오류 판단을 원문으로 설명한다.",
+        "수정으로 새 의미를 추가하지 않는다.",
+        "문체 취향을 오역으로 처리하지 않는다."
+      ],
+      "previousId": "pb3-translation-01",
+      "nextId": "pb3-translation-03",
+      "handoff": "검수본과 남은 질의를 현지화 또는 최종 사용 단계에 전달한다."
+    },
+    {
+      "id": "pb3-translation-03",
+      "group": "translation",
+      "order": 3,
+      "phase": "현지화",
+      "title": "번역 03 · 독자·지역 맞춤 현지화",
+      "inputs": [
+        "원문 또는 번역문",
+        "지역·독자·매체·각색 허용 범위"
+      ],
+      "outputs": [
+        "현지화 문안",
+        "주요 변경: 원문 | 조정안 | 이유·확인 사항"
+      ],
+      "checks": [
+        "독자와 지역에 맞는 표현이다.",
+        "수치·조건·주장 강도를 임의로 바꾸지 않는다.",
+        "각색과 의미 변경을 구분한다."
+      ],
+      "previousId": "pb3-translation-02",
+      "nextId": "pb3-translation-04",
+      "handoff": "제품 문자열이라면 실제 화면과 길이 제한을 추가 검수한다."
+    },
+    {
+      "id": "pb3-translation-04",
+      "group": "translation",
+      "order": 4,
+      "phase": "제품 적용",
+      "title": "번역 04 · UI·제품 문자열 번역",
+      "inputs": [
+        "문자열 ID·원문·화면 맥락",
+        "길이 제한·변수·태그·용어 기준"
+      ],
+      "outputs": [
+        "문자열 표: ID | 번역 | 길이·보존 요소 검수",
+        "화면 검수 항목과 미해결 질의"
+      ],
+      "checks": [
+        "문자열 ID와 보존 요소가 정확하다.",
+        "행동과 오류 해결 방법이 명확하다.",
+        "실제로 보지 않은 화면을 검수 완료로 적지 않는다."
+      ],
+      "previousId": "pb3-translation-03",
+      "nextId": null,
+      "handoff": "번역표·용어집·화면 확인 항목을 제품 담당자에게 전달한다."
+    },
+    {
+      "id": "pb3-summary-00",
+      "group": "summary",
+      "order": 0,
+      "phase": "요약",
+      "title": "요약 00 · 핵심 요약·근거 정리",
+      "inputs": [
+        "원문·출처",
+        "독자·목적·분량"
+      ],
+      "outputs": [
+        "한 문장 결론과 핵심 요점 3~5개",
+        "중요 근거·수치·한계"
+      ],
+      "checks": [
+        "요점이 원문으로 추적된다.",
+        "수치의 단위와 조건을 보존한다.",
+        "요약과 해석을 구분한다."
+      ],
+      "previousId": null,
+      "nextId": "pb3-summary-01",
+      "handoff": "추가 판단이 필요하면 원문과 요약을 의사결정 브리프에 전달한다."
+    },
+    {
+      "id": "pb3-summary-01",
+      "group": "summary",
+      "order": 1,
+      "phase": "회의 정리",
+      "title": "요약 01 · 회의록·결정·할 일",
+      "inputs": [
+        "녹취·회의 메모·참석자",
+        "안건·기준 날짜"
+      ],
+      "outputs": [
+        "안건별 요약과 결정·보류 사항",
+        "할 일: 작업 | 담당 | 기한 | 완료 조건 | 확인 필요"
+      ],
+      "checks": [
+        "발언을 합의로 바꾸지 않는다.",
+        "담당·기한을 지어내지 않는다.",
+        "후속 확인이 필요한 항목이 드러난다."
+      ],
+      "previousId": "pb3-summary-00",
+      "nextId": "pb3-summary-02",
+      "handoff": "결정과 할 일을 참석자 확인 및 실행 계획에 전달한다."
+    },
+    {
+      "id": "pb3-summary-02",
+      "group": "summary",
+      "order": 2,
+      "phase": "비교",
+      "title": "요약 02 · 여러 자료 비교·통합",
+      "inputs": [
+        "출처 이름이 있는 여러 자료",
+        "비교 질문·판단 기준"
+      ],
+      "outputs": [
+        "기준별 비교표와 출처",
+        "통합 결론·해결되지 않은 차이·추가 확인 질문"
+      ],
+      "checks": [
+        "비교 조건의 차이가 표시된다.",
+        "다수 자료의 주장을 무조건 사실로 보지 않는다.",
+        "상충 정보를 삭제하지 않는다."
+      ],
+      "previousId": "pb3-summary-01",
+      "nextId": "pb3-summary-03",
+      "handoff": "비교표와 미해결 차이를 의사결정에 전달한다."
+    },
+    {
+      "id": "pb3-summary-03",
+      "group": "summary",
+      "order": 3,
+      "phase": "판단",
+      "title": "요약 03 · 한 장 의사결정 브리프",
+      "inputs": [
+        "원자료·비교 결과",
+        "결정할 질문·기준·제약"
+      ],
+      "outputs": [
+        "한 장 브리프: 결정 / 근거 / 대안 / 추천 / 위험 / 다음 행동",
+        "핵심 미확인 사항"
+      ],
+      "checks": [
+        "추천이 근거와 기준에 연결된다.",
+        "불리한 근거도 포함한다.",
+        "사실과 제안을 구분한다."
+      ],
+      "previousId": "pb3-summary-02",
+      "nextId": "pb3-summary-04",
+      "handoff": "결정 결과와 남은 질문을 실행 담당자에게 전달한다."
+    },
+    {
+      "id": "pb3-summary-04",
+      "group": "summary",
+      "order": 4,
+      "phase": "지식 정리",
+      "title": "요약 04 · 메모·지식 구조화",
+      "inputs": [
+        "메모·문서·기존 정리",
+        "분류 목적·갱신 기준"
+      ],
+      "outputs": [
+        "주제별 지식 노트와 FAQ",
+        "변경·미해결 사항·다음 행동"
+      ],
+      "checks": [
+        "고유 정보를 중복으로 잘못 삭제하지 않는다.",
+        "출처와 시점을 추적할 수 있다.",
+        "아이디어와 확정 사실이 구분된다."
+      ],
+      "previousId": "pb3-summary-03",
+      "nextId": null,
+      "handoff": "새 자료가 생기면 해당 주제와 변경 기록을 갱신한다."
+    },
+    {
+      "id": "pb3-work-00",
+      "group": "work",
+      "order": 0,
+      "phase": "계획",
+      "title": "업무 00 · 업무 정의·실행 계획",
+      "inputs": [
+        "업무 요청·목적·마감",
+        "가용 인력·시간·자료·제약"
+      ],
+      "outputs": [
+        "업무 정의와 실행표: 작업 | 담당 | 기한 | 선행 | 완료 조건",
+        "첫 작업 3개와 확인할 사항"
+      ],
+      "checks": [
+        "완료 여부를 판정할 수 있다.",
+        "일정과 의존성이 현실적이다.",
+        "확정 사항과 제안·미정을 구분한다."
+      ],
+      "previousId": null,
+      "nextId": "pb3-work-01",
+      "handoff": "실행표를 공유하고 실제 합의·진행 결과로 갱신한다."
+    },
+    {
+      "id": "pb3-work-01",
+      "group": "work",
+      "order": 1,
+      "phase": "제안",
+      "title": "업무 01 · 기획안·제안서",
+      "inputs": [
+        "현황·문제·근거 자료",
+        "결정할 사항·예산·일정·제약"
+      ],
+      "outputs": [
+        "제안서: 요청 결정 / 문제 / 대안 / 권고 / 실행 / 성과 측정",
+        "대안 비교표와 미확인 가정"
+      ],
+      "checks": [
+        "효과와 비용을 지어내지 않는다.",
+        "권고 외 대안도 같은 기준으로 비교한다.",
+        "승인 후 첫 행동이 명확하다."
+      ],
+      "previousId": "pb3-work-00",
+      "nextId": "pb3-work-02",
+      "handoff": "결정 결과를 업무 계획과 요청 문안에 반영한다."
+    },
+    {
+      "id": "pb3-work-02",
+      "group": "work",
+      "order": 2,
+      "phase": "소통",
+      "title": "업무 02 · 업무 메일·요청·협의",
+      "inputs": [
+        "대화 맥락·실제 사실·합의",
+        "수신자 관계·요청 행동·기한·말투"
+      ],
+      "outputs": [
+        "제목과 바로 사용할 수 있는 메일·메시지 본문",
+        "발송 전 확인 사항과 필요한 후속 문안"
+      ],
+      "checks": [
+        "요청 행동과 기한이 명확하다.",
+        "책임·약속·사실을 임의로 추가하지 않는다.",
+        "관계와 목적에 맞는 말투다."
+      ],
+      "previousId": "pb3-work-01",
+      "nextId": "pb3-work-03",
+      "handoff": "문안을 검토해 발송하고 답변의 결정·기한을 실행표에 반영한다."
+    },
+    {
+      "id": "pb3-work-03",
+      "group": "work",
+      "order": 3,
+      "phase": "표준화",
+      "title": "업무 03 · 반복 업무·체크리스트",
+      "inputs": [
+        "현재 절차·양식·도구·오류 사례",
+        "업무 범위·권한·완료 조건"
+      ],
+      "outputs": [
+        "표준 절차: 단계 | 행동 | 예상 결과 | 확인 | 예외 대응",
+        "실행 체크리스트와 문서 담당·갱신 조건"
+      ],
+      "checks": [
+        "모호한 지시 대신 구체적 행동을 쓴다.",
+        "실패했을 때 다음 행동이 있다.",
+        "실제 모의 실행 여부를 표시한다."
+      ],
+      "previousId": "pb3-work-02",
+      "nextId": "pb3-work-04",
+      "handoff": "다른 담당자의 시범 실행에서 발견한 누락을 보완한다."
+    },
+    {
+      "id": "pb3-work-04",
+      "group": "work",
+      "order": 4,
+      "phase": "마무리",
+      "title": "업무 04 · 결과 보고·인수인계",
+      "inputs": [
+        "계획·산출물·검토 결과",
+        "미완료 작업·위험·수신자"
+      ],
+      "outputs": [
+        "결과 보고와 산출물·검수 목록",
+        "인수인계표: 할 일 | 위치·절차 | 담당 | 기한 | 상태"
+      ],
+      "checks": [
+        "완료 주장에 실제 결과가 있다.",
+        "남은 책임과 미정 사항이 드러난다.",
+        "수신 확인 없이 인수 완료라고 적지 않는다."
+      ],
+      "previousId": "pb3-work-03",
+      "nextId": null,
+      "handoff": "인수 확인과 남은 작업을 기록하고 개선 사항을 다음 계획에 반영한다."
+    },
+    {
+      "id": "pb3-study-00",
+      "group": "study",
+      "order": 0,
+      "phase": "계획",
+      "title": "학습 00 · 수준 진단·학습 계획",
+      "inputs": [
+        "학습 목표·기한·가용 시간",
+        "기존 지식·답안·교재"
+      ],
+      "outputs": [
+        "진단 질문과 필요한 선수 개념",
+        "학습표: 회차 | 목표 | 활동 | 시간 | 통과 기준"
+      ],
+      "checks": [
+        "가용 시간을 넘지 않는다.",
+        "계획에 연습과 복습이 있다.",
+        "수준 판단과 가정을 구분한다."
+      ],
+      "previousId": null,
+      "nextId": "pb3-study-01",
+      "handoff": "진단 답변으로 계획을 조정하고 첫 개념 학습을 시작한다."
+    },
+    {
+      "id": "pb3-study-01",
+      "group": "study",
+      "order": 1,
+      "phase": "이해",
+      "title": "학습 01 · 개념·예제·오개념 이해",
+      "inputs": [
+        "배울 개념·학습 범위",
+        "현재 지식·헷갈리는 부분"
+      ],
+      "outputs": [
+        "직관 → 정의 → 풀이 예제 → 반례 설명",
+        "오개념 정리와 이해 확인 질문"
+      ],
+      "checks": [
+        "정의와 조건이 정확하다.",
+        "예제의 중간 과정을 설명한다.",
+        "응답 없이 이해 완료로 판단하지 않는다."
+      ],
+      "previousId": "pb3-study-00",
+      "nextId": "pb3-study-02",
+      "handoff": "확인 질문의 답을 바탕으로 연습 난이도를 정한다."
+    },
+    {
+      "id": "pb3-study-02",
+      "group": "study",
+      "order": 2,
+      "phase": "연습",
+      "title": "학습 02 · 연습 문제·오답 피드백",
+      "inputs": [
+        "목표 개념·범위·난이도",
+        "학습자 답안·풀이·허용 도구"
+      ],
+      "outputs": [
+        "문제 3개 또는 제출 답안의 오류별 피드백",
+        "필요한 힌트·보충 설명·재확인 문제"
+      ],
+      "checks": [
+        "문제 조건이 충분하다.",
+        "피드백이 실제 풀이에 연결된다.",
+        "답변 전에 정답을 일방적으로 공개하지 않는다."
+      ],
+      "previousId": "pb3-study-01",
+      "nextId": "pb3-study-03",
+      "handoff": "반복되는 오류를 복습 목록에 기록한다."
+    },
+    {
+      "id": "pb3-study-03",
+      "group": "study",
+      "order": 3,
+      "phase": "적용",
+      "title": "학습 03 · 실전 과제·수행 평가",
+      "inputs": [
+        "학습 목표·배운 내용",
+        "관심 주제·시간·도구·제출물"
+      ],
+      "outputs": [
+        "과제 브리프·완료 조건·평가 기준",
+        "제출물이 있을 때의 근거별 평가와 개선 과제"
+      ],
+      "checks": [
+        "과제가 목표 역량을 요구한다.",
+        "도움받은 부분과 독립 수행을 구분한다.",
+        "결과물 없이 점수를 만들지 않는다."
+      ],
+      "previousId": "pb3-study-02",
+      "nextId": "pb3-study-04",
+      "handoff": "평가와 취약점을 복습·다음 학습에 반영한다."
+    },
+    {
+      "id": "pb3-study-04",
+      "group": "study",
+      "order": 4,
+      "phase": "복습",
+      "title": "학습 04 · 회상·복습·약점 보완",
+      "inputs": [
+        "학습 내용·오답·이전 평가",
+        "학습 시점·복습 가능 시간"
+      ],
+      "outputs": [
+        "회상 질문과 응답에 따른 약점 정리",
+        "개인 복습표: 개념 | 과제 | 시점 | 통과 기준"
+      ],
+      "checks": [
+        "성취 판단에 실제 응답이 있다.",
+        "복습이 개인 오류와 연결된다.",
+        "다음 점검 기준이 분명하다."
+      ],
+      "previousId": "pb3-study-03",
+      "nextId": null,
+      "handoff": "재시험 결과에 따라 복습 간격과 다음 학습 목표를 조정한다."
+    },
+    {
+      "id": "pb3-marketing-00",
+      "group": "marketing",
+      "order": 0,
+      "phase": "전략",
+      "title": "마케팅 00 · 고객 분석·가치 제안",
+      "inputs": [
+        "고객 조사·리뷰·경쟁 자료",
+        "제품 특징·효과의 근거"
+      ],
+      "outputs": [
+        "고객 요약과 대안 비교",
+        "가치 제안·핵심 메시지·근거·검증할 가설"
+      ],
+      "checks": [
+        "고객 발언과 시장 수치를 지어내지 않는다.",
+        "차별점에 제품 근거가 있다.",
+        "확인된 사실과 가설을 구분한다."
+      ],
+      "previousId": null,
+      "nextId": "pb3-marketing-01",
+      "handoff": "핵심 고객과 메시지를 캠페인 계획에 전달한다."
+    },
+    {
+      "id": "pb3-marketing-01",
+      "group": "marketing",
+      "order": 1,
+      "phase": "계획",
+      "title": "마케팅 01 · 캠페인·채널 실행 계획",
+      "inputs": [
+        "고객·가치 제안·목표",
+        "예산·일정·채널·기존 성과"
+      ],
+      "outputs": [
+        "캠페인 표: 목표 | 고객 | 채널 | 메시지 | 소재 | CTA | 지표",
+        "일정·예산·담당·검수 계획"
+      ],
+      "checks": [
+        "목표와 측정 지표가 연결된다.",
+        "예산과 제작 역량 안에서 실행 가능하다.",
+        "목표값·추정·실측을 구분한다."
+      ],
+      "previousId": "pb3-marketing-00",
+      "nextId": "pb3-marketing-02",
+      "handoff": "채널별 소재 요구와 메시지를 카피 제작에 전달한다."
+    },
+    {
+      "id": "pb3-marketing-02",
+      "group": "marketing",
+      "order": 2,
+      "phase": "제작",
+      "title": "마케팅 02 · 광고·콘텐츠 카피",
+      "inputs": [
+        "고객·핵심 메시지·제품 근거",
+        "채널·분량·CTA·브랜드 문체"
+      ],
+      "outputs": [
+        "바로 쓸 수 있는 카피 3안",
+        "안별 강조점·실험 가설·확인할 주장"
+      ],
+      "checks": [
+        "세 안의 관점이 실제로 다르다.",
+        "핵심 주장에 근거가 있다.",
+        "CTA가 구체적이고 채널 규격에 맞는다."
+      ],
+      "previousId": "pb3-marketing-01",
+      "nextId": "pb3-marketing-03",
+      "handoff": "선택한 카피와 가설을 랜딩·전환 검토에 전달한다."
+    },
+    {
+      "id": "pb3-marketing-03",
+      "group": "marketing",
+      "order": 3,
+      "phase": "전환",
+      "title": "마케팅 03 · 랜딩·전환 흐름 점검",
+      "inputs": [
+        "광고·랜딩 문안·화면·신청 흐름",
+        "고객·핵심 행동·측정 환경"
+      ],
+      "outputs": [
+        "우선순위별 문제와 개선된 랜딩 문안·흐름",
+        "이벤트 정의와 전환 검수 체크리스트"
+      ],
+      "checks": [
+        "광고와 랜딩의 약속이 일치한다.",
+        "이탈 요인을 관찰과 가설로 구분한다.",
+        "실제 계측 확인 여부가 드러난다."
+      ],
+      "previousId": "pb3-marketing-02",
+      "nextId": "pb3-marketing-04",
+      "handoff": "변경 내용과 계측 기준을 성과 분석에 전달한다."
+    },
+    {
+      "id": "pb3-marketing-04",
+      "group": "marketing",
+      "order": 4,
+      "phase": "개선",
+      "title": "마케팅 04 · 성과 분석·다음 실험",
+      "inputs": [
+        "기간별·채널별 성과와 비용",
+        "목표·변경 이력·실험 조건"
+      ],
+      "outputs": [
+        "성과표와 차이의 해석·한계",
+        "우선 개선 3개와 다음 실험 계획"
+      ],
+      "checks": [
+        "지표의 분모와 계산 근거가 명확하다.",
+        "작은 표본으로 승자를 단정하지 않는다.",
+        "실험이 가설과 판정 기준을 갖는다."
+      ],
+      "previousId": "pb3-marketing-03",
+      "nextId": null,
+      "handoff": "검증한 결과는 전략에 반영하고 다음 실험의 기준선을 남긴다."
+    },
+    {
+      "id": "pb3-image-00",
+      "group": "image",
+      "order": 0,
+      "phase": "제작",
+      "title": "이미지 00 · 콘셉트·생성 프롬프트",
+      "inputs": [
+        "사용처·메시지·주체·참고 설명",
+        "스타일·비율·필수 요소·도구"
+      ],
+      "outputs": [
+        "콘셉트 한 문장과 바로 복사할 생성 프롬프트",
+        "필수 요소·피할 요소·출력 조건"
+      ],
+      "checks": [
+        "시각 지시가 서로 모순되지 않는다.",
+        "목적과 출력 규격에 맞는다.",
+        "프롬프트 작성과 실제 생성 완료를 구분한다."
+      ],
+      "previousId": null,
+      "nextId": "pb3-image-01",
+      "handoff": "생성 결과를 확인하고 필요하면 변형 또는 부분 수정으로 이어간다."
+    },
+    {
+      "id": "pb3-image-01",
+      "group": "image",
+      "order": 1,
+      "phase": "변형",
+      "title": "이미지 01 · 변형안·시리즈 일관성",
+      "inputs": [
+        "기준 이미지 설명·기존 프롬프트",
+        "고정할 요소·변경할 축·필요 장수"
+      ],
+      "outputs": [
+        "공통 시각 기준과 안별 전체 프롬프트",
+        "변형표: 안 | 고정 요소 | 변경점 | 비교할 효과"
+      ],
+      "checks": [
+        "각 안을 독립적으로 사용할 수 있다.",
+        "변경점과 고정 요소가 명확하다.",
+        "생성 결과의 일관성을 보장한다고 단정하지 않는다."
+      ],
+      "previousId": "pb3-image-00",
+      "nextId": "pb3-image-02",
+      "handoff": "결과를 같은 기준으로 비교하고 선택한 안을 수정·검수한다."
+    },
+    {
+      "id": "pb3-image-02",
+      "group": "image",
+      "order": 2,
+      "phase": "편집",
+      "title": "이미지 02 · 부분 수정·보존 지시",
+      "inputs": [
+        "원본 이미지 또는 구체적 설명",
+        "수정 대상·원하는 결과·보존 요소"
+      ],
+      "outputs": [
+        "바로 사용할 편집 프롬프트",
+        "변경·보존 요소와 전후 검수 항목"
+      ],
+      "checks": [
+        "수정 범위가 특정된다.",
+        "보존할 요소와 충돌하지 않는다.",
+        "실제 이미지를 못 봤다면 그 한계를 밝힌다."
+      ],
+      "previousId": "pb3-image-01",
+      "nextId": "pb3-image-03",
+      "handoff": "수정 결과를 원본과 비교해 보존 여부와 품질을 확인한다."
+    },
+    {
+      "id": "pb3-image-03",
+      "group": "image",
+      "order": 3,
+      "phase": "검수",
+      "title": "이미지 03 · 이미지 품질·내용 검수",
+      "inputs": [
+        "결과 이미지·원래 요구·참고 자료",
+        "사용처·규격·필수 문구"
+      ],
+      "outputs": [
+        "검수표: 위치 | 문제 | 영향 | 수정 지시",
+        "사용 가능 여부와 미확인 규격"
+      ],
+      "checks": [
+        "문제 위치와 근거가 구체적이다.",
+        "취향과 요구 불일치를 구분한다.",
+        "보지 못한 이미지·규격을 통과 처리하지 않는다."
+      ],
+      "previousId": "pb3-image-02",
+      "nextId": "pb3-image-04",
+      "handoff": "수정이 끝난 결과와 미확인 규격을 납품 준비에 전달한다."
+    },
+    {
+      "id": "pb3-image-04",
+      "group": "image",
+      "order": 4,
+      "phase": "납품",
+      "title": "이미지 04 · 에셋 규격·납품 정리",
+      "inputs": [
+        "확정 이미지·제작 프롬프트·변경 기록",
+        "사용처별 크기·비율·형식·배경 조건"
+      ],
+      "outputs": [
+        "에셋 목록: 파일명 | 사용처 | 규격 | 배경 | 상태",
+        "제작 기록·사용 지침·최종 확인 항목"
+      ],
+      "checks": [
+        "사용처마다 필요한 규격이 있다.",
+        "계획과 실제 생성 파일을 구분한다.",
+        "후속 수정에 필요한 기록이 남는다."
+      ],
+      "previousId": "pb3-image-03",
+      "nextId": null,
+      "handoff": "실제 파일·제작 기록·미확인 항목을 수신자에게 전달한다."
+    }
+  ],
+  "en": [
+    {
+      "id": "pb3-dev-00",
+      "group": "dev",
+      "order": 0,
+      "phase": "Requirements & implementation plan",
+      "title": "Dev 00 · Requirements & implementation plan",
+      "inputs": [
+        "Describe the product, users, team, technology, timeline and constraints. Mark unknowns as undecided.",
+        "Provide relevant requirements, code, logs and decisions with versions. Write none if unavailable.",
+        "State what to deliver, exclusions, acceptance criteria and risks to examine."
+      ],
+      "outputs": [
+        "Concise PRD: problem, users, scope, requirements and acceptance criteria.",
+        "Task table: priority, dependencies, completion conditions and open decisions."
+      ],
+      "checks": [
+        "Every feature addresses a user need.",
+        "Scope and acceptance criteria are verifiable.",
+        "The first task and main risks are clear."
+      ],
+      "previousId": null,
+      "nextId": "pb3-dev-01",
+      "handoff": "Finish with a block the reader can paste into “Design & implement a feature”. Include the completed deliverable described below and any open questions.\n- Concise PRD: problem, users, scope, requirements and acceptance criteria."
+    },
+    {
+      "id": "pb3-dev-01",
+      "group": "dev",
+      "order": 1,
+      "phase": "Design & implement a feature",
+      "title": "Dev 01 · Design & implement a feature",
+      "inputs": [
+        "Describe the product, users, team, technology, timeline and constraints. Mark unknowns as undecided.",
+        "Provide relevant requirements, code, logs and decisions with versions. Write none if unavailable.",
+        "State what to deliver, exclusions, acceptance criteria and risks to examine."
+      ],
+      "outputs": [
+        "Changed code or applicable code by file, with design rationale.",
+        "Verification table: check, execution status, result and remaining issue."
+      ],
+      "checks": [
+        "Existing contracts and data remain compatible.",
+        "Normal, empty and error states are handled.",
+        "Implementation and verification claims are separated."
+      ],
+      "previousId": "pb3-dev-00",
+      "nextId": "pb3-dev-02",
+      "handoff": "Finish with a block the reader can paste into “Reproduce & fix a bug”. Include the completed deliverable described below and any open questions.\n- Changed code or applicable code by file, with design rationale."
+    },
+    {
+      "id": "pb3-dev-02",
+      "group": "dev",
+      "order": 2,
+      "phase": "Reproduce & fix a bug",
+      "title": "Dev 02 · Reproduce & fix a bug",
+      "inputs": [
+        "Describe the product, users, team, technology, timeline and constraints. Mark unknowns as undecided.",
+        "Provide relevant requirements, code, logs and decisions with versions. Write none if unavailable.",
+        "State what to deliver, exclusions, acceptance criteria and risks to examine."
+      ],
+      "outputs": [
+        "Reproduction, causal evidence and corrective code.",
+        "Before-and-after checks and conditions still unverified."
+      ],
+      "checks": [
+        "The explanation follows observed evidence.",
+        "The fix does not merely hide the symptom.",
+        "Unreproduced or untested behavior is not declared resolved."
+      ],
+      "previousId": "pb3-dev-01",
+      "nextId": "pb3-dev-03",
+      "handoff": "Finish with a block the reader can paste into “Code review & tests”. Include the completed deliverable described below and any open questions.\n- Reproduction, causal evidence and corrective code."
+    },
+    {
+      "id": "pb3-dev-03",
+      "group": "dev",
+      "order": 3,
+      "phase": "Code review & tests",
+      "title": "Dev 03 · Code review & tests",
+      "inputs": [
+        "Describe the product, users, team, technology, timeline and constraints. Mark unknowns as undecided.",
+        "Provide relevant requirements, code, logs and decisions with versions. Write none if unavailable.",
+        "State what to deliver, exclusions, acceptance criteria and risks to examine."
+      ],
+      "outputs": [
+        "Findings ordered by severity, with locations and remedies.",
+        "Test code and results, or additional verification steps."
+      ],
+      "checks": [
+        "Every finding has specific evidence.",
+        "Tests verify behavior rather than repeat implementation.",
+        "No findings is distinguished from limited review coverage."
+      ],
+      "previousId": "pb3-dev-02",
+      "nextId": "pb3-dev-04",
+      "handoff": "Finish with a block the reader can paste into “Release, operations & handover”. Include the completed deliverable described below and any open questions.\n- Findings ordered by severity, with locations and remedies."
+    },
+    {
+      "id": "pb3-dev-04",
+      "group": "dev",
+      "order": 4,
+      "phase": "Release, operations & handover",
+      "title": "Dev 04 · Release, operations & handover",
+      "inputs": [
+        "Describe the product, users, team, technology, timeline and constraints. Mark unknowns as undecided.",
+        "Provide relevant requirements, code, logs and decisions with versions. Write none if unavailable.",
+        "State what to deliver, exclusions, acceptance criteria and risks to examine."
+      ],
+      "outputs": [
+        "Release decision and deployment, verification and rollback checklist.",
+        "Operations runbook and handover with locations, procedures and owners."
+      ],
+      "checks": [
+        "Release decisions cite actual verification.",
+        "Data recovery feasibility is explicit.",
+        "Unperformed deployment or unconfirmed handover is not marked complete."
+      ],
+      "previousId": "pb3-dev-03",
+      "nextId": null,
+      "handoff": "Prepare a handover note with the completed deliverable below, the checks still pending and who should review them.\n- Release decision and deployment, verification and rollback checklist."
+    },
+    {
+      "id": "pb3-writing-00",
+      "group": "writing",
+      "order": 0,
+      "phase": "Core argument & outline",
+      "title": "Writing 00 · Core argument & outline",
+      "inputs": [
+        "Describe the purpose, audience and intended action after reading.",
+        "Provide notes, evidence, an outline or an existing draft. Write none if unavailable.",
+        "Specify medium, length, tone, required content, expressions to avoid and response language."
+      ],
+      "outputs": [
+        "Three title options and a one-sentence thesis.",
+        "Outline: section, point, evidence or example, and length."
+      ],
+      "checks": [
+        "The outline forms a coherent argument.",
+        "Claims have support or an explicit research task.",
+        "Scope suits the audience and length."
+      ],
+      "previousId": null,
+      "nextId": "pb3-writing-01",
+      "handoff": "Finish with a block the reader can paste into “Evidence-based first draft”. Include the completed deliverable described below and any open questions.\n- Three title options and a one-sentence thesis."
+    },
+    {
+      "id": "pb3-writing-01",
+      "group": "writing",
+      "order": 1,
+      "phase": "Evidence-based first draft",
+      "title": "Writing 01 · Evidence-based first draft",
+      "inputs": [
+        "Describe the purpose, audience and intended action after reading.",
+        "Provide notes, evidence, an outline or an existing draft. Write none if unavailable.",
+        "Specify medium, length, tone, required content, expressions to avoid and response language."
+      ],
+      "outputs": [
+        "Title and complete draft.",
+        "Claims and sources requiring further checking."
+      ],
+      "checks": [
+        "No empty headings substitute for prose.",
+        "Sources and cases are not fabricated.",
+        "Conclusions do not exceed the evidence."
+      ],
+      "previousId": "pb3-writing-00",
+      "nextId": "pb3-writing-02",
+      "handoff": "Finish with a block the reader can paste into “Structure & sentence editing”. Include the completed deliverable described below and any open questions.\n- Title and complete draft."
+    },
+    {
+      "id": "pb3-writing-02",
+      "group": "writing",
+      "order": 2,
+      "phase": "Structure & sentence editing",
+      "title": "Writing 02 · Structure & sentence editing",
+      "inputs": [
+        "Describe the purpose, audience and intended action after reading.",
+        "Provide notes, evidence, an outline or an existing draft. Write none if unavailable.",
+        "Specify medium, length, tone, required content, expressions to avoid and response language."
+      ],
+      "outputs": [
+        "Ready-to-use revised text.",
+        "Important before-and-after changes with reasons."
+      ],
+      "checks": [
+        "Facts and intent are preserved.",
+        "Polished wording does not conceal weak evidence.",
+        "Substantial changes are disclosed."
+      ],
+      "previousId": "pb3-writing-01",
+      "nextId": "pb3-writing-03",
+      "handoff": "Finish with a block the reader can paste into “Fact-checking & citations”. Include the completed deliverable described below and any open questions.\n- Ready-to-use revised text."
+    },
+    {
+      "id": "pb3-writing-03",
+      "group": "writing",
+      "order": 3,
+      "phase": "Fact-checking & citations",
+      "title": "Writing 03 · Fact-checking & citations",
+      "inputs": [
+        "Describe the purpose, audience and intended action after reading.",
+        "Provide notes, evidence, an outline or an existing draft. Write none if unavailable.",
+        "Specify medium, length, tone, required content, expressions to avoid and response language."
+      ],
+      "outputs": [
+        "Claim table: source location, verdict, reason and correction.",
+        "Unverified claims and additional evidence needed."
+      ],
+      "checks": [
+        "Verdicts cite inspected evidence.",
+        "Unverifiable does not mean false.",
+        "Corrections preserve the source’s meaning and scope."
+      ],
+      "previousId": "pb3-writing-02",
+      "nextId": "pb3-writing-04",
+      "handoff": "Finish with a block the reader can paste into “Final proofreading & publication copy”. Include the completed deliverable described below and any open questions.\n- Claim table: source location, verdict, reason and correction."
+    },
+    {
+      "id": "pb3-writing-04",
+      "group": "writing",
+      "order": 4,
+      "phase": "Final proofreading & publication copy",
+      "title": "Writing 04 · Final proofreading & publication copy",
+      "inputs": [
+        "Describe the purpose, audience and intended action after reading.",
+        "Provide notes, evidence, an outline or an existing draft. Write none if unavailable.",
+        "Specify medium, length, tone, required content, expressions to avoid and response language."
+      ],
+      "outputs": [
+        "Final manuscript, three title options and introductory copy.",
+        "Pre-publication checklist."
+      ],
+      "checks": [
+        "Style and notation are consistent.",
+        "Titles and introductions do not overstate the text.",
+        "Unverified items are not marked approved."
+      ],
+      "previousId": "pb3-writing-03",
+      "nextId": null,
+      "handoff": "Prepare a handover note with the completed deliverable below, the checks still pending and who should review them.\n- Final manuscript, three title options and introductory copy."
+    },
+    {
+      "id": "pb3-translation-00",
+      "group": "translation",
+      "order": 0,
+      "phase": "Accurate, natural translation",
+      "title": "Translation 00 · Accurate, natural translation",
+      "inputs": [
+        "Copy the full source text to the clipboard.",
+        "Choose the language for the translation.",
+        "Name the readers or publication in one line.",
+        "List any terms to preserve and the context needed to interpret them."
+      ],
+      "outputs": [
+        "Complete translation.",
+        "Interpretations and terminology needing confirmation."
+      ],
+      "checks": [
+        "No meaning is added or omitted.",
+        "Conditions and claim strength remain intact.",
+        "Names, values and protected elements match the source."
+      ],
+      "previousId": null,
+      "nextId": "pb3-translation-01",
+      "handoff": "Finish with a block the reader can paste into “Terminology & style consistency”. Include the completed deliverable described below and any open questions.\n- Complete translation."
+    },
+    {
+      "id": "pb3-translation-01",
+      "group": "translation",
+      "order": 1,
+      "phase": "Terminology & style consistency",
+      "title": "Translation 01 · Terminology & style consistency",
+      "inputs": [
+        "Provide the full source and its use. For review, include the corresponding translation.",
+        "Specify source language, target language and region, audience and medium.",
+        "Provide preferred terms, tone, protected code or placeholders and length limits."
+      ],
+      "outputs": [
+        "Glossary: source term, preferred term, context, reason and status.",
+        "Harmonized translation when supplied, with changes."
+      ],
+      "checks": [
+        "Equivalent meanings use consistent terms.",
+        "Different senses are not mechanically merged.",
+        "Provisional choices are not claimed to be official."
+      ],
+      "previousId": "pb3-translation-00",
+      "nextId": "pb3-translation-02",
+      "handoff": "Finish with a block the reader can paste into “Source comparison & translation review”. Include the completed deliverable described below and any open questions.\n- Glossary: source term, preferred term, context, reason and status."
+    },
+    {
+      "id": "pb3-translation-02",
+      "group": "translation",
+      "order": 2,
+      "phase": "Source comparison & translation review",
+      "title": "Translation 02 · Source comparison & translation review",
+      "inputs": [
+        "Provide the full source and its use. For review, include the corresponding translation.",
+        "Specify source language, target language and region, audience and medium.",
+        "Provide preferred terms, tone, protected code or placeholders and length limits."
+      ],
+      "outputs": [
+        "Error table with source, existing translation and correction.",
+        "Revised complete translation."
+      ],
+      "checks": [
+        "Error judgments are grounded in the source.",
+        "Corrections add no new meaning.",
+        "Stylistic preferences are not labeled mistranslations."
+      ],
+      "previousId": "pb3-translation-01",
+      "nextId": "pb3-translation-03",
+      "handoff": "Finish with a block the reader can paste into “Audience & regional localization”. Include the completed deliverable described below and any open questions.\n- Error table with source, existing translation and correction."
+    },
+    {
+      "id": "pb3-translation-03",
+      "group": "translation",
+      "order": 3,
+      "phase": "Audience & regional localization",
+      "title": "Translation 03 · Audience & regional localization",
+      "inputs": [
+        "Provide the full source and its use. For review, include the corresponding translation.",
+        "Specify source language, target language and region, audience and medium.",
+        "Provide preferred terms, tone, protected code or placeholders and length limits."
+      ],
+      "outputs": [
+        "Localized copy.",
+        "Major adaptations with reasons and open questions."
+      ],
+      "checks": [
+        "Expression fits the audience and region.",
+        "Numbers and commitments are not silently changed.",
+        "Adaptation is distinguished from changed meaning."
+      ],
+      "previousId": "pb3-translation-02",
+      "nextId": "pb3-translation-04",
+      "handoff": "Finish with a block the reader can paste into “UI & product strings”. Include the completed deliverable described below and any open questions.\n- Localized copy."
+    },
+    {
+      "id": "pb3-translation-04",
+      "group": "translation",
+      "order": 4,
+      "phase": "UI & product strings",
+      "title": "Translation 04 · UI & product strings",
+      "inputs": [
+        "Provide the full source and its use. For review, include the corresponding translation.",
+        "Specify source language, target language and region, audience and medium.",
+        "Provide preferred terms, tone, protected code or placeholders and length limits."
+      ],
+      "outputs": [
+        "String table: ID, translation, length and protected-element checks.",
+        "Screen QA checklist and unresolved context."
+      ],
+      "checks": [
+        "IDs and protected syntax remain intact.",
+        "Actions and errors are clear.",
+        "Unseen layouts are not declared verified."
+      ],
+      "previousId": "pb3-translation-03",
+      "nextId": null,
+      "handoff": "Prepare a handover note with the completed deliverable below, the checks still pending and who should review them.\n- String table: ID, translation, length and protected-element checks."
+    },
+    {
+      "id": "pb3-summary-00",
+      "group": "summary",
+      "order": 0,
+      "phase": "Key summary & evidence",
+      "title": "Summary 00 · Key summary & evidence",
+      "inputs": [
+        "Paste the document or notes and identify the source.",
+        "Name the audience and the decision they need to make.",
+        "Choose how to present the conclusion and its evidence."
+      ],
+      "outputs": [
+        "Short summary and key evidence.",
+        "Source references and unresolved questions."
+      ],
+      "checks": [
+        "Important qualifications remain intact.",
+        "Claims are traceable to the source.",
+        "No outside facts are silently introduced."
+      ],
+      "previousId": null,
+      "nextId": "pb3-summary-01",
+      "handoff": "Finish with a block the reader can paste into “Meeting notes, decisions & actions”. Include the completed deliverable described below and any open questions.\n- Short summary and key evidence."
+    },
+    {
+      "id": "pb3-summary-01",
+      "group": "summary",
+      "order": 1,
+      "phase": "Meeting notes, decisions & actions",
+      "title": "Summary 01 · Meeting notes, decisions & actions",
+      "inputs": [
+        "Provide documents, meeting notes or memos with source names and dates.",
+        "Explain who needs the summary and what they need to understand or decide.",
+        "Specify key questions, inclusions, exclusions, length and output format."
+      ],
+      "outputs": [
+        "Meeting summary and decision log.",
+        "Action table: task, owner, deadline, status and dependency."
+      ],
+      "checks": [
+        "Proposals are not presented as decisions.",
+        "Ownership and deadlines reflect the record.",
+        "Each action has a concrete next step."
+      ],
+      "previousId": "pb3-summary-00",
+      "nextId": "pb3-summary-02",
+      "handoff": "Finish with a block the reader can paste into “Compare & synthesize sources”. Include the completed deliverable described below and any open questions.\n- Meeting summary and decision log."
+    },
+    {
+      "id": "pb3-summary-02",
+      "group": "summary",
+      "order": 2,
+      "phase": "Compare & synthesize sources",
+      "title": "Summary 02 · Compare & synthesize sources",
+      "inputs": [
+        "Provide documents, meeting notes or memos with source names and dates.",
+        "Explain who needs the summary and what they need to understand or decide.",
+        "Specify key questions, inclusions, exclusions, length and output format."
+      ],
+      "outputs": [
+        "Source comparison table.",
+        "Integrated summary, disagreements and evidence gaps."
+      ],
+      "checks": [
+        "Definitions and dates are comparable.",
+        "Conflicts remain visible.",
+        "Synthesis is supported by identified sources."
+      ],
+      "previousId": "pb3-summary-01",
+      "nextId": "pb3-summary-03",
+      "handoff": "Finish with a block the reader can paste into “One-page decision brief”. Include the completed deliverable described below and any open questions.\n- Source comparison table."
+    },
+    {
+      "id": "pb3-summary-03",
+      "group": "summary",
+      "order": 3,
+      "phase": "One-page decision brief",
+      "title": "Summary 03 · One-page decision brief",
+      "inputs": [
+        "Provide documents, meeting notes or memos with source names and dates.",
+        "Explain who needs the summary and what they need to understand or decide.",
+        "Specify key questions, inclusions, exclusions, length and output format."
+      ],
+      "outputs": [
+        "One-page brief: decision, options, recommendation and next action.",
+        "Evidence and assumptions needing confirmation."
+      ],
+      "checks": [
+        "Options use the same criteria.",
+        "Estimates are distinguished from observed facts.",
+        "The decision and next action are explicit."
+      ],
+      "previousId": "pb3-summary-02",
+      "nextId": "pb3-summary-04",
+      "handoff": "Finish with a block the reader can paste into “Organize notes & knowledge”. Include the completed deliverable described below and any open questions.\n- One-page brief: decision, options, recommendation and next action."
+    },
+    {
+      "id": "pb3-summary-04",
+      "group": "summary",
+      "order": 4,
+      "phase": "Organize notes & knowledge",
+      "title": "Summary 04 · Organize notes & knowledge",
+      "inputs": [
+        "Provide documents, meeting notes or memos with source names and dates.",
+        "Explain who needs the summary and what they need to understand or decide.",
+        "Specify key questions, inclusions, exclusions, length and output format."
+      ],
+      "outputs": [
+        "Structured notes with headings and references.",
+        "Open questions and follow-up tasks."
+      ],
+      "checks": [
+        "Distinct meanings are not lost in merging.",
+        "Source context remains recoverable.",
+        "Tasks are separated from reference knowledge."
+      ],
+      "previousId": "pb3-summary-03",
+      "nextId": null,
+      "handoff": "Prepare a handover note with the completed deliverable below, the checks still pending and who should review them.\n- Structured notes with headings and references."
+    },
+    {
+      "id": "pb3-work-00",
+      "group": "work",
+      "order": 0,
+      "phase": "Define work & execution plan",
+      "title": "Work 00 · Define work & execution plan",
+      "inputs": [
+        "Describe the task, desired outcome, recipients, stakeholders and deadline.",
+        "Provide messages, meeting notes, numbers, progress and existing agreements.",
+        "Specify ownership, time, budget, desired deliverable, tone and response language."
+      ],
+      "outputs": [
+        "Task definition and execution table.",
+        "First three actions and open questions."
+      ],
+      "checks": [
+        "Completion can be assessed.",
+        "Timing and dependencies are realistic.",
+        "Agreed facts, proposals and unknowns are distinct."
+      ],
+      "previousId": null,
+      "nextId": "pb3-work-01",
+      "handoff": "Finish with a block the reader can paste into “Business proposal”. Include the completed deliverable described below and any open questions.\n- Task definition and execution table."
+    },
+    {
+      "id": "pb3-work-01",
+      "group": "work",
+      "order": 1,
+      "phase": "Business proposal",
+      "title": "Work 01 · Business proposal",
+      "inputs": [
+        "Describe the task, desired outcome, recipients, stakeholders and deadline.",
+        "Provide messages, meeting notes, numbers, progress and existing agreements.",
+        "Specify ownership, time, budget, desired deliverable, tone and response language."
+      ],
+      "outputs": [
+        "Proposal: decision, problem, alternatives, recommendation and execution.",
+        "Comparison table and unverified assumptions."
+      ],
+      "checks": [
+        "Costs and benefits are not fabricated.",
+        "Alternatives receive a fair comparison.",
+        "The first action after approval is clear."
+      ],
+      "previousId": "pb3-work-00",
+      "nextId": "pb3-work-02",
+      "handoff": "Finish with a block the reader can paste into “Work emails, requests & negotiation”. Include the completed deliverable described below and any open questions.\n- Proposal: decision, problem, alternatives, recommendation and execution."
+    },
+    {
+      "id": "pb3-work-02",
+      "group": "work",
+      "order": 2,
+      "phase": "Work emails, requests & negotiation",
+      "title": "Work 02 · Work emails, requests & negotiation",
+      "inputs": [
+        "Describe the task, desired outcome, recipients, stakeholders and deadline.",
+        "Provide messages, meeting notes, numbers, progress and existing agreements.",
+        "Specify ownership, time, budget, desired deliverable, tone and response language."
+      ],
+      "outputs": [
+        "Ready-to-use subject and email or message body.",
+        "Pre-send checks and necessary follow-up wording."
+      ],
+      "checks": [
+        "Requested action and timing are explicit.",
+        "No unagreed facts, blame or commitments are added.",
+        "Tone fits the relationship and purpose."
+      ],
+      "previousId": "pb3-work-01",
+      "nextId": "pb3-work-03",
+      "handoff": "Finish with a block the reader can paste into “Standard procedures & checklists”. Include the completed deliverable described below and any open questions.\n- Ready-to-use subject and email or message body."
+    },
+    {
+      "id": "pb3-work-03",
+      "group": "work",
+      "order": 3,
+      "phase": "Standard procedures & checklists",
+      "title": "Work 03 · Standard procedures & checklists",
+      "inputs": [
+        "Describe the task, desired outcome, recipients, stakeholders and deadline.",
+        "Provide messages, meeting notes, numbers, progress and existing agreements.",
+        "Specify ownership, time, budget, desired deliverable, tone and response language."
+      ],
+      "outputs": [
+        "Procedure table with expected results and exception handling.",
+        "Execution checklist and maintenance responsibilities."
+      ],
+      "checks": [
+        "Instructions describe specific actions.",
+        "Failures have a next step.",
+        "Actual rehearsal status is disclosed."
+      ],
+      "previousId": "pb3-work-02",
+      "nextId": "pb3-work-04",
+      "handoff": "Finish with a block the reader can paste into “Results report & handover”. Include the completed deliverable described below and any open questions.\n- Procedure table with expected results and exception handling."
+    },
+    {
+      "id": "pb3-work-04",
+      "group": "work",
+      "order": 4,
+      "phase": "Results report & handover",
+      "title": "Work 04 · Results report & handover",
+      "inputs": [
+        "Name the person or team receiving this report.",
+        "Provide actual results, deliverable locations and review status.",
+        "List unfinished tasks, owners and deadlines."
+      ],
+      "outputs": [
+        "Results report and deliverable verification list.",
+        "Handover table with procedures, owners, dates and status."
+      ],
+      "checks": [
+        "Completion claims have evidence.",
+        "Remaining responsibilities are visible.",
+        "Receipt is not claimed without confirmation."
+      ],
+      "previousId": "pb3-work-03",
+      "nextId": null,
+      "handoff": "Prepare a handover note with the completed deliverable below, the checks still pending and who should review them.\n- Results report and deliverable verification list."
+    },
+    {
+      "id": "pb3-study-00",
+      "group": "study",
+      "order": 0,
+      "phase": "Level assessment & learning plan",
+      "title": "Study 00 · Level assessment & learning plan",
+      "inputs": [
+        "State the topic and what you should be able to do independently afterwards.",
+        "Provide prior knowledge, difficulties, syllabus or your own solution.",
+        "Specify available time, deadline, permitted tools and preferred learning method."
+      ],
+      "outputs": [
+        "Diagnostic questions and prerequisite concepts.",
+        "Study plan: session, goal, activity, time and pass criterion."
+      ],
+      "checks": [
+        "The plan fits available time.",
+        "Practice and review are included.",
+        "Evidence-based assessment is separated from assumptions."
+      ],
+      "previousId": null,
+      "nextId": "pb3-study-01",
+      "handoff": "Finish with a block the reader can paste into “Concepts, examples & misconceptions”. Include the completed deliverable described below and any open questions.\n- Diagnostic questions and prerequisite concepts."
+    },
+    {
+      "id": "pb3-study-01",
+      "group": "study",
+      "order": 1,
+      "phase": "Concepts, examples & misconceptions",
+      "title": "Study 01 · Concepts, examples & misconceptions",
+      "inputs": [
+        "State the topic and what you should be able to do independently afterwards.",
+        "Provide prior knowledge, difficulties, syllabus or your own solution.",
+        "Specify available time, deadline, permitted tools and preferred learning method."
+      ],
+      "outputs": [
+        "Intuition, definition, worked example and counterexample.",
+        "Misconceptions and understanding checks."
+      ],
+      "checks": [
+        "Definitions and conditions are accurate.",
+        "Intermediate steps are explained.",
+        "Understanding is not assumed before a response."
+      ],
+      "previousId": "pb3-study-00",
+      "nextId": "pb3-study-02",
+      "handoff": "Finish with a block the reader can paste into “Practice & error feedback”. Include the completed deliverable described below and any open questions.\n- Intuition, definition, worked example and counterexample."
+    },
+    {
+      "id": "pb3-study-02",
+      "group": "study",
+      "order": 2,
+      "phase": "Practice & error feedback",
+      "title": "Study 02 · Practice & error feedback",
+      "inputs": [
+        "State the topic and what you should be able to do independently afterwards.",
+        "Provide prior knowledge, difficulties, syllabus or your own solution.",
+        "Specify available time, deadline, permitted tools and preferred learning method."
+      ],
+      "outputs": [
+        "Three problems or feedback on submitted solutions.",
+        "Targeted hints, explanations and a recheck problem."
+      ],
+      "checks": [
+        "Problem conditions are sufficient.",
+        "Feedback refers to the actual solution.",
+        "Answers are not revealed before an opportunity to try."
+      ],
+      "previousId": "pb3-study-01",
+      "nextId": "pb3-study-03",
+      "handoff": "Finish with a block the reader can paste into “Practical assignment & assessment”. Include the completed deliverable described below and any open questions.\n- Three problems or feedback on submitted solutions."
+    },
+    {
+      "id": "pb3-study-03",
+      "group": "study",
+      "order": 3,
+      "phase": "Practical assignment & assessment",
+      "title": "Study 03 · Practical assignment & assessment",
+      "inputs": [
+        "State the topic and what you should be able to do independently afterwards.",
+        "Provide prior knowledge, difficulties, syllabus or your own solution.",
+        "Specify available time, deadline, permitted tools and preferred learning method."
+      ],
+      "outputs": [
+        "Assignment brief, completion conditions and rubric.",
+        "Evidence-based assessment when a submission exists."
+      ],
+      "checks": [
+        "The task exercises the intended skill.",
+        "Independent work is distinguished from assistance.",
+        "No score is invented without a submission."
+      ],
+      "previousId": "pb3-study-02",
+      "nextId": "pb3-study-04",
+      "handoff": "Finish with a block the reader can paste into “Recall, review & weak points”. Include the completed deliverable described below and any open questions.\n- Assignment brief, completion conditions and rubric."
+    },
+    {
+      "id": "pb3-study-04",
+      "group": "study",
+      "order": 4,
+      "phase": "Recall, review & weak points",
+      "title": "Study 04 · Recall, review & weak points",
+      "inputs": [
+        "State the topic and what you should be able to do independently afterwards.",
+        "Provide prior knowledge, difficulties, syllabus or your own solution.",
+        "Specify available time, deadline, permitted tools and preferred learning method."
+      ],
+      "outputs": [
+        "Recall questions and response-based diagnosis.",
+        "Review plan: concept, task, timing and pass criterion."
+      ],
+      "checks": [
+        "Achievement judgments use actual answers.",
+        "Review addresses individual errors.",
+        "The next assessment criterion is explicit."
+      ],
+      "previousId": "pb3-study-03",
+      "nextId": null,
+      "handoff": "Prepare a handover note with the completed deliverable below, the checks still pending and who should review them.\n- Recall questions and response-based diagnosis."
+    },
+    {
+      "id": "pb3-marketing-00",
+      "group": "marketing",
+      "order": 0,
+      "phase": "Customer insight & value proposition",
+      "title": "Marketing 00 · Customer insight & value proposition",
+      "inputs": [
+        "Describe the product, market, objective, period and current performance.",
+        "Provide research, reviews, competitors, product facts and performance data.",
+        "Specify budget, team, channels, brand voice, prohibited claims and measurement limits."
+      ],
+      "outputs": [
+        "Customer summary and comparison of alternatives.",
+        "Value proposition, messages, evidence and hypotheses."
+      ],
+      "checks": [
+        "Customer quotes and market numbers are not invented.",
+        "Differentiation has product evidence.",
+        "Facts and hypotheses remain separate."
+      ],
+      "previousId": null,
+      "nextId": "pb3-marketing-01",
+      "handoff": "Finish with a block the reader can paste into “Campaign & channel plan”. Include the completed deliverable described below and any open questions.\n- Customer summary and comparison of alternatives."
+    },
+    {
+      "id": "pb3-marketing-01",
+      "group": "marketing",
+      "order": 1,
+      "phase": "Campaign & channel plan",
+      "title": "Marketing 01 · Campaign & channel plan",
+      "inputs": [
+        "Describe the product, market, objective, period and current performance.",
+        "Provide research, reviews, competitors, product facts and performance data.",
+        "Specify budget, team, channels, brand voice, prohibited claims and measurement limits."
+      ],
+      "outputs": [
+        "Campaign table linking audience, channel, message, asset, CTA and metric.",
+        "Timeline, budget, owners and review plan."
+      ],
+      "checks": [
+        "Metrics correspond to objectives.",
+        "Execution fits budget and capacity.",
+        "Targets, estimates and measurements are distinct."
+      ],
+      "previousId": "pb3-marketing-00",
+      "nextId": "pb3-marketing-02",
+      "handoff": "Finish with a block the reader can paste into “Advertising & content copy”. Include the completed deliverable described below and any open questions.\n- Campaign table linking audience, channel, message, asset, CTA and metric."
+    },
+    {
+      "id": "pb3-marketing-02",
+      "group": "marketing",
+      "order": 2,
+      "phase": "Advertising & content copy",
+      "title": "Marketing 02 · Advertising & content copy",
+      "inputs": [
+        "Describe the product, market, objective, period and current performance.",
+        "Provide research, reviews, competitors, product facts and performance data.",
+        "Specify budget, team, channels, brand voice, prohibited claims and measurement limits."
+      ],
+      "outputs": [
+        "Three ready-to-use copy variants.",
+        "Distinct angles, experiment hypotheses and claims to verify."
+      ],
+      "checks": [
+        "Variants differ meaningfully.",
+        "Key claims have support.",
+        "CTAs are concrete and suit the channel."
+      ],
+      "previousId": "pb3-marketing-01",
+      "nextId": "pb3-marketing-03",
+      "handoff": "Finish with a block the reader can paste into “Landing page & conversion review”. Include the completed deliverable described below and any open questions.\n- Three ready-to-use copy variants."
+    },
+    {
+      "id": "pb3-marketing-03",
+      "group": "marketing",
+      "order": 3,
+      "phase": "Landing page & conversion review",
+      "title": "Marketing 03 · Landing page & conversion review",
+      "inputs": [
+        "Describe the product, market, objective, period and current performance.",
+        "Provide research, reviews, competitors, product facts and performance data.",
+        "Specify budget, team, channels, brand voice, prohibited claims and measurement limits."
+      ],
+      "outputs": [
+        "Prioritized issues and revised landing copy or flow.",
+        "Event definitions and conversion QA checklist."
+      ],
+      "checks": [
+        "Ads and landing pages make consistent promises.",
+        "Observed obstacles and hypotheses are distinct.",
+        "Actual tracking verification is disclosed."
+      ],
+      "previousId": "pb3-marketing-02",
+      "nextId": "pb3-marketing-04",
+      "handoff": "Finish with a block the reader can paste into “Performance analysis & next experiment”. Include the completed deliverable described below and any open questions.\n- Prioritized issues and revised landing copy or flow."
+    },
+    {
+      "id": "pb3-marketing-04",
+      "group": "marketing",
+      "order": 4,
+      "phase": "Performance analysis & next experiment",
+      "title": "Marketing 04 · Performance analysis & next experiment",
+      "inputs": [
+        "Describe the product, market, objective, period and current performance.",
+        "Provide research, reviews, competitors, product facts and performance data.",
+        "Specify budget, team, channels, brand voice, prohibited claims and measurement limits."
+      ],
+      "outputs": [
+        "Performance table with interpretation and limits.",
+        "Three improvement priorities and the next experiment."
+      ],
+      "checks": [
+        "Metric calculations and denominators are clear.",
+        "Small samples do not establish a winner.",
+        "The experiment has a hypothesis and decision criterion."
+      ],
+      "previousId": "pb3-marketing-03",
+      "nextId": null,
+      "handoff": "Prepare a handover note with the completed deliverable below, the checks still pending and who should review them.\n- Performance table with interpretation and limits."
+    },
+    {
+      "id": "pb3-image-00",
+      "group": "image",
+      "order": 0,
+      "phase": "Concept & image prompt",
+      "title": "Image 00 · Concept & image prompt",
+      "inputs": [
+        "Describe the intended use, message and audience.",
+        "Describe the subject, references, composition, colors, exact text and elements to preserve.",
+        "Specify tool, aspect ratio, resolution, format, background and permitted edits."
+      ],
+      "outputs": [
+        "One-sentence concept and ready-to-copy image prompt.",
+        "Required elements, exclusions and output conditions."
+      ],
+      "checks": [
+        "Visual instructions do not conflict.",
+        "The prompt suits the purpose and format.",
+        "Prompt writing is distinguished from actual image generation."
+      ],
+      "previousId": null,
+      "nextId": "pb3-image-01",
+      "handoff": "Finish with a block the reader can paste into “Variations & series consistency”. Include the completed deliverable described below and any open questions.\n- One-sentence concept and ready-to-copy image prompt."
+    },
+    {
+      "id": "pb3-image-01",
+      "group": "image",
+      "order": 1,
+      "phase": "Variations & series consistency",
+      "title": "Image 01 · Variations & series consistency",
+      "inputs": [
+        "Describe the intended use, message and audience.",
+        "Describe the subject, references, composition, colors, exact text and elements to preserve.",
+        "Specify tool, aspect ratio, resolution, format, background and permitted edits."
+      ],
+      "outputs": [
+        "Shared visual rules and complete prompts for each variant.",
+        "Comparison of fixed elements, changes and intended effects."
+      ],
+      "checks": [
+        "Each variant can be used independently.",
+        "Fixed and changed elements are explicit.",
+        "Consistency of generated results is not guaranteed."
+      ],
+      "previousId": "pb3-image-00",
+      "nextId": "pb3-image-02",
+      "handoff": "Finish with a block the reader can paste into “Targeted edits & preservation”. Include the completed deliverable described below and any open questions.\n- Shared visual rules and complete prompts for each variant."
+    },
+    {
+      "id": "pb3-image-02",
+      "group": "image",
+      "order": 2,
+      "phase": "Targeted edits & preservation",
+      "title": "Image 02 · Targeted edits & preservation",
+      "inputs": [
+        "Describe the intended use, message and audience.",
+        "Describe the subject, references, composition, colors, exact text and elements to preserve.",
+        "Specify tool, aspect ratio, resolution, format, background and permitted edits."
+      ],
+      "outputs": [
+        "Ready-to-use editing prompt.",
+        "Changed and preserved elements with comparison checks."
+      ],
+      "checks": [
+        "The edit area is specific.",
+        "Instructions do not conflict with preservation.",
+        "Inability to inspect the original image is disclosed."
+      ],
+      "previousId": "pb3-image-01",
+      "nextId": "pb3-image-03",
+      "handoff": "Finish with a block the reader can paste into “Image quality & content review”. Include the completed deliverable described below and any open questions.\n- Ready-to-use editing prompt."
+    },
+    {
+      "id": "pb3-image-03",
+      "group": "image",
+      "order": 3,
+      "phase": "Image quality & content review",
+      "title": "Image 03 · Image quality & content review",
+      "inputs": [
+        "Describe the intended use, message and audience.",
+        "Describe the subject, references, composition, colors, exact text and elements to preserve.",
+        "Specify tool, aspect ratio, resolution, format, background and permitted edits."
+      ],
+      "outputs": [
+        "Review table: location, issue, impact and correction.",
+        "Usability decision and unverified specifications."
+      ],
+      "checks": [
+        "Issues have specific locations and evidence.",
+        "Preference is distinct from requirement failure.",
+        "Unseen images or metadata are not approved."
+      ],
+      "previousId": "pb3-image-02",
+      "nextId": "pb3-image-04",
+      "handoff": "Finish with a block the reader can paste into “Asset specifications & delivery”. Include the completed deliverable described below and any open questions.\n- Review table: location, issue, impact and correction."
+    },
+    {
+      "id": "pb3-image-04",
+      "group": "image",
+      "order": 4,
+      "phase": "Asset specifications & delivery",
+      "title": "Image 04 · Asset specifications & delivery",
+      "inputs": [
+        "Describe the intended use, message and audience.",
+        "Describe the subject, references, composition, colors, exact text and elements to preserve.",
+        "Specify tool, aspect ratio, resolution, format, background and permitted edits."
+      ],
+      "outputs": [
+        "Asset list: file, use, specification, background and status.",
+        "Production history, usage instructions and final checklist."
+      ],
+      "checks": [
+        "Each use has defined specifications.",
+        "Plans are distinguished from existing files.",
+        "Records support future revision."
+      ],
+      "previousId": "pb3-image-03",
+      "nextId": null,
+      "handoff": "Prepare a handover note with the completed deliverable below, the checks still pending and who should review them.\n- Asset list: file, use, specification, background and status."
+    }
+  ],
+  "zh": [
+    {
+      "id": "pb3-dev-00",
+      "group": "dev",
+      "order": 0,
+      "phase": "需求与实施计划",
+      "title": "开发 00 · 需求与实施计划",
+      "inputs": [
+        "说明产品目的、用户、团队、技术环境、期限与限制；未知项写待定。",
+        "提供相关需求、代码、日志和决策记录并注明版本；没有则写无。",
+        "说明交付内容、排除范围、验收标准和需要检查的风险。"
+      ],
+      "outputs": [
+        "简明需求文档：问题、用户、范围、需求、验收标准。",
+        "任务表：优先级、前置任务、完成条件和待定决策。"
+      ],
+      "checks": [
+        "每个功能对应用户需求。",
+        "范围和验收标准可核查。",
+        "首个任务与主要风险明确。"
+      ],
+      "previousId": null,
+      "nextId": "pb3-dev-01",
+      "handoff": "在结尾整理一段可以直接粘贴到“设计与功能实现”的内容，附上以下成果和待解决的问题。\n- 简明需求文档：问题、用户、范围、需求、验收标准。"
+    },
+    {
+      "id": "pb3-dev-01",
+      "group": "dev",
+      "order": 1,
+      "phase": "设计与功能实现",
+      "title": "开发 01 · 设计与功能实现",
+      "inputs": [
+        "说明产品目的、用户、团队、技术环境、期限与限制；未知项写待定。",
+        "提供相关需求、代码、日志和决策记录并注明版本；没有则写无。",
+        "说明交付内容、排除范围、验收标准和需要检查的风险。"
+      ],
+      "outputs": [
+        "修改后的代码或按文件提供的可用代码及设计依据。",
+        "验证表：项目、执行状态、结果、剩余问题。"
+      ],
+      "checks": [
+        "保持接口约定与数据兼容性。",
+        "处理正常、空值和错误状态。",
+        "区分已实现与已验证。"
+      ],
+      "previousId": "pb3-dev-00",
+      "nextId": "pb3-dev-02",
+      "handoff": "在结尾整理一段可以直接粘贴到“复现与修复缺陷”的内容，附上以下成果和待解决的问题。\n- 修改后的代码或按文件提供的可用代码及设计依据。"
+    },
+    {
+      "id": "pb3-dev-02",
+      "group": "dev",
+      "order": 2,
+      "phase": "复现与修复缺陷",
+      "title": "开发 02 · 复现与修复缺陷",
+      "inputs": [
+        "说明产品目的、用户、团队、技术环境、期限与限制；未知项写待定。",
+        "提供相关需求、代码、日志和决策记录并注明版本；没有则写无。",
+        "说明交付内容、排除范围、验收标准和需要检查的风险。"
+      ],
+      "outputs": [
+        "复现条件、原因证据和修复代码。",
+        "修复前后验证结果及尚未核实的条件。"
+      ],
+      "checks": [
+        "原因说明有观测证据。",
+        "修复不只是隐藏症状。",
+        "未复现或未验证的情况不宣称已解决。"
+      ],
+      "previousId": "pb3-dev-01",
+      "nextId": "pb3-dev-03",
+      "handoff": "在结尾整理一段可以直接粘贴到“代码审查与测试”的内容，附上以下成果和待解决的问题。\n- 复现条件、原因证据和修复代码。"
+    },
+    {
+      "id": "pb3-dev-03",
+      "group": "dev",
+      "order": 3,
+      "phase": "代码审查与测试",
+      "title": "开发 03 · 代码审查与测试",
+      "inputs": [
+        "说明产品目的、用户、团队、技术环境、期限与限制；未知项写待定。",
+        "提供相关需求、代码、日志和决策记录并注明版本；没有则写无。",
+        "说明交付内容、排除范围、验收标准和需要检查的风险。"
+      ],
+      "outputs": [
+        "按严重程度排序的问题清单与修复建议。",
+        "测试代码及结果，或补充验证步骤。"
+      ],
+      "checks": [
+        "发现有具体证据。",
+        "测试验证行为而非复制实现。",
+        "区分未发现问题与审查范围有限。"
+      ],
+      "previousId": "pb3-dev-02",
+      "nextId": "pb3-dev-04",
+      "handoff": "在结尾整理一段可以直接粘贴到“发布、运维与交接”的内容，附上以下成果和待解决的问题。\n- 按严重程度排序的问题清单与修复建议。"
+    },
+    {
+      "id": "pb3-dev-04",
+      "group": "dev",
+      "order": 4,
+      "phase": "发布、运维与交接",
+      "title": "开发 04 · 发布、运维与交接",
+      "inputs": [
+        "说明产品目的、用户、团队、技术环境、期限与限制；未知项写待定。",
+        "提供相关需求、代码、日志和决策记录并注明版本；没有则写无。",
+        "说明交付内容、排除范围、验收标准和需要检查的风险。"
+      ],
+      "outputs": [
+        "发布判断表及部署、验证、回滚清单。",
+        "运维手册和含位置、步骤、负责人的交接表。"
+      ],
+      "checks": [
+        "发布判断引用实际验证结果。",
+        "明确数据恢复是否可行。",
+        "未部署或未确认接收不标为完成。"
+      ],
+      "previousId": "pb3-dev-03",
+      "nextId": null,
+      "handoff": "整理交接记录，附上以下成果、待核实的事项和负责核实的人。\n- 发布判断表及部署、验证、回滚清单。"
+    },
+    {
+      "id": "pb3-writing-00",
+      "group": "writing",
+      "order": 0,
+      "phase": "核心论点与提纲",
+      "title": "写作 00 · 核心论点与提纲",
+      "inputs": [
+        "说明文章目的、读者水平及期望读后采取的行动。",
+        "提供笔记、证据、提纲或现有稿件；没有则写无。",
+        "说明媒介、篇幅、语气、必含内容、避免的表达和回答语言。"
+      ],
+      "outputs": [
+        "三个标题选项和一句话论点。",
+        "提纲：章节、要点、证据或例子、篇幅。"
+      ],
+      "checks": [
+        "仅看提纲即可理解论证。",
+        "论点有依据或明确的查证任务。",
+        "范围符合读者和篇幅。"
+      ],
+      "previousId": null,
+      "nextId": "pb3-writing-01",
+      "handoff": "在结尾整理一段可以直接粘贴到“依据资料撰写初稿”的内容，附上以下成果和待解决的问题。\n- 三个标题选项和一句话论点。"
+    },
+    {
+      "id": "pb3-writing-01",
+      "group": "writing",
+      "order": 1,
+      "phase": "依据资料撰写初稿",
+      "title": "写作 01 · 依据资料撰写初稿",
+      "inputs": [
+        "说明文章目的、读者水平及期望读后采取的行动。",
+        "提供笔记、证据、提纲或现有稿件；没有则写无。",
+        "说明媒介、篇幅、语气、必含内容、避免的表达和回答语言。"
+      ],
+      "outputs": [
+        "标题及完整初稿。",
+        "需要进一步核实的主张和资料。"
+      ],
+      "checks": [
+        "不以空标题代替正文。",
+        "不编造来源与案例。",
+        "结论不超出证据范围。"
+      ],
+      "previousId": "pb3-writing-00",
+      "nextId": "pb3-writing-02",
+      "handoff": "在结尾整理一段可以直接粘贴到“结构与语句润色”的内容，附上以下成果和待解决的问题。\n- 标题及完整初稿。"
+    },
+    {
+      "id": "pb3-writing-02",
+      "group": "writing",
+      "order": 2,
+      "phase": "结构与语句润色",
+      "title": "写作 02 · 结构与语句润色",
+      "inputs": [
+        "说明文章目的、读者水平及期望读后采取的行动。",
+        "提供笔记、证据、提纲或现有稿件；没有则写无。",
+        "说明媒介、篇幅、语气、必含内容、避免的表达和回答语言。"
+      ],
+      "outputs": [
+        "可直接使用的修改稿。",
+        "关键修改前后对照与原因。"
+      ],
+      "checks": [
+        "保留事实和意图。",
+        "不以流畅表达掩盖证据不足。",
+        "披露实质性变化。"
+      ],
+      "previousId": "pb3-writing-01",
+      "nextId": "pb3-writing-03",
+      "handoff": "在结尾整理一段可以直接粘贴到“事实与引文核查”的内容，附上以下成果和待解决的问题。\n- 可直接使用的修改稿。"
+    },
+    {
+      "id": "pb3-writing-03",
+      "group": "writing",
+      "order": 3,
+      "phase": "事实与引文核查",
+      "title": "写作 03 · 事实与引文核查",
+      "inputs": [
+        "说明文章目的、读者水平及期望读后采取的行动。",
+        "提供笔记、证据、提纲或现有稿件；没有则写无。",
+        "说明媒介、篇幅、语气、必含内容、避免的表达和回答语言。"
+      ],
+      "outputs": [
+        "核查表：主张、来源位置、判断、理由、修改建议。",
+        "未核实主张与所需补充资料。"
+      ],
+      "checks": [
+        "判断有已检查的证据。",
+        "无法核实不等于错误。",
+        "修改保留来源的含义与范围。"
+      ],
+      "previousId": "pb3-writing-02",
+      "nextId": "pb3-writing-04",
+      "handoff": "在结尾整理一段可以直接粘贴到“最终校对与发布文案”的内容，附上以下成果和待解决的问题。\n- 核查表：主张、来源位置、判断、理由、修改建议。"
+    },
+    {
+      "id": "pb3-writing-04",
+      "group": "writing",
+      "order": 4,
+      "phase": "最终校对与发布文案",
+      "title": "写作 04 · 最终校对与发布文案",
+      "inputs": [
+        "说明文章目的、读者水平及期望读后采取的行动。",
+        "提供笔记、证据、提纲或现有稿件；没有则写无。",
+        "说明媒介、篇幅、语气、必含内容、避免的表达和回答语言。"
+      ],
+      "outputs": [
+        "最终稿、三个标题选项与导语。",
+        "发布前检查清单。"
+      ],
+      "checks": [
+        "表述和格式一致。",
+        "标题与导语不夸大正文。",
+        "未核实项不标为通过。"
+      ],
+      "previousId": "pb3-writing-03",
+      "nextId": null,
+      "handoff": "整理交接记录，附上以下成果、待核实的事项和负责核实的人。\n- 最终稿、三个标题选项与导语。"
+    },
+    {
+      "id": "pb3-translation-00",
+      "group": "translation",
+      "order": 0,
+      "phase": "忠实自然的翻译",
+      "title": "翻译 00 · 忠实自然的翻译",
+      "inputs": [
+        "将完整原文复制到剪贴板。",
+        "请选择读者使用的目标语言。",
+        "请用一行说明目标读者或发表渠道。",
+        "请列出要保留的术语和必要的背景。"
+      ],
+      "outputs": [
+        "完整译文。",
+        "需要确认的解释与术语。"
+      ],
+      "checks": [
+        "不增删原意。",
+        "保留条件和主张强度。",
+        "名称、数值及保留元素与原文一致。"
+      ],
+      "previousId": null,
+      "nextId": "pb3-translation-01",
+      "handoff": "在结尾整理一段可以直接粘贴到“术语与表记统一”的内容，附上以下成果和待解决的问题。\n- 完整译文。"
+    },
+    {
+      "id": "pb3-translation-01",
+      "group": "translation",
+      "order": 1,
+      "phase": "术语与表记统一",
+      "title": "翻译 01 · 术语与表记统一",
+      "inputs": [
+        "提供完整原文及使用场景；审校时同时提供对应译文。",
+        "指定源语言、目标语言及地区、读者和媒介。",
+        "提供指定术语、语气、需保留的代码与占位符以及长度限制。"
+      ],
+      "outputs": [
+        "术语表：原词、推荐译法、语境、理由与状态。",
+        "有正文时的统一译文及变更列表。"
+      ],
+      "checks": [
+        "同义术语保持一致。",
+        "不同词义不机械统一。",
+        "暂定译法不宣称官方用语。"
+      ],
+      "previousId": "pb3-translation-00",
+      "nextId": "pb3-translation-02",
+      "handoff": "在结尾整理一段可以直接粘贴到“原文对照与译文审校”的内容，附上以下成果和待解决的问题。\n- 术语表：原词、推荐译法、语境、理由与状态。"
+    },
+    {
+      "id": "pb3-translation-02",
+      "group": "translation",
+      "order": 2,
+      "phase": "原文对照与译文审校",
+      "title": "翻译 02 · 原文对照与译文审校",
+      "inputs": [
+        "提供完整原文及使用场景；审校时同时提供对应译文。",
+        "指定源语言、目标语言及地区、读者和媒介。",
+        "提供指定术语、语气、需保留的代码与占位符以及长度限制。"
+      ],
+      "outputs": [
+        "错误表：原文、现有译文、问题与修正。",
+        "完整审校后译文。"
+      ],
+      "checks": [
+        "错误判断以原文为依据。",
+        "修正不添加新含义。",
+        "不把风格偏好当作误译。"
+      ],
+      "previousId": "pb3-translation-01",
+      "nextId": "pb3-translation-03",
+      "handoff": "在结尾整理一段可以直接粘贴到“面向读者与地区的本地化”的内容，附上以下成果和待解决的问题。\n- 错误表：原文、现有译文、问题与修正。"
+    },
+    {
+      "id": "pb3-translation-03",
+      "group": "translation",
+      "order": 3,
+      "phase": "面向读者与地区的本地化",
+      "title": "翻译 03 · 面向读者与地区的本地化",
+      "inputs": [
+        "提供完整原文及使用场景；审校时同时提供对应译文。",
+        "指定源语言、目标语言及地区、读者和媒介。",
+        "提供指定术语、语气、需保留的代码与占位符以及长度限制。"
+      ],
+      "outputs": [
+        "本地化文案。",
+        "主要改动、理由与待确认事项。"
+      ],
+      "checks": [
+        "表达适合目标读者和地区。",
+        "不悄悄更改数字与承诺。",
+        "区分改编和含义变化。"
+      ],
+      "previousId": "pb3-translation-02",
+      "nextId": "pb3-translation-04",
+      "handoff": "在结尾整理一段可以直接粘贴到“界面与产品字符串翻译”的内容，附上以下成果和待解决的问题。\n- 本地化文案。"
+    },
+    {
+      "id": "pb3-translation-04",
+      "group": "translation",
+      "order": 4,
+      "phase": "界面与产品字符串翻译",
+      "title": "翻译 04 · 界面与产品字符串翻译",
+      "inputs": [
+        "提供完整原文及使用场景；审校时同时提供对应译文。",
+        "指定源语言、目标语言及地区、读者和媒介。",
+        "提供指定术语、语气、需保留的代码与占位符以及长度限制。"
+      ],
+      "outputs": [
+        "字符串表：标识符、译文、长度与保留元素检查。",
+        "界面测试清单及未解决问题。"
+      ],
+      "checks": [
+        "标识符与受保护语法保持完整。",
+        "操作和错误信息明确。",
+        "未看过的布局不宣称已验证。"
+      ],
+      "previousId": "pb3-translation-03",
+      "nextId": null,
+      "handoff": "整理交接记录，附上以下成果、待核实的事项和负责核实的人。\n- 字符串表：标识符、译文、长度与保留元素检查。"
+    },
+    {
+      "id": "pb3-summary-00",
+      "group": "summary",
+      "order": 0,
+      "phase": "核心摘要与证据",
+      "title": "摘要 00 · 核心摘要与证据",
+      "inputs": [
+        "请粘贴需要摘要的文档或笔记，并注明出处。",
+        "请用一行说明读者是谁、需要做出什么决定。",
+        "请选择整理结论和证据的格式。"
+      ],
+      "outputs": [
+        "简短摘要及关键依据。",
+        "来源引用和未决问题。"
+      ],
+      "checks": [
+        "保留重要限定条件。",
+        "主张可追溯到原文。",
+        "不暗中加入外部事实。"
+      ],
+      "previousId": null,
+      "nextId": "pb3-summary-01",
+      "handoff": "在结尾整理一段可以直接粘贴到“会议记录、决定与行动”的内容，附上以下成果和待解决的问题。\n- 简短摘要及关键依据。"
+    },
+    {
+      "id": "pb3-summary-01",
+      "group": "summary",
+      "order": 1,
+      "phase": "会议记录、决定与行动",
+      "title": "摘要 01 · 会议记录、决定与行动",
+      "inputs": [
+        "提供文档、会议记录或笔记，并注明来源名称和日期。",
+        "说明谁需要摘要，以及需要理解或决定什么。",
+        "说明关键问题、纳入和排除范围、篇幅及输出格式。"
+      ],
+      "outputs": [
+        "会议摘要及决策记录。",
+        "行动表：任务、负责人、期限、状态和依赖。"
+      ],
+      "checks": [
+        "提案不写成决定。",
+        "负责人和期限符合记录。",
+        "每项行动有具体下一步。"
+      ],
+      "previousId": "pb3-summary-00",
+      "nextId": "pb3-summary-02",
+      "handoff": "在结尾整理一段可以直接粘贴到“多资料比较与综合”的内容，附上以下成果和待解决的问题。\n- 会议摘要及决策记录。"
+    },
+    {
+      "id": "pb3-summary-02",
+      "group": "summary",
+      "order": 2,
+      "phase": "多资料比较与综合",
+      "title": "摘要 02 · 多资料比较与综合",
+      "inputs": [
+        "提供文档、会议记录或笔记，并注明来源名称和日期。",
+        "说明谁需要摘要，以及需要理解或决定什么。",
+        "说明关键问题、纳入和排除范围、篇幅及输出格式。"
+      ],
+      "outputs": [
+        "来源比较表。",
+        "综合摘要、分歧和证据缺口。"
+      ],
+      "checks": [
+        "比较采用可比的定义和日期。",
+        "冲突保持可见。",
+        "综合结论有明确来源。"
+      ],
+      "previousId": "pb3-summary-01",
+      "nextId": "pb3-summary-03",
+      "handoff": "在结尾整理一段可以直接粘贴到“一页决策简报”的内容，附上以下成果和待解决的问题。\n- 来源比较表。"
+    },
+    {
+      "id": "pb3-summary-03",
+      "group": "summary",
+      "order": 3,
+      "phase": "一页决策简报",
+      "title": "摘要 03 · 一页决策简报",
+      "inputs": [
+        "提供文档、会议记录或笔记，并注明来源名称和日期。",
+        "说明谁需要摘要，以及需要理解或决定什么。",
+        "说明关键问题、纳入和排除范围、篇幅及输出格式。"
+      ],
+      "outputs": [
+        "一页简报：决定、选项、建议和下一步。",
+        "需要确认的依据与假设。"
+      ],
+      "checks": [
+        "方案使用相同标准。",
+        "估计与实测事实分开。",
+        "待作决定和下一步明确。"
+      ],
+      "previousId": "pb3-summary-02",
+      "nextId": "pb3-summary-04",
+      "handoff": "在结尾整理一段可以直接粘贴到“笔记与知识整理”的内容，附上以下成果和待解决的问题。\n- 一页简报：决定、选项、建议和下一步。"
+    },
+    {
+      "id": "pb3-summary-04",
+      "group": "summary",
+      "order": 4,
+      "phase": "笔记与知识整理",
+      "title": "摘要 04 · 笔记与知识整理",
+      "inputs": [
+        "提供文档、会议记录或笔记，并注明来源名称和日期。",
+        "说明谁需要摘要，以及需要理解或决定什么。",
+        "说明关键问题、纳入和排除范围、篇幅及输出格式。"
+      ],
+      "outputs": [
+        "带标题和来源的结构化笔记。",
+        "开放问题和后续任务。"
+      ],
+      "checks": [
+        "合并不丢失不同含义。",
+        "可还原来源语境。",
+        "任务与参考知识分开。"
+      ],
+      "previousId": "pb3-summary-03",
+      "nextId": null,
+      "handoff": "整理交接记录，附上以下成果、待核实的事项和负责核实的人。\n- 带标题和来源的结构化笔记。"
+    },
+    {
+      "id": "pb3-work-00",
+      "group": "work",
+      "order": 0,
+      "phase": "工作定义与执行计划",
+      "title": "工作 00 · 工作定义与执行计划",
+      "inputs": [
+        "说明任务、期望结果、收件人、相关人员及期限。",
+        "提供邮件、会议记录、数字、进度及已达成的约定。",
+        "说明负责人、时间、预算、所需成果、语气和回答语言。"
+      ],
+      "outputs": [
+        "工作定义及执行表。",
+        "首批三个行动与待确认问题。"
+      ],
+      "checks": [
+        "可以判断完成与否。",
+        "时间和依赖现实可行。",
+        "区分已定、建议和未知。"
+      ],
+      "previousId": null,
+      "nextId": "pb3-work-01",
+      "handoff": "在结尾整理一段可以直接粘贴到“企划与提案”的内容，附上以下成果和待解决的问题。\n- 工作定义及执行表。"
+    },
+    {
+      "id": "pb3-work-01",
+      "group": "work",
+      "order": 1,
+      "phase": "企划与提案",
+      "title": "工作 01 · 企划与提案",
+      "inputs": [
+        "说明任务、期望结果、收件人、相关人员及期限。",
+        "提供邮件、会议记录、数字、进度及已达成的约定。",
+        "说明负责人、时间、预算、所需成果、语气和回答语言。"
+      ],
+      "outputs": [
+        "提案：决定、问题、方案、建议和执行。",
+        "方案比较表及未核实假设。"
+      ],
+      "checks": [
+        "不编造成本和收益。",
+        "公平比较备选方案。",
+        "批准后的第一步明确。"
+      ],
+      "previousId": "pb3-work-00",
+      "nextId": "pb3-work-02",
+      "handoff": "在结尾整理一段可以直接粘贴到“工作邮件、请求与协商”的内容，附上以下成果和待解决的问题。\n- 提案：决定、问题、方案、建议和执行。"
+    },
+    {
+      "id": "pb3-work-02",
+      "group": "work",
+      "order": 2,
+      "phase": "工作邮件、请求与协商",
+      "title": "工作 02 · 工作邮件、请求与协商",
+      "inputs": [
+        "说明任务、期望结果、收件人、相关人员及期限。",
+        "提供邮件、会议记录、数字、进度及已达成的约定。",
+        "说明负责人、时间、预算、所需成果、语气和回答语言。"
+      ],
+      "outputs": [
+        "可直接使用的邮件标题及正文。",
+        "发送前检查与必要的后续文案。"
+      ],
+      "checks": [
+        "请求的行动和时间明确。",
+        "不擅自增加事实、责任或承诺。",
+        "语气适合关系和目的。"
+      ],
+      "previousId": "pb3-work-01",
+      "nextId": "pb3-work-03",
+      "handoff": "在结尾整理一段可以直接粘贴到“标准流程与检查清单”的内容，附上以下成果和待解决的问题。\n- 可直接使用的邮件标题及正文。"
+    },
+    {
+      "id": "pb3-work-03",
+      "group": "work",
+      "order": 3,
+      "phase": "标准流程与检查清单",
+      "title": "工作 03 · 标准流程与检查清单",
+      "inputs": [
+        "说明任务、期望结果、收件人、相关人员及期限。",
+        "提供邮件、会议记录、数字、进度及已达成的约定。",
+        "说明负责人、时间、预算、所需成果、语气和回答语言。"
+      ],
+      "outputs": [
+        "含结果验证和异常处理的标准流程表。",
+        "执行清单及维护责任。"
+      ],
+      "checks": [
+        "指令是具体行动。",
+        "失败后有下一步。",
+        "明确是否实际试运行。"
+      ],
+      "previousId": "pb3-work-02",
+      "nextId": "pb3-work-04",
+      "handoff": "在结尾整理一段可以直接粘贴到“成果报告与交接”的内容，附上以下成果和待解决的问题。\n- 含结果验证和异常处理的标准流程表。"
+    },
+    {
+      "id": "pb3-work-04",
+      "group": "work",
+      "order": 4,
+      "phase": "成果报告与交接",
+      "title": "工作 04 · 成果报告与交接",
+      "inputs": [
+        "请填写接收报告的人员或团队。",
+        "请列出实际结果、成果位置和审核状态。",
+        "请列出剩余工作、负责人和截止日期。"
+      ],
+      "outputs": [
+        "成果报告与验收列表。",
+        "交接表：步骤、位置、负责人、期限和状态。"
+      ],
+      "checks": [
+        "完成声明有实际证据。",
+        "剩余责任清晰。",
+        "未确认接收不宣称交接完成。"
+      ],
+      "previousId": "pb3-work-03",
+      "nextId": null,
+      "handoff": "整理交接记录，附上以下成果、待核实的事项和负责核实的人。\n- 成果报告与验收列表。"
+    },
+    {
+      "id": "pb3-study-00",
+      "group": "study",
+      "order": 0,
+      "phase": "水平诊断与学习计划",
+      "title": "学习 00 · 水平诊断与学习计划",
+      "inputs": [
+        "说明学习主题，以及学完后应能独立完成的事情。",
+        "提供已有知识、困难、教材范围或自己的解答。",
+        "说明可用时间、期限、允许的工具和偏好的学习方式。"
+      ],
+      "outputs": [
+        "诊断问题与先修概念。",
+        "学习表：课次、目标、活动、时间和通过标准。"
+      ],
+      "checks": [
+        "不超过可用时间。",
+        "包含练习和复习。",
+        "区分证据判断与假设。"
+      ],
+      "previousId": null,
+      "nextId": "pb3-study-01",
+      "handoff": "在结尾整理一段可以直接粘贴到“概念、例子与误区”的内容，附上以下成果和待解决的问题。\n- 诊断问题与先修概念。"
+    },
+    {
+      "id": "pb3-study-01",
+      "group": "study",
+      "order": 1,
+      "phase": "概念、例子与误区",
+      "title": "学习 01 · 概念、例子与误区",
+      "inputs": [
+        "说明学习主题，以及学完后应能独立完成的事情。",
+        "提供已有知识、困难、教材范围或自己的解答。",
+        "说明可用时间、期限、允许的工具和偏好的学习方式。"
+      ],
+      "outputs": [
+        "直觉、定义、例题与反例说明。",
+        "误区整理和理解检查题。"
+      ],
+      "checks": [
+        "定义与条件准确。",
+        "解释中间过程。",
+        "回答前不认定已经理解。"
+      ],
+      "previousId": "pb3-study-00",
+      "nextId": "pb3-study-02",
+      "handoff": "在结尾整理一段可以直接粘贴到“练习与错题反馈”的内容，附上以下成果和待解决的问题。\n- 直觉、定义、例题与反例说明。"
+    },
+    {
+      "id": "pb3-study-02",
+      "group": "study",
+      "order": 2,
+      "phase": "练习与错题反馈",
+      "title": "学习 02 · 练习与错题反馈",
+      "inputs": [
+        "说明学习主题，以及学完后应能独立完成的事情。",
+        "提供已有知识、困难、教材范围或自己的解答。",
+        "说明可用时间、期限、允许的工具和偏好的学习方式。"
+      ],
+      "outputs": [
+        "三道练习题或对提交解答的反馈。",
+        "针对性提示、补充解释和复测题。"
+      ],
+      "checks": [
+        "题目条件充分。",
+        "反馈依据实际解答。",
+        "在尝试前不单方面公布答案。"
+      ],
+      "previousId": "pb3-study-01",
+      "nextId": "pb3-study-03",
+      "handoff": "在结尾整理一段可以直接粘贴到“实践任务与能力评估”的内容，附上以下成果和待解决的问题。\n- 三道练习题或对提交解答的反馈。"
+    },
+    {
+      "id": "pb3-study-03",
+      "group": "study",
+      "order": 3,
+      "phase": "实践任务与能力评估",
+      "title": "学习 03 · 实践任务与能力评估",
+      "inputs": [
+        "说明学习主题，以及学完后应能独立完成的事情。",
+        "提供已有知识、困难、教材范围或自己的解答。",
+        "说明可用时间、期限、允许的工具和偏好的学习方式。"
+      ],
+      "outputs": [
+        "任务说明、完成条件和评估标准。",
+        "有提交物时的证据评估。"
+      ],
+      "checks": [
+        "任务考查目标能力。",
+        "区分独立完成与接受帮助。",
+        "没有作品不编造分数。"
+      ],
+      "previousId": "pb3-study-02",
+      "nextId": "pb3-study-04",
+      "handoff": "在结尾整理一段可以直接粘贴到“回忆、复习与薄弱点”的内容，附上以下成果和待解决的问题。\n- 任务说明、完成条件和评估标准。"
+    },
+    {
+      "id": "pb3-study-04",
+      "group": "study",
+      "order": 4,
+      "phase": "回忆、复习与薄弱点",
+      "title": "学习 04 · 回忆、复习与薄弱点",
+      "inputs": [
+        "说明学习主题，以及学完后应能独立完成的事情。",
+        "提供已有知识、困难、教材范围或自己的解答。",
+        "说明可用时间、期限、允许的工具和偏好的学习方式。"
+      ],
+      "outputs": [
+        "回忆问题与依据回答的诊断。",
+        "复习表：概念、任务、时间和通过标准。"
+      ],
+      "checks": [
+        "能力判断依据真实回答。",
+        "复习对应个人错误。",
+        "下次评估标准明确。"
+      ],
+      "previousId": "pb3-study-03",
+      "nextId": null,
+      "handoff": "整理交接记录，附上以下成果、待核实的事项和负责核实的人。\n- 回忆问题与依据回答的诊断。"
+    },
+    {
+      "id": "pb3-marketing-00",
+      "group": "marketing",
+      "order": 0,
+      "phase": "客户洞察与价值主张",
+      "title": "营销 00 · 客户洞察与价值主张",
+      "inputs": [
+        "说明产品、市场、本次目标、周期及当前表现。",
+        "提供调研、评论、竞品资料、产品事实和效果数据。",
+        "说明预算、团队、渠道、品牌语气、禁止的宣传说法和测量限制。"
+      ],
+      "outputs": [
+        "客户摘要及替代方案比较。",
+        "价值主张、信息、证据与待验证假设。"
+      ],
+      "checks": [
+        "不编造客户引语和市场数字。",
+        "差异点有产品证据。",
+        "事实与假设分开。"
+      ],
+      "previousId": null,
+      "nextId": "pb3-marketing-01",
+      "handoff": "在结尾整理一段可以直接粘贴到“营销活动与渠道计划”的内容，附上以下成果和待解决的问题。\n- 客户摘要及替代方案比较。"
+    },
+    {
+      "id": "pb3-marketing-01",
+      "group": "marketing",
+      "order": 1,
+      "phase": "营销活动与渠道计划",
+      "title": "营销 01 · 营销活动与渠道计划",
+      "inputs": [
+        "说明产品、市场、本次目标、周期及当前表现。",
+        "提供调研、评论、竞品资料、产品事实和效果数据。",
+        "说明预算、团队、渠道、品牌语气、禁止的宣传说法和测量限制。"
+      ],
+      "outputs": [
+        "活动表：受众、渠道、信息、素材、行动号召和指标。",
+        "时间、预算、负责人及检查计划。"
+      ],
+      "checks": [
+        "指标对应目标。",
+        "执行符合预算与能力。",
+        "区分目标、估算和实测。"
+      ],
+      "previousId": "pb3-marketing-00",
+      "nextId": "pb3-marketing-02",
+      "handoff": "在结尾整理一段可以直接粘贴到“广告与内容文案”的内容，附上以下成果和待解决的问题。\n- 活动表：受众、渠道、信息、素材、行动号召和指标。"
+    },
+    {
+      "id": "pb3-marketing-02",
+      "group": "marketing",
+      "order": 2,
+      "phase": "广告与内容文案",
+      "title": "营销 02 · 广告与内容文案",
+      "inputs": [
+        "说明产品、市场、本次目标、周期及当前表现。",
+        "提供调研、评论、竞品资料、产品事实和效果数据。",
+        "说明预算、团队、渠道、品牌语气、禁止的宣传说法和测量限制。"
+      ],
+      "outputs": [
+        "三个可直接使用的文案方案。",
+        "角度差异、实验假设及需核实的主张。"
+      ],
+      "checks": [
+        "各案有实质差异。",
+        "关键宣传有证据。",
+        "行动号召具体且符合渠道。"
+      ],
+      "previousId": "pb3-marketing-01",
+      "nextId": "pb3-marketing-03",
+      "handoff": "在结尾整理一段可以直接粘贴到“落地页与转化流程检查”的内容，附上以下成果和待解决的问题。\n- 三个可直接使用的文案方案。"
+    },
+    {
+      "id": "pb3-marketing-03",
+      "group": "marketing",
+      "order": 3,
+      "phase": "落地页与转化流程检查",
+      "title": "营销 03 · 落地页与转化流程检查",
+      "inputs": [
+        "说明产品、市场、本次目标、周期及当前表现。",
+        "提供调研、评论、竞品资料、产品事实和效果数据。",
+        "说明预算、团队、渠道、品牌语气、禁止的宣传说法和测量限制。"
+      ],
+      "outputs": [
+        "按优先级排列的问题及改进文案或流程。",
+        "事件定义和转化检查清单。"
+      ],
+      "checks": [
+        "广告和落地页承诺一致。",
+        "区分观察到的障碍与假设。",
+        "披露是否实际验证埋点。"
+      ],
+      "previousId": "pb3-marketing-02",
+      "nextId": "pb3-marketing-04",
+      "handoff": "在结尾整理一段可以直接粘贴到“效果分析与下一轮实验”的内容，附上以下成果和待解决的问题。\n- 按优先级排列的问题及改进文案或流程。"
+    },
+    {
+      "id": "pb3-marketing-04",
+      "group": "marketing",
+      "order": 4,
+      "phase": "效果分析与下一轮实验",
+      "title": "营销 04 · 效果分析与下一轮实验",
+      "inputs": [
+        "说明产品、市场、本次目标、周期及当前表现。",
+        "提供调研、评论、竞品资料、产品事实和效果数据。",
+        "说明预算、团队、渠道、品牌语气、禁止的宣传说法和测量限制。"
+      ],
+      "outputs": [
+        "效果表、解释与局限。",
+        "三项改进优先级及下一轮实验。"
+      ],
+      "checks": [
+        "计算和分母明确。",
+        "小样本不直接判定优胜。",
+        "实验有假设和判定标准。"
+      ],
+      "previousId": "pb3-marketing-03",
+      "nextId": null,
+      "handoff": "整理交接记录，附上以下成果、待核实的事项和负责核实的人。\n- 效果表、解释与局限。"
+    },
+    {
+      "id": "pb3-image-00",
+      "group": "image",
+      "order": 0,
+      "phase": "概念与图像生成提示词",
+      "title": "图像 00 · 概念与图像生成提示词",
+      "inputs": [
+        "说明使用场景、要传达的信息和目标受众。",
+        "说明主体、参考图、构图、颜色、准确文字及需保留的元素。",
+        "指定工具、宽高比、分辨率、格式、背景和允许的修改范围。"
+      ],
+      "outputs": [
+        "一句话概念与可复制的提示词。",
+        "必需元素、排除元素和输出条件。"
+      ],
+      "checks": [
+        "视觉指令不矛盾。",
+        "符合用途和格式。",
+        "区分写好提示词与实际生成图像。"
+      ],
+      "previousId": null,
+      "nextId": "pb3-image-01",
+      "handoff": "在结尾整理一段可以直接粘贴到“变体与系列一致性”的内容，附上以下成果和待解决的问题。\n- 一句话概念与可复制的提示词。"
+    },
+    {
+      "id": "pb3-image-01",
+      "group": "image",
+      "order": 1,
+      "phase": "变体与系列一致性",
+      "title": "图像 01 · 变体与系列一致性",
+      "inputs": [
+        "说明使用场景、要传达的信息和目标受众。",
+        "说明主体、参考图、构图、颜色、准确文字及需保留的元素。",
+        "指定工具、宽高比、分辨率、格式、背景和允许的修改范围。"
+      ],
+      "outputs": [
+        "共同视觉规则与各案完整提示词。",
+        "固定元素、变化和预期效果的比较。"
+      ],
+      "checks": [
+        "每案可以独立使用。",
+        "固定项和变化项清楚。",
+        "不保证生成结果必然一致。"
+      ],
+      "previousId": "pb3-image-00",
+      "nextId": "pb3-image-02",
+      "handoff": "在结尾整理一段可以直接粘贴到“局部修改与保留指令”的内容，附上以下成果和待解决的问题。\n- 共同视觉规则与各案完整提示词。"
+    },
+    {
+      "id": "pb3-image-02",
+      "group": "image",
+      "order": 2,
+      "phase": "局部修改与保留指令",
+      "title": "图像 02 · 局部修改与保留指令",
+      "inputs": [
+        "说明使用场景、要传达的信息和目标受众。",
+        "说明主体、参考图、构图、颜色、准确文字及需保留的元素。",
+        "指定工具、宽高比、分辨率、格式、背景和允许的修改范围。"
+      ],
+      "outputs": [
+        "可直接使用的编辑提示词。",
+        "修改、保留元素与对照检查项。"
+      ],
+      "checks": [
+        "修改区域具体。",
+        "修改与保留要求不冲突。",
+        "无法查看原图时明确说明。"
+      ],
+      "previousId": "pb3-image-01",
+      "nextId": "pb3-image-03",
+      "handoff": "在结尾整理一段可以直接粘贴到“图像质量与内容检查”的内容，附上以下成果和待解决的问题。\n- 可直接使用的编辑提示词。"
+    },
+    {
+      "id": "pb3-image-03",
+      "group": "image",
+      "order": 3,
+      "phase": "图像质量与内容检查",
+      "title": "图像 03 · 图像质量与内容检查",
+      "inputs": [
+        "说明使用场景、要传达的信息和目标受众。",
+        "说明主体、参考图、构图、颜色、准确文字及需保留的元素。",
+        "指定工具、宽高比、分辨率、格式、背景和允许的修改范围。"
+      ],
+      "outputs": [
+        "检查表：位置、问题、影响和修正。",
+        "可用性判断与未核实规格。"
+      ],
+      "checks": [
+        "问题有具体位置和证据。",
+        "区分审美偏好与要求不符。",
+        "未见图像或规格不判定通过。"
+      ],
+      "previousId": "pb3-image-02",
+      "nextId": "pb3-image-04",
+      "handoff": "在结尾整理一段可以直接粘贴到“素材规格与交付”的内容，附上以下成果和待解决的问题。\n- 检查表：位置、问题、影响和修正。"
+    },
+    {
+      "id": "pb3-image-04",
+      "group": "image",
+      "order": 4,
+      "phase": "素材规格与交付",
+      "title": "图像 04 · 素材规格与交付",
+      "inputs": [
+        "说明使用场景、要传达的信息和目标受众。",
+        "说明主体、参考图、构图、颜色、准确文字及需保留的元素。",
+        "指定工具、宽高比、分辨率、格式、背景和允许的修改范围。"
+      ],
+      "outputs": [
+        "素材表：文件、用途、规格、背景和状态。",
+        "制作记录、使用说明与最终清单。"
+      ],
+      "checks": [
+        "每个用途有明确规格。",
+        "区分计划与现有文件。",
+        "记录支持后续修订。"
+      ],
+      "previousId": "pb3-image-03",
+      "nextId": null,
+      "handoff": "整理交接记录，附上以下成果、待核实的事项和负责核实的人。\n- 素材表：文件、用途、规格、背景和状态。"
+    }
+  ],
+  "ja": [
+    {
+      "id": "pb3-dev-00",
+      "group": "dev",
+      "order": 0,
+      "phase": "要件と実装計画",
+      "title": "開発 00 · 要件と実装計画",
+      "inputs": [
+        "製品の目的、利用者、チーム、技術環境、期限、制約を記入。不明な点は未定とする。",
+        "要件、コード、ログ、決定記録を版とともに提示。なければなしと記入。",
+        "成果物、対象外、受け入れ基準、確認するリスクを指定する。"
+      ],
+      "outputs": [
+        "簡潔な要件書：課題、利用者、範囲、要件、受け入れ基準。",
+        "作業表：優先順位、前提作業、完了条件、未決事項。"
+      ],
+      "checks": [
+        "各機能が利用者の課題に対応する。",
+        "範囲と受け入れ基準を検証できる。",
+        "最初の作業と主なリスクが明確。"
+      ],
+      "previousId": null,
+      "nextId": "pb3-dev-01",
+      "handoff": "「設計と機能実装」に貼り付けられるよう、次の成果物と未解決の質問を末尾にまとめる。\n- 簡潔な要件書：課題、利用者、範囲、要件、受け入れ基準。"
+    },
+    {
+      "id": "pb3-dev-01",
+      "group": "dev",
+      "order": 1,
+      "phase": "設計と機能実装",
+      "title": "開発 01 · 設計と機能実装",
+      "inputs": [
+        "製品の目的、利用者、チーム、技術環境、期限、制約を記入。不明な点は未定とする。",
+        "要件、コード、ログ、決定記録を版とともに提示。なければなしと記入。",
+        "成果物、対象外、受け入れ基準、確認するリスクを指定する。"
+      ],
+      "outputs": [
+        "変更コードまたはファイルごとの適用可能なコードと設計理由。",
+        "検証表：項目、実行状況、結果、残る問題。"
+      ],
+      "checks": [
+        "既存の契約とデータ互換性を守る。",
+        "通常、空値、エラー状態を扱う。",
+        "実装済みと検証済みを区別する。"
+      ],
+      "previousId": "pb3-dev-00",
+      "nextId": "pb3-dev-02",
+      "handoff": "「不具合の再現と修正」に貼り付けられるよう、次の成果物と未解決の質問を末尾にまとめる。\n- 変更コードまたはファイルごとの適用可能なコードと設計理由。"
+    },
+    {
+      "id": "pb3-dev-02",
+      "group": "dev",
+      "order": 2,
+      "phase": "不具合の再現と修正",
+      "title": "開発 02 · 不具合の再現と修正",
+      "inputs": [
+        "製品の目的、利用者、チーム、技術環境、期限、制約を記入。不明な点は未定とする。",
+        "要件、コード、ログ、決定記録を版とともに提示。なければなしと記入。",
+        "成果物、対象外、受け入れ基準、確認するリスクを指定する。"
+      ],
+      "outputs": [
+        "再現条件、原因の根拠、修正コード。",
+        "修正前後の検証結果と未確認の条件。"
+      ],
+      "checks": [
+        "原因の説明が観測結果に結び付く。",
+        "症状を隠すだけの処理にしない。",
+        "未再現・未検証を解決済みにしない。"
+      ],
+      "previousId": "pb3-dev-01",
+      "nextId": "pb3-dev-03",
+      "handoff": "「コードレビューとテスト」に貼り付けられるよう、次の成果物と未解決の質問を末尾にまとめる。\n- 再現条件、原因の根拠、修正コード。"
+    },
+    {
+      "id": "pb3-dev-03",
+      "group": "dev",
+      "order": 3,
+      "phase": "コードレビューとテスト",
+      "title": "開発 03 · コードレビューとテスト",
+      "inputs": [
+        "製品の目的、利用者、チーム、技術環境、期限、制約を記入。不明な点は未定とする。",
+        "要件、コード、ログ、決定記録を版とともに提示。なければなしと記入。",
+        "成果物、対象外、受け入れ基準、確認するリスクを指定する。"
+      ],
+      "outputs": [
+        "重大度順の指摘一覧と修正案。",
+        "テストコードと結果、または追加検証手順。"
+      ],
+      "checks": [
+        "指摘に具体的根拠がある。",
+        "テストが実装の複製ではなく動作を検証する。",
+        "指摘なしと検証範囲の限界を区別する。"
+      ],
+      "previousId": "pb3-dev-02",
+      "nextId": "pb3-dev-04",
+      "handoff": "「リリース・運用・引き継ぎ」に貼り付けられるよう、次の成果物と未解決の質問を末尾にまとめる。\n- 重大度順の指摘一覧と修正案。"
+    },
+    {
+      "id": "pb3-dev-04",
+      "group": "dev",
+      "order": 4,
+      "phase": "リリース・運用・引き継ぎ",
+      "title": "開発 04 · リリース・運用・引き継ぎ",
+      "inputs": [
+        "製品の目的、利用者、チーム、技術環境、期限、制約を記入。不明な点は未定とする。",
+        "要件、コード、ログ、決定記録を版とともに提示。なければなしと記入。",
+        "成果物、対象外、受け入れ基準、確認するリスクを指定する。"
+      ],
+      "outputs": [
+        "公開判断表と展開・検証・切り戻しチェックリスト。",
+        "運用手順書と場所・手順・担当を含む引き継ぎ表。"
+      ],
+      "checks": [
+        "判断に実際の検証根拠がある。",
+        "データ復旧の可否が明確。",
+        "未実施の展開や未確認の引き継ぎを完了にしない。"
+      ],
+      "previousId": "pb3-dev-03",
+      "nextId": null,
+      "handoff": "次の成果物に、未確認の項目とその確認者を添えて引き継ぎ用のメモを作る。\n- 公開判断表と展開・検証・切り戻しチェックリスト。"
+    },
+    {
+      "id": "pb3-writing-00",
+      "group": "writing",
+      "order": 0,
+      "phase": "中心主張と構成案",
+      "title": "文章 00 · 中心主張と構成案",
+      "inputs": [
+        "文章の目的、読者の知識、読後に期待する行動を記入する。",
+        "メモ、根拠、構成案、既存原稿を提示。なければなしと記入。",
+        "媒体、分量、文体、必須内容、避ける表現、回答言語を指定する。"
+      ],
+      "outputs": [
+        "タイトル案三つと一文の中心主張。",
+        "構成表：節、要点、根拠・例、分量。"
+      ],
+      "checks": [
+        "構成だけで論理がつながる。",
+        "主張に根拠または確認課題がある。",
+        "読者と分量に合う範囲である。"
+      ],
+      "previousId": null,
+      "nextId": "pb3-writing-01",
+      "handoff": "「資料に基づく初稿」に貼り付けられるよう、次の成果物と未解決の質問を末尾にまとめる。\n- タイトル案三つと一文の中心主張。"
+    },
+    {
+      "id": "pb3-writing-01",
+      "group": "writing",
+      "order": 1,
+      "phase": "資料に基づく初稿",
+      "title": "文章 01 · 資料に基づく初稿",
+      "inputs": [
+        "文章の目的、読者の知識、読後に期待する行動を記入する。",
+        "メモ、根拠、構成案、既存原稿を提示。なければなしと記入。",
+        "媒体、分量、文体、必須内容、避ける表現、回答言語を指定する。"
+      ],
+      "outputs": [
+        "タイトルと全文の初稿。",
+        "追加確認が必要な主張と資料。"
+      ],
+      "checks": [
+        "空の見出しで本文を代用しない。",
+        "出典や事例を作らない。",
+        "結論が根拠の範囲を超えない。"
+      ],
+      "previousId": "pb3-writing-00",
+      "nextId": "pb3-writing-02",
+      "handoff": "「構成と文章の推敲」に貼り付けられるよう、次の成果物と未解決の質問を末尾にまとめる。\n- タイトルと全文の初稿。"
+    },
+    {
+      "id": "pb3-writing-02",
+      "group": "writing",
+      "order": 2,
+      "phase": "構成と文章の推敲",
+      "title": "文章 02 · 構成と文章の推敲",
+      "inputs": [
+        "文章の目的、読者の知識、読後に期待する行動を記入する。",
+        "メモ、根拠、構成案、既存原稿を提示。なければなしと記入。",
+        "媒体、分量、文体、必須内容、避ける表現、回答言語を指定する。"
+      ],
+      "outputs": [
+        "そのまま使える修正版。",
+        "重要な変更の前後比較と理由。"
+      ],
+      "checks": [
+        "事実と意図を保つ。",
+        "根拠不足を滑らかな表現で隠さない。",
+        "大きな変更を明らかにする。"
+      ],
+      "previousId": "pb3-writing-01",
+      "nextId": "pb3-writing-03",
+      "handoff": "「事実確認と引用の検証」に貼り付けられるよう、次の成果物と未解決の質問を末尾にまとめる。\n- そのまま使える修正版。"
+    },
+    {
+      "id": "pb3-writing-03",
+      "group": "writing",
+      "order": 3,
+      "phase": "事実確認と引用の検証",
+      "title": "文章 03 · 事実確認と引用の検証",
+      "inputs": [
+        "文章の目的、読者の知識、読後に期待する行動を記入する。",
+        "メモ、根拠、構成案、既存原稿を提示。なければなしと記入。",
+        "媒体、分量、文体、必須内容、避ける表現、回答言語を指定する。"
+      ],
+      "outputs": [
+        "検証表：主張、出典位置、判定、理由、修正案。",
+        "未確認の主張と必要な追加資料。"
+      ],
+      "checks": [
+        "判定が確認済みの根拠に基づく。",
+        "確認不能を誤りと断定しない。",
+        "修正文が出典の意味と範囲を守る。"
+      ],
+      "previousId": "pb3-writing-02",
+      "nextId": "pb3-writing-04",
+      "handoff": "「最終校正と公開用文案」に貼り付けられるよう、次の成果物と未解決の質問を末尾にまとめる。\n- 検証表：主張、出典位置、判定、理由、修正案。"
+    },
+    {
+      "id": "pb3-writing-04",
+      "group": "writing",
+      "order": 4,
+      "phase": "最終校正と公開用文案",
+      "title": "文章 04 · 最終校正と公開用文案",
+      "inputs": [
+        "文章の目的、読者の知識、読後に期待する行動を記入する。",
+        "メモ、根拠、構成案、既存原稿を提示。なければなしと記入。",
+        "媒体、分量、文体、必須内容、避ける表現、回答言語を指定する。"
+      ],
+      "outputs": [
+        "最終原稿、タイトル案三つ、紹介文。",
+        "公開前の確認事項。"
+      ],
+      "checks": [
+        "表記と形式が一貫する。",
+        "タイトルと紹介文が本文を誇張しない。",
+        "未確認を検証済みにしない。"
+      ],
+      "previousId": "pb3-writing-03",
+      "nextId": null,
+      "handoff": "次の成果物に、未確認の項目とその確認者を添えて引き継ぎ用のメモを作る。\n- 最終原稿、タイトル案三つ、紹介文。"
+    },
+    {
+      "id": "pb3-translation-00",
+      "group": "translation",
+      "order": 0,
+      "phase": "意味を保つ自然な翻訳",
+      "title": "翻訳 00 · 意味を保つ自然な翻訳",
+      "inputs": [
+        "原文全体をクリップボードにコピーする。",
+        "訳文を読む人が使う言語を選んでください。",
+        "読者層や掲載先を一行で記入してください。",
+        "保持する用語や原文の背景を記入してください。"
+      ],
+      "outputs": [
+        "全文の訳文。",
+        "確認が必要な解釈と用語。"
+      ],
+      "checks": [
+        "意味を追加・省略しない。",
+        "条件と主張の強さを保つ。",
+        "名前、数値、保持要素が原文と一致する。"
+      ],
+      "previousId": null,
+      "nextId": "pb3-translation-01",
+      "handoff": "「専門用語と表記の統一」に貼り付けられるよう、次の成果物と未解決の質問を末尾にまとめる。\n- 全文の訳文。"
+    },
+    {
+      "id": "pb3-translation-01",
+      "group": "translation",
+      "order": 1,
+      "phase": "専門用語と表記の統一",
+      "title": "翻訳 01 · 専門用語と表記の統一",
+      "inputs": [
+        "原文全体と使用場面を提示。検証する場合は対応する訳文も添える。",
+        "原文の言語、翻訳先の言語・地域、読者、媒体を指定する。",
+        "指定用語、口調、保持するコード・変数、文字数制限を記入する。"
+      ],
+      "outputs": [
+        "用語集：原語、推奨訳、文脈、理由、確定状況。",
+        "本文がある場合の統一訳と変更一覧。"
+      ],
+      "checks": [
+        "同じ意味の用語を統一する。",
+        "異なる語義を機械的に一つにしない。",
+        "暫定訳を公式用語と呼ばない。"
+      ],
+      "previousId": "pb3-translation-00",
+      "nextId": "pb3-translation-02",
+      "handoff": "「原文照合と誤訳チェック」に貼り付けられるよう、次の成果物と未解決の質問を末尾にまとめる。\n- 用語集：原語、推奨訳、文脈、理由、確定状況。"
+    },
+    {
+      "id": "pb3-translation-02",
+      "group": "translation",
+      "order": 2,
+      "phase": "原文照合と誤訳チェック",
+      "title": "翻訳 02 · 原文照合と誤訳チェック",
+      "inputs": [
+        "原文全体と使用場面を提示。検証する場合は対応する訳文も添える。",
+        "原文の言語、翻訳先の言語・地域、読者、媒体を指定する。",
+        "指定用語、口調、保持するコード・変数、文字数制限を記入する。"
+      ],
+      "outputs": [
+        "誤り一覧：原文、既存訳、問題、修正。",
+        "修正を反映した訳文全文。"
+      ],
+      "checks": [
+        "誤りの判断を原文で説明する。",
+        "修正で新しい意味を加えない。",
+        "文体の好みを誤訳にしない。"
+      ],
+      "previousId": "pb3-translation-01",
+      "nextId": "pb3-translation-03",
+      "handoff": "「読者・地域に合うローカライズ」に貼り付けられるよう、次の成果物と未解決の質問を末尾にまとめる。\n- 誤り一覧：原文、既存訳、問題、修正。"
+    },
+    {
+      "id": "pb3-translation-03",
+      "group": "translation",
+      "order": 3,
+      "phase": "読者・地域に合うローカライズ",
+      "title": "翻訳 03 · 読者・地域に合うローカライズ",
+      "inputs": [
+        "原文全体と使用場面を提示。検証する場合は対応する訳文も添える。",
+        "原文の言語、翻訳先の言語・地域、読者、媒体を指定する。",
+        "指定用語、口調、保持するコード・変数、文字数制限を記入する。"
+      ],
+      "outputs": [
+        "ローカライズ後の文案。",
+        "主な変更、理由、確認事項。"
+      ],
+      "checks": [
+        "読者と地域に合う表現である。",
+        "数値と約束を無断で変更しない。",
+        "翻案と意味の変更を分ける。"
+      ],
+      "previousId": "pb3-translation-02",
+      "nextId": "pb3-translation-04",
+      "handoff": "「UI・製品文字列の翻訳」に貼り付けられるよう、次の成果物と未解決の質問を末尾にまとめる。\n- ローカライズ後の文案。"
+    },
+    {
+      "id": "pb3-translation-04",
+      "group": "translation",
+      "order": 4,
+      "phase": "UI・製品文字列の翻訳",
+      "title": "翻訳 04 · UI・製品文字列の翻訳",
+      "inputs": [
+        "原文全体と使用場面を提示。検証する場合は対応する訳文も添える。",
+        "原文の言語、翻訳先の言語・地域、読者、媒体を指定する。",
+        "指定用語、口調、保持するコード・変数、文字数制限を記入する。"
+      ],
+      "outputs": [
+        "文字列表：ID、訳文、長さ、保持要素の確認。",
+        "画面検証リストと未解決の質問。"
+      ],
+      "checks": [
+        "IDと保護された構文が維持される。",
+        "操作とエラーの意味が明確。",
+        "見ていない画面を検証済みにしない。"
+      ],
+      "previousId": "pb3-translation-03",
+      "nextId": null,
+      "handoff": "次の成果物に、未確認の項目とその確認者を添えて引き継ぎ用のメモを作る。\n- 文字列表：ID、訳文、長さ、保持要素の確認。"
+    },
+    {
+      "id": "pb3-summary-00",
+      "group": "summary",
+      "order": 0,
+      "phase": "重要点の要約と根拠",
+      "title": "要約 00 · 重要点の要約と根拠",
+      "inputs": [
+        "要約する文書やメモを出典と一緒に貼り付けてください。",
+        "誰が何を判断するために読むのかを一行で記入してください。",
+        "結論と根拠をどの形式でまとめるか選んでください。"
+      ],
+      "outputs": [
+        "短い要約と主要な根拠。",
+        "出典と未解決の質問。"
+      ],
+      "checks": [
+        "重要な条件を保持する。",
+        "主張を原文までたどれる。",
+        "外部の事実を黙って追加しない。"
+      ],
+      "previousId": null,
+      "nextId": "pb3-summary-01",
+      "handoff": "「議事録・決定・アクション」に貼り付けられるよう、次の成果物と未解決の質問を末尾にまとめる。\n- 短い要約と主要な根拠。"
+    },
+    {
+      "id": "pb3-summary-01",
+      "group": "summary",
+      "order": 1,
+      "phase": "議事録・決定・アクション",
+      "title": "要約 01 · 議事録・決定・アクション",
+      "inputs": [
+        "文書、議事録、メモを出典名と日付とともに提示する。",
+        "誰が何を理解・判断するための要約かを説明する。",
+        "重要な問い、含める範囲と除外範囲、分量、出力形式を指定する。"
+      ],
+      "outputs": [
+        "会議要約と決定記録。",
+        "作業表：タスク、担当、期限、状態、依存関係。"
+      ],
+      "checks": [
+        "提案を決定として記さない。",
+        "担当と期限が記録に基づく。",
+        "各作業に具体的な次の行動がある。"
+      ],
+      "previousId": "pb3-summary-00",
+      "nextId": "pb3-summary-02",
+      "handoff": "「複数資料の比較と統合」に貼り付けられるよう、次の成果物と未解決の質問を末尾にまとめる。\n- 会議要約と決定記録。"
+    },
+    {
+      "id": "pb3-summary-02",
+      "group": "summary",
+      "order": 2,
+      "phase": "複数資料の比較と統合",
+      "title": "要約 02 · 複数資料の比較と統合",
+      "inputs": [
+        "文書、議事録、メモを出典名と日付とともに提示する。",
+        "誰が何を理解・判断するための要約かを説明する。",
+        "重要な問い、含める範囲と除外範囲、分量、出力形式を指定する。"
+      ],
+      "outputs": [
+        "資料比較表。",
+        "統合要約、対立点、根拠の不足。"
+      ],
+      "checks": [
+        "定義と時点に比較可能性がある。",
+        "矛盾を見える状態で残す。",
+        "統合内容に明確な出典がある。"
+      ],
+      "previousId": "pb3-summary-01",
+      "nextId": "pb3-summary-03",
+      "handoff": "「一枚の意思決定メモ」に貼り付けられるよう、次の成果物と未解決の質問を末尾にまとめる。\n- 資料比較表。"
+    },
+    {
+      "id": "pb3-summary-03",
+      "group": "summary",
+      "order": 3,
+      "phase": "一枚の意思決定メモ",
+      "title": "要約 03 · 一枚の意思決定メモ",
+      "inputs": [
+        "文書、議事録、メモを出典名と日付とともに提示する。",
+        "誰が何を理解・判断するための要約かを説明する。",
+        "重要な問い、含める範囲と除外範囲、分量、出力形式を指定する。"
+      ],
+      "outputs": [
+        "一枚のメモ：判断、選択肢、推奨、次の行動。",
+        "確認が必要な根拠と仮定。"
+      ],
+      "checks": [
+        "各案を同じ基準で比較する。",
+        "推計と観測事実を分ける。",
+        "判断と次の行動が明確。"
+      ],
+      "previousId": "pb3-summary-02",
+      "nextId": "pb3-summary-04",
+      "handoff": "「メモと知識の構造化」に貼り付けられるよう、次の成果物と未解決の質問を末尾にまとめる。\n- 一枚のメモ：判断、選択肢、推奨、次の行動。"
+    },
+    {
+      "id": "pb3-summary-04",
+      "group": "summary",
+      "order": 4,
+      "phase": "メモと知識の構造化",
+      "title": "要約 04 · メモと知識の構造化",
+      "inputs": [
+        "文書、議事録、メモを出典名と日付とともに提示する。",
+        "誰が何を理解・判断するための要約かを説明する。",
+        "重要な問い、含める範囲と除外範囲、分量、出力形式を指定する。"
+      ],
+      "outputs": [
+        "見出しと出典付きの整理済みメモ。",
+        "未解決の問いと後続作業。"
+      ],
+      "checks": [
+        "統合で異なる意味を失わない。",
+        "出典の文脈を復元できる。",
+        "作業と参照情報を分ける。"
+      ],
+      "previousId": "pb3-summary-03",
+      "nextId": null,
+      "handoff": "次の成果物に、未確認の項目とその確認者を添えて引き継ぎ用のメモを作る。\n- 見出しと出典付きの整理済みメモ。"
+    },
+    {
+      "id": "pb3-work-00",
+      "group": "work",
+      "order": 0,
+      "phase": "業務定義と実行計画",
+      "title": "業務 00 · 業務定義と実行計画",
+      "inputs": [
+        "作業、望む結果、宛先、関係者、期限を記入する。",
+        "メール、議事録、数値、進捗、合意済み事項を提示する。",
+        "担当、時間、予算、必要な成果物、口調、回答言語を指定する。"
+      ],
+      "outputs": [
+        "業務定義と実行表。",
+        "最初の三つの行動と確認事項。"
+      ],
+      "checks": [
+        "完了を判定できる。",
+        "日程と依存関係が現実的。",
+        "確定、提案、未定を区別する。"
+      ],
+      "previousId": null,
+      "nextId": "pb3-work-01",
+      "handoff": "「企画書と提案書」に貼り付けられるよう、次の成果物と未解決の質問を末尾にまとめる。\n- 業務定義と実行表。"
+    },
+    {
+      "id": "pb3-work-01",
+      "group": "work",
+      "order": 1,
+      "phase": "企画書と提案書",
+      "title": "業務 01 · 企画書と提案書",
+      "inputs": [
+        "作業、望む結果、宛先、関係者、期限を記入する。",
+        "メール、議事録、数値、進捗、合意済み事項を提示する。",
+        "担当、時間、予算、必要な成果物、口調、回答言語を指定する。"
+      ],
+      "outputs": [
+        "提案書：判断、課題、代替案、推奨、実行。",
+        "比較表と未検証の仮定。"
+      ],
+      "checks": [
+        "費用と効果を作らない。",
+        "代替案を公平に比較する。",
+        "承認後の第一歩が明確。"
+      ],
+      "previousId": "pb3-work-00",
+      "nextId": "pb3-work-02",
+      "handoff": "「業務メール・依頼・調整」に貼り付けられるよう、次の成果物と未解決の質問を末尾にまとめる。\n- 提案書：判断、課題、代替案、推奨、実行。"
+    },
+    {
+      "id": "pb3-work-02",
+      "group": "work",
+      "order": 2,
+      "phase": "業務メール・依頼・調整",
+      "title": "業務 02 · 業務メール・依頼・調整",
+      "inputs": [
+        "作業、望む結果、宛先、関係者、期限を記入する。",
+        "メール、議事録、数値、進捗、合意済み事項を提示する。",
+        "担当、時間、予算、必要な成果物、口調、回答言語を指定する。"
+      ],
+      "outputs": [
+        "すぐ使える件名とメール・メッセージ本文。",
+        "送信前の確認事項と必要な追記文案。"
+      ],
+      "checks": [
+        "依頼行動と期限が明確。",
+        "事実、責任、約束を勝手に追加しない。",
+        "関係と目的に適した口調。"
+      ],
+      "previousId": "pb3-work-01",
+      "nextId": "pb3-work-03",
+      "handoff": "「標準手順とチェックリスト」に貼り付けられるよう、次の成果物と未解決の質問を末尾にまとめる。\n- すぐ使える件名とメール・メッセージ本文。"
+    },
+    {
+      "id": "pb3-work-03",
+      "group": "work",
+      "order": 3,
+      "phase": "標準手順とチェックリスト",
+      "title": "業務 03 · 標準手順とチェックリスト",
+      "inputs": [
+        "作業、望む結果、宛先、関係者、期限を記入する。",
+        "メール、議事録、数値、進捗、合意済み事項を提示する。",
+        "担当、時間、予算、必要な成果物、口調、回答言語を指定する。"
+      ],
+      "outputs": [
+        "結果確認と例外対応を含む手順表。",
+        "実行チェックリストと更新責任。"
+      ],
+      "checks": [
+        "指示が具体的な行動である。",
+        "失敗時の次の行動がある。",
+        "実際に試行したかを明示する。"
+      ],
+      "previousId": "pb3-work-02",
+      "nextId": "pb3-work-04",
+      "handoff": "「結果報告と引き継ぎ」に貼り付けられるよう、次の成果物と未解決の質問を末尾にまとめる。\n- 結果確認と例外対応を含む手順表。"
+    },
+    {
+      "id": "pb3-work-04",
+      "group": "work",
+      "order": 4,
+      "phase": "結果報告と引き継ぎ",
+      "title": "業務 04 · 結果報告と引き継ぎ",
+      "inputs": [
+        "報告書を受け取る人やチームを記入してください。",
+        "実際の結果、成果物の場所、確認状況を記入してください。",
+        "未完了の作業と担当者、期限を記入してください。"
+      ],
+      "outputs": [
+        "結果報告と成果物の検証一覧。",
+        "手順、場所、担当、期限、状態を含む引き継ぎ表。"
+      ],
+      "checks": [
+        "完了の主張に実際の根拠がある。",
+        "残る責任が見える。",
+        "受領確認なしに引き継ぎ完了としない。"
+      ],
+      "previousId": "pb3-work-03",
+      "nextId": null,
+      "handoff": "次の成果物に、未確認の項目とその確認者を添えて引き継ぎ用のメモを作る。\n- 結果報告と成果物の検証一覧。"
+    },
+    {
+      "id": "pb3-study-00",
+      "group": "study",
+      "order": 0,
+      "phase": "理解度診断と学習計画",
+      "title": "学習 00 · 理解度診断と学習計画",
+      "inputs": [
+        "学ぶテーマと、学習後に自力でできるようになりたいことを記入する。",
+        "既知の内容、難しい点、教材の範囲、自分の解答を提示する。",
+        "使える時間、期限、使用可能な道具、希望する学習方法を指定する。"
+      ],
+      "outputs": [
+        "診断質問と前提知識。",
+        "学習表：回、目標、活動、時間、合格基準。"
+      ],
+      "checks": [
+        "使える時間を超えない。",
+        "練習と復習を含む。",
+        "根拠のある評価と仮定を分ける。"
+      ],
+      "previousId": null,
+      "nextId": "pb3-study-01",
+      "handoff": "「概念・例題・誤解の理解」に貼り付けられるよう、次の成果物と未解決の質問を末尾にまとめる。\n- 診断質問と前提知識。"
+    },
+    {
+      "id": "pb3-study-01",
+      "group": "study",
+      "order": 1,
+      "phase": "概念・例題・誤解の理解",
+      "title": "学習 01 · 概念・例題・誤解の理解",
+      "inputs": [
+        "学ぶテーマと、学習後に自力でできるようになりたいことを記入する。",
+        "既知の内容、難しい点、教材の範囲、自分の解答を提示する。",
+        "使える時間、期限、使用可能な道具、希望する学習方法を指定する。"
+      ],
+      "outputs": [
+        "直感、定義、例題、反例の説明。",
+        "誤解の整理と理解確認問題。"
+      ],
+      "checks": [
+        "定義と条件が正確。",
+        "途中の過程を説明する。",
+        "回答前に理解済みと判断しない。"
+      ],
+      "previousId": "pb3-study-00",
+      "nextId": "pb3-study-02",
+      "handoff": "「練習問題と誤答への助言」に貼り付けられるよう、次の成果物と未解決の質問を末尾にまとめる。\n- 直感、定義、例題、反例の説明。"
+    },
+    {
+      "id": "pb3-study-02",
+      "group": "study",
+      "order": 2,
+      "phase": "練習問題と誤答への助言",
+      "title": "学習 02 · 練習問題と誤答への助言",
+      "inputs": [
+        "学ぶテーマと、学習後に自力でできるようになりたいことを記入する。",
+        "既知の内容、難しい点、教材の範囲、自分の解答を提示する。",
+        "使える時間、期限、使用可能な道具、希望する学習方法を指定する。"
+      ],
+      "outputs": [
+        "三問の練習または提出解答への助言。",
+        "必要なヒント、補足説明、再確認問題。"
+      ],
+      "checks": [
+        "問題の条件が十分。",
+        "助言が実際の解答に対応する。",
+        "試す前に一方的に答えを出さない。"
+      ],
+      "previousId": "pb3-study-01",
+      "nextId": "pb3-study-03",
+      "handoff": "「実践課題と能力評価」に貼り付けられるよう、次の成果物と未解決の質問を末尾にまとめる。\n- 三問の練習または提出解答への助言。"
+    },
+    {
+      "id": "pb3-study-03",
+      "group": "study",
+      "order": 3,
+      "phase": "実践課題と能力評価",
+      "title": "学習 03 · 実践課題と能力評価",
+      "inputs": [
+        "学ぶテーマと、学習後に自力でできるようになりたいことを記入する。",
+        "既知の内容、難しい点、教材の範囲、自分の解答を提示する。",
+        "使える時間、期限、使用可能な道具、希望する学習方法を指定する。"
+      ],
+      "outputs": [
+        "課題説明、完了条件、評価基準。",
+        "提出物がある場合の根拠付き評価。"
+      ],
+      "checks": [
+        "課題が目標能力を必要とする。",
+        "独力の部分と支援を区別する。",
+        "提出物なしに点数を作らない。"
+      ],
+      "previousId": "pb3-study-02",
+      "nextId": "pb3-study-04",
+      "handoff": "「想起・復習・弱点補強」に貼り付けられるよう、次の成果物と未解決の質問を末尾にまとめる。\n- 課題説明、完了条件、評価基準。"
+    },
+    {
+      "id": "pb3-study-04",
+      "group": "study",
+      "order": 4,
+      "phase": "想起・復習・弱点補強",
+      "title": "学習 04 · 想起・復習・弱点補強",
+      "inputs": [
+        "学ぶテーマと、学習後に自力でできるようになりたいことを記入する。",
+        "既知の内容、難しい点、教材の範囲、自分の解答を提示する。",
+        "使える時間、期限、使用可能な道具、希望する学習方法を指定する。"
+      ],
+      "outputs": [
+        "想起問題と回答に基づく診断。",
+        "復習表：概念、課題、時期、合格基準。"
+      ],
+      "checks": [
+        "評価に実際の回答を用いる。",
+        "復習が個人の誤りに対応する。",
+        "次の確認基準が明確。"
+      ],
+      "previousId": "pb3-study-03",
+      "nextId": null,
+      "handoff": "次の成果物に、未確認の項目とその確認者を添えて引き継ぎ用のメモを作る。\n- 想起問題と回答に基づく診断。"
+    },
+    {
+      "id": "pb3-marketing-00",
+      "group": "marketing",
+      "order": 0,
+      "phase": "顧客理解と価値提案",
+      "title": "マーケティング 00 · 顧客理解と価値提案",
+      "inputs": [
+        "製品、市場、今回の目標、期間、現在の実績を記入する。",
+        "調査、レビュー、競合情報、製品の事実、実績データを提示する。",
+        "予算、担当者、チャネル、ブランドの文体、禁止表現、計測条件を指定する。"
+      ],
+      "outputs": [
+        "顧客の要約と代替案比較。",
+        "価値提案、メッセージ、根拠、検証する仮説。"
+      ],
+      "checks": [
+        "顧客の発言や市場数値を作らない。",
+        "差別化に製品の根拠がある。",
+        "事実と仮説を分ける。"
+      ],
+      "previousId": null,
+      "nextId": "pb3-marketing-01",
+      "handoff": "「キャンペーンとチャネル計画」に貼り付けられるよう、次の成果物と未解決の質問を末尾にまとめる。\n- 顧客の要約と代替案比較。"
+    },
+    {
+      "id": "pb3-marketing-01",
+      "group": "marketing",
+      "order": 1,
+      "phase": "キャンペーンとチャネル計画",
+      "title": "マーケティング 01 · キャンペーンとチャネル計画",
+      "inputs": [
+        "製品、市場、今回の目標、期間、現在の実績を記入する。",
+        "調査、レビュー、競合情報、製品の事実、実績データを提示する。",
+        "予算、担当者、チャネル、ブランドの文体、禁止表現、計測条件を指定する。"
+      ],
+      "outputs": [
+        "施策表：顧客、チャネル、情報、素材、行動喚起、指標。",
+        "日程、予算、担当、確認計画。"
+      ],
+      "checks": [
+        "指標が目標に対応する。",
+        "予算と制作能力の範囲に収まる。",
+        "目標、推計、実測を区別する。"
+      ],
+      "previousId": "pb3-marketing-00",
+      "nextId": "pb3-marketing-02",
+      "handoff": "「広告とコンテンツのコピー」に貼り付けられるよう、次の成果物と未解決の質問を末尾にまとめる。\n- 施策表：顧客、チャネル、情報、素材、行動喚起、指標。"
+    },
+    {
+      "id": "pb3-marketing-02",
+      "group": "marketing",
+      "order": 2,
+      "phase": "広告とコンテンツのコピー",
+      "title": "マーケティング 02 · 広告とコンテンツのコピー",
+      "inputs": [
+        "製品、市場、今回の目標、期間、現在の実績を記入する。",
+        "調査、レビュー、競合情報、製品の事実、実績データを提示する。",
+        "予算、担当者、チャネル、ブランドの文体、禁止表現、計測条件を指定する。"
+      ],
+      "outputs": [
+        "そのまま使えるコピー三案。",
+        "各案の観点、実験仮説、要確認の主張。"
+      ],
+      "checks": [
+        "三案に実質的な違いがある。",
+        "中心的主張に根拠がある。",
+        "行動喚起が具体的で媒体に合う。"
+      ],
+      "previousId": "pb3-marketing-01",
+      "nextId": "pb3-marketing-03",
+      "handoff": "「ランディングページと転換の確認」に貼り付けられるよう、次の成果物と未解決の質問を末尾にまとめる。\n- そのまま使えるコピー三案。"
+    },
+    {
+      "id": "pb3-marketing-03",
+      "group": "marketing",
+      "order": 3,
+      "phase": "ランディングページと転換の確認",
+      "title": "マーケティング 03 · ランディングページと転換の確認",
+      "inputs": [
+        "製品、市場、今回の目標、期間、現在の実績を記入する。",
+        "調査、レビュー、競合情報、製品の事実、実績データを提示する。",
+        "予算、担当者、チャネル、ブランドの文体、禁止表現、計測条件を指定する。"
+      ],
+      "outputs": [
+        "優先順位付きの問題と改善文案・導線。",
+        "イベント定義と転換の確認リスト。"
+      ],
+      "checks": [
+        "広告とページの約束が一致する。",
+        "観測した障害と仮説を分ける。",
+        "計測を実際に確認したか明示する。"
+      ],
+      "previousId": "pb3-marketing-02",
+      "nextId": "pb3-marketing-04",
+      "handoff": "「成果分析と次の実験」に貼り付けられるよう、次の成果物と未解決の質問を末尾にまとめる。\n- 優先順位付きの問題と改善文案・導線。"
+    },
+    {
+      "id": "pb3-marketing-04",
+      "group": "marketing",
+      "order": 4,
+      "phase": "成果分析と次の実験",
+      "title": "マーケティング 04 · 成果分析と次の実験",
+      "inputs": [
+        "製品、市場、今回の目標、期間、現在の実績を記入する。",
+        "調査、レビュー、競合情報、製品の事実、実績データを提示する。",
+        "予算、担当者、チャネル、ブランドの文体、禁止表現、計測条件を指定する。"
+      ],
+      "outputs": [
+        "成果表と解釈・限界。",
+        "優先改善三件と次の実験計画。"
+      ],
+      "checks": [
+        "指標計算と分母が明確。",
+        "少数の標本で勝者を断定しない。",
+        "実験に仮説と判定基準がある。"
+      ],
+      "previousId": "pb3-marketing-03",
+      "nextId": null,
+      "handoff": "次の成果物に、未確認の項目とその確認者を添えて引き継ぎ用のメモを作る。\n- 成果表と解釈・限界。"
+    },
+    {
+      "id": "pb3-image-00",
+      "group": "image",
+      "order": 0,
+      "phase": "コンセプトと画像生成プロンプト",
+      "title": "画像 00 · コンセプトと画像生成プロンプト",
+      "inputs": [
+        "用途、伝えたい内容、対象者を説明する。",
+        "被写体、参考画像、構図、色、正確な文字列、保持する要素を記入する。",
+        "使用ツール、縦横比、解像度、形式、背景、編集可能な範囲を指定する。"
+      ],
+      "outputs": [
+        "一文のコンセプトとコピーできる生成プロンプト。",
+        "必須要素、除外要素、出力条件。"
+      ],
+      "checks": [
+        "視覚指示が矛盾しない。",
+        "目的と形式に合う。",
+        "指示文の作成と実際の生成を区別する。"
+      ],
+      "previousId": null,
+      "nextId": "pb3-image-01",
+      "handoff": "「バリエーションとシリーズの統一」に貼り付けられるよう、次の成果物と未解決の質問を末尾にまとめる。\n- 一文のコンセプトとコピーできる生成プロンプト。"
+    },
+    {
+      "id": "pb3-image-01",
+      "group": "image",
+      "order": 1,
+      "phase": "バリエーションとシリーズの統一",
+      "title": "画像 01 · バリエーションとシリーズの統一",
+      "inputs": [
+        "用途、伝えたい内容、対象者を説明する。",
+        "被写体、参考画像、構図、色、正確な文字列、保持する要素を記入する。",
+        "使用ツール、縦横比、解像度、形式、背景、編集可能な範囲を指定する。"
+      ],
+      "outputs": [
+        "共通の視覚基準と各案の完全な指示文。",
+        "固定要素、変更点、期待効果の比較表。"
+      ],
+      "checks": [
+        "各案を単独で使える。",
+        "固定と変更が明確。",
+        "生成結果の一致を保証しない。"
+      ],
+      "previousId": "pb3-image-00",
+      "nextId": "pb3-image-02",
+      "handoff": "「部分編集と保持の指示」に貼り付けられるよう、次の成果物と未解決の質問を末尾にまとめる。\n- 共通の視覚基準と各案の完全な指示文。"
+    },
+    {
+      "id": "pb3-image-02",
+      "group": "image",
+      "order": 2,
+      "phase": "部分編集と保持の指示",
+      "title": "画像 02 · 部分編集と保持の指示",
+      "inputs": [
+        "用途、伝えたい内容、対象者を説明する。",
+        "被写体、参考画像、構図、色、正確な文字列、保持する要素を記入する。",
+        "使用ツール、縦横比、解像度、形式、背景、編集可能な範囲を指定する。"
+      ],
+      "outputs": [
+        "すぐ使える編集プロンプト。",
+        "変更・保持する要素と比較項目。"
+      ],
+      "checks": [
+        "編集範囲を特定できる。",
+        "編集と保持の要求が衝突しない。",
+        "原画像を見られなければ明示する。"
+      ],
+      "previousId": "pb3-image-01",
+      "nextId": "pb3-image-03",
+      "handoff": "「画像品質と内容の検証」に貼り付けられるよう、次の成果物と未解決の質問を末尾にまとめる。\n- すぐ使える編集プロンプト。"
+    },
+    {
+      "id": "pb3-image-03",
+      "group": "image",
+      "order": 3,
+      "phase": "画像品質と内容の検証",
+      "title": "画像 03 · 画像品質と内容の検証",
+      "inputs": [
+        "用途、伝えたい内容、対象者を説明する。",
+        "被写体、参考画像、構図、色、正確な文字列、保持する要素を記入する。",
+        "使用ツール、縦横比、解像度、形式、背景、編集可能な範囲を指定する。"
+      ],
+      "outputs": [
+        "検証表：位置、問題、影響、修正指示。",
+        "使用可否と未確認の規格。"
+      ],
+      "checks": [
+        "問題に具体的な位置と根拠がある。",
+        "好みと要件不一致を分ける。",
+        "見ていない画像や規格を合格にしない。"
+      ],
+      "previousId": "pb3-image-02",
+      "nextId": "pb3-image-04",
+      "handoff": "「アセット規格と納品」に貼り付けられるよう、次の成果物と未解決の質問を末尾にまとめる。\n- 検証表：位置、問題、影響、修正指示。"
+    },
+    {
+      "id": "pb3-image-04",
+      "group": "image",
+      "order": 4,
+      "phase": "アセット規格と納品",
+      "title": "画像 04 · アセット規格と納品",
+      "inputs": [
+        "用途、伝えたい内容、対象者を説明する。",
+        "被写体、参考画像、構図、色、正確な文字列、保持する要素を記入する。",
+        "使用ツール、縦横比、解像度、形式、背景、編集可能な範囲を指定する。"
+      ],
+      "outputs": [
+        "アセット表：ファイル、用途、規格、背景、状態。",
+        "制作記録、使用説明、最終チェックリスト。"
+      ],
+      "checks": [
+        "各用途に規格がある。",
+        "計画と実在ファイルを区別する。",
+        "記録が後日の修正に役立つ。"
+      ],
+      "previousId": "pb3-image-03",
+      "nextId": null,
+      "handoff": "次の成果物に、未確認の項目とその確認者を添えて引き継ぎ用のメモを作る。\n- アセット表：ファイル、用途、規格、背景、状態。"
+    }
+  ]
+}
